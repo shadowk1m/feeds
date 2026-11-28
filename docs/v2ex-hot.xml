@@ -4,78 +4,16 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Sat, 28 Nov 2026 11:04:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 19:00:12 GMT</lastBuildDate>
     <item>
-      <title>[推广] [发码] 做了个 AI 阅读器 ，我们想将 AI 和阅读器做深度结合，而不仅仅是简单问答</title>
-      <link>https://www.v2ex.com/t/1260464</link>
-      <guid>v2ex-1260464</guid>
-      <pubDate>Fri, 27 Nov 2026 15:36:37 GMT</pubDate>
-      <description>&lt;p&gt;下面是我们已经做的 AI 功能，采用 BYOK 形式。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;阅读问答&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;读到不理解的词句，可以选中文字向 AI 提问。围绕原书内容随读随问，解释疑惑，帮助你理解正在阅读的内容。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;主动陪读&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;根据每本书的介入设置，在合适的时候提供续读回顾。当新读到的内容能够补充之前的问题时，也会适时给出跟进建议，帮助你衔接阅读思路。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;自动批注重点&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;阅读页面稳定后，AI 会复核少量关键原文，自动添加批注，并通过落笔动画呈现，帮助你抓住阅读重点。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;按策略标注&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;按照当前书籍的标注策略，自动标注当前可见原文中明确符合条件的内容，让阅读标记更贴合你的关注方向。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;双语阅读与翻译&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;生成并复核译文，辅助双语阅读，还可以提前翻译下一章，方便你在阅读原文时理解内容。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;导读与章节总结&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;生成导读、章节总结与相关学习内容，帮助你了解内容脉络、梳理章节重点，让阅读更有方向。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;书籍分析&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;分析书籍内容，推荐适合的阅读方式和辅助功能，帮助你判断这本书该怎么读、可以搭配哪些阅读工具。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;理解自检与练习&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;根据阅读内容生成自检问题与练习，检查理解情况，并提供批改反馈，帮助你发现尚未掌握的地方。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;书库助手&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;帮你查找书籍，并针对书库文件夹提出整理方案，让查书和整理书库更有条理。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;统一记录整理&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;检索并归纳已经保存的记录，整理阅读笔记，方便你回顾读过的内容与留下的想法。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;智能设置&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;通过文字或语音调整相关设置，也能解释 AI 用量，并打开需要你手动操作的配置卡片，让设置调整更方便。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;昨日总结&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;根据昨天实际阅读的内容与已保存的记录，生成阅读回顾，帮助你重新梳理昨日的重点与收获。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;今日发现&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;每天精选一篇与你阅读内容相关的外部文章，为阅读补充新的视角，发现值得继续了解的内容。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;自动长期记忆&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;从互动与阅读中自动提炼少量偏好，让后续提供的帮助更贴合你的阅读习惯与需求。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;扫描页面识别&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;使用支持视觉的 AI 模型识别扫描页面内容，为扫描版书籍的阅读提供辅助。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;智能朗读编排&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;提前判断人物与表达方式，配合调度可用声音，让朗读更贴合内容；播报过程不必等待 AI。&lt;/p&gt;
-&lt;p&gt;注：自动批注重点、按策略标注、智能朗读编排默认关闭，可按需开启。&lt;/p&gt;
+      <title>Antigravity 被封号了</title>
+      <link>https://www.v2ex.com/t/1260571</link>
+      <guid>v2ex-1260571</guid>
+      <pubDate>Sat, 28 Nov 2026 07:32:04 GMT</pubDate>
+      <description>&lt;p&gt;今天使用 Antigravity 的时候突然报&lt;br/&gt;
+This service has been disabled in this account for violation of Terms of Service. Please submit an appeal to continue using this product.&lt;/p&gt;
+&lt;p&gt;顿时心里一紧，联想到有使用 magpie 接入其他 agent，赶紧关停并谷歌解决方案。提交了申诉表也在开发社区提交了申请，目前还没结果。有老哥遇到过这种情况吗？有没有出结果的？能够申诉回来吗？自用了好几年的主账号，刚入手了黑五年费套餐，还没怎么蹬就遇到封号，肉疼啊。。。&lt;/p&gt;
+&lt;p&gt;ps：x 上有很多反映使用了 magpie 导致封号的，还没有反馈结果的，magpie 官方也在跟进。还以为 magpie 的机制应该比较稳，没想到谷歌对反代的封禁力度一点不逊色 Claude 对地区用户封禁的力度，目前就暂时别用 magpie 接 Antigravity 了。申诉不能加急，没有反馈，没有邮件通知，忐忑。。。&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -86,25 +24,6 @@
       <description>&lt;p&gt;前情提要：&lt;a href=&quot;https://www.v2ex.com/t/1258863&quot; rel=&quot;nofollow&quot;&gt;https://www.v2ex.com/t/1258863&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;没想到谷谷歌歌对老用户还挺好，老用户订阅五折，新用户六折&lt;/p&gt;
 &lt;p&gt;本来只是想早点用，没想到歪打正着，终于不是老用户是狗时间了&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>觉得 vibe coding 半天还不如直接花钱订阅成熟的软件</title>
-      <link>https://www.v2ex.com/t/1260459</link>
-      <guid>v2ex-1260459</guid>
-      <pubDate>Fri, 27 Nov 2026 14:56:22 GMT</pubDate>
-      <description>&lt;p&gt;就算开发者也在用 ai，不就相当于用户花一份钱买了未来一年作者的 token 用量么，比个人看 agent 吭哧吭哧跑既省钱又省时间&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>Antigravity 被封号了</title>
-      <link>https://www.v2ex.com/t/1260571</link>
-      <guid>v2ex-1260571</guid>
-      <pubDate>Sat, 28 Nov 2026 07:32:04 GMT</pubDate>
-      <description>&lt;p&gt;今天使用 Antigravity 的时候突然报&lt;br/&gt;
-This service has been disabled in this account for violation of Terms of Service. Please submit an appeal to continue using this product.&lt;/p&gt;
-&lt;p&gt;顿时心里一紧，联想到有使用 magpie 接入其他 agent，赶紧关停并谷歌解决方案。提交了申诉表也在开发社区提交了申请，目前还没结果。有老哥遇到过这种情况吗？有没有出结果的？能够申诉回来吗？自用了好几年的主账号，刚入手了黑五年费套餐，还没怎么蹬就遇到封号，肉疼啊。。。&lt;/p&gt;
-&lt;p&gt;ps：x 上有很多反映使用了 magpie 导致封号的，还没有反馈结果的，magpie 官方也在跟进。还以为 magpie 的机制应该比较稳，没想到谷歌对反代的封禁力度一点不逊色 Claude 对地区用户封禁的力度，目前就暂时别用 magpie 接 Antigravity 了。申诉不能加急，没有反馈，没有邮件通知，忐忑。。。&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -119,6 +38,14 @@ This service has been disabled in this account for violation of Terms of Service
 &lt;p&gt;或者说过两三年，这些卡会掉价进入普通用户市场&lt;/p&gt;
 &lt;p&gt;到时候不追求最新模型的普通用户，就能本地跑当前版本模型的无限 token&lt;/p&gt;
 &lt;p&gt;大家怎么看，预计无限 token 要多久进入家家户户&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>各位还会买 JetBrains 全家桶吗</title>
+      <link>https://www.v2ex.com/t/1260504</link>
+      <guid>v2ex-1260504</guid>
+      <pubDate>Sat, 28 Nov 2026 01:49:38 GMT</pubDate>
+      <description>&lt;p&gt;JetBrains 中国地区官网 在 12 月 12 日之前全系列半价，各位这次还会续费吗。&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -177,16 +104,13 @@ Bug 和建议：&lt;a href=&quot;https://github.com/shisaq/Poly/issues&quot; rel
 </description>
     </item>
     <item>
-      <title>社交圈太小，怎么才能认识更多异性？</title>
-      <link>https://www.v2ex.com/t/1260472</link>
-      <guid>v2ex-1260472</guid>
-      <pubDate>Fri, 27 Nov 2026 15:59:45 GMT</pubDate>
-      <description>&lt;p&gt;本人是个 i 人，有焦虑症躯体化的问题，目前有在吃药。性格比较内向，也不太擅长主动社交。&lt;/p&gt;
-&lt;p&gt;平时除了上班，基本都窝在出租屋里。每逢周末，不知道去哪儿，也不知道该做些什么，时间久了就感觉挺压抑的。&lt;/p&gt;
-&lt;p&gt;想改变一下目前的生活状态，扩大自己的社交圈，多认识一些朋友，却不知道该从哪里开始。&lt;/p&gt;
-&lt;p&gt;多参加社交活动？培养兴趣爱好？勇敢主动一点？还是通过相亲？&lt;/p&gt;
-&lt;p&gt;想请教各位老哥，你们平时都是通过什么方式认识异性的？如果有类似的经历，能否分享一些经验或建议？&lt;/p&gt;
-&lt;p&gt;感谢各位！&lt;/p&gt;
+      <title>指纹浏览器这个词是什么时候开始出现的? 好奇怪的叫法</title>
+      <link>https://www.v2ex.com/t/1260584</link>
+      <guid>v2ex-1260584</guid>
+      <pubDate>Sat, 28 Nov 2026 08:41:57 GMT</pubDate>
+      <description>&lt;p&gt;正常不应该是叫反指纹或者反追踪, 或者什么隔离之类的吗? &lt;/p&gt;
+&lt;p&gt;怎么搞下来指纹浏览器是避免被指纹追踪的..&lt;br/&gt;
+好奇怪的叫法&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -195,6 +119,15 @@ Bug 和建议：&lt;a href=&quot;https://github.com/shisaq/Poly/issues&quot; rel
       <guid>v2ex-1260547</guid>
       <pubDate>Sat, 28 Nov 2026 05:14:33 GMT</pubDate>
       <description>&lt;p&gt;转行过来的，在小公司蹲了 4 年。第一年通过自学 dotnet wpf 开发扎紧了上位机的岗位，然后 gpt 横空出世之后开发效率提高了很多，到现在直接 vibe coding 可以解决 99%的上位机问题。回想当年天天下班还要看教程学框架觉得自己像个原始人一样。但如今下位机（嵌入式）的同事在工作中定了通讯协议其实也可以 vibe 上位机出来，之前做过一点互联网后端的，看到隔壁组的现在都是 ai 全栈开发。好像找不到任何可以继续努力的方向了，如今公司业务也疲惫，客户拿不出钱和订单，转行也不知道还有什么机会。&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>买了 gemini pro 年会员，我后悔了。</title>
+      <link>https://www.v2ex.com/t/1260623</link>
+      <guid>v2ex-1260623</guid>
+      <pubDate>Sat, 28 Nov 2026 13:21:00 GMT</pubDate>
+      <description>&lt;p&gt;受到了一些评分账号的诱惑开通的，然后又受到了黑色星期五的促销诱惑。&lt;br/&gt;
+现在我后悔了，还是 gpt 和 claude 好用。&lt;/p&gt;
 </description>
     </item>
   </channel>
