@@ -4,26 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Sun, 29 Nov 2026 08:05:20 GMT</lastBuildDate>
-    <item>
-      <title>指纹浏览器这个词是什么时候开始出现的? 好奇怪的叫法</title>
-      <link>https://www.v2ex.com/t/1260584</link>
-      <guid>v2ex-1260584</guid>
-      <pubDate>Sat, 28 Nov 2026 08:41:57 GMT</pubDate>
-      <description>&lt;p&gt;正常不应该是叫反指纹或者反追踪, 或者什么隔离之类的吗? &lt;/p&gt;
-&lt;p&gt;怎么搞下来指纹浏览器是避免被指纹追踪的..&lt;br/&gt;
-好奇怪的叫法&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>买了 gemini pro 年会员，我后悔了。</title>
-      <link>https://www.v2ex.com/t/1260623</link>
-      <guid>v2ex-1260623</guid>
-      <pubDate>Sat, 28 Nov 2026 13:21:00 GMT</pubDate>
-      <description>&lt;p&gt;受到了一些评分账号的诱惑开通的，然后又受到了黑色星期五的促销诱惑。&lt;br/&gt;
-现在我后悔了，还是 gpt 和 claude 好用。&lt;/p&gt;
-</description>
-    </item>
+    <lastBuildDate>Sun, 29 Nov 2026 17:00:46 GMT</lastBuildDate>
     <item>
       <title>我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版</title>
       <link>https://www.v2ex.com/t/1260659</link>
@@ -45,6 +26,32 @@
 </description>
     </item>
     <item>
+      <title>Remote Buddy 现在功能变得越来越完善了</title>
+      <link>https://www.v2ex.com/t/1260668</link>
+      <guid>v2ex-1260668</guid>
+      <pubDate>Sun, 29 Nov 2026 02:25:33 GMT</pubDate>
+      <description>&lt;p&gt;之前一直是使用无线麦的，但是这个软件现在的发展，感觉跟我期望的越来越远了。&lt;/p&gt;
+&lt;p&gt;遥控搭子的目标很清晰：简单 + 够用。&lt;/p&gt;
+&lt;p&gt;最近给遥控搭子（Remote Buddy）更新了几项日常能用上的功能。最想分享的是：&lt;strong&gt;同一只遥控器，换个 App，按键就能换一套用法。&lt;/strong&gt;&lt;/p&gt;
+&lt;h3&gt;① 在 Chrome 滚网页，切到聊天就回消息&lt;/h3&gt;
+&lt;p&gt;G9N9N 现在内置 Safari 和 Chrome 的按键预设：上下键滚动，左右键前进后退，YouTube 键刷新，Netflix 键关闭当前标签页或窗口。切到聊天 App，同一颗键也可以设成发送消息，或一键填入常用语。&lt;/p&gt;
+&lt;p&gt;设置入口就在 &lt;strong&gt;「按键映射 → 适用应用」&lt;/strong&gt;。选好 App，再给想改的按键设置单击、双击或长按。只改一颗也行，其余按键继续用默认设置。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;Chrome 按键映射：橙色标出了浏览器专用的按键&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://remote.zfdang.com/assets/screenshots/mapping-zh.jpg?v=261129screens&quot;/&gt;&lt;/p&gt;
+&lt;h3&gt;② 键盘和遥控器，可以交替说&lt;/h3&gt;
+&lt;p&gt;以豆包为例，麦克风选「自动检测」后，按键盘可以用电脑麦克风，拿起遥控器也能用遥控器收音。现在向导会优先提示试试自动选麦，没有自动选项或收不到遥控器声音时，再手动选 Remote Buddy Mic。Typeless 也补了快捷键和选麦的图文步骤。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;以豆包为例的输入法集成界面&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://remote.zfdang.com/assets/screenshots/integration-zh.jpg?v=261129screens&quot;/&gt;&lt;/p&gt;
+&lt;h3&gt;③ 还有几个顺手的小更新&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;通用页可以一眼看到权限、遥控器连接和输入法集成的状态。配置完会回到刚才打开的设置页。&lt;/li&gt;
+&lt;li&gt;「最小化窗口」也可以绑到遥控器按键上了。&lt;/li&gt;
+&lt;li&gt;修了部分 G9N9N 兼容款轻点语音键后，没能进入免提收音的问题。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;如果你手边有支持的遥控器，可以先从 Chrome 预设试起。我也想看看，你们最想把哪颗键改成什么？&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://remote.zfdang.com/&quot; rel=&quot;nofollow&quot;&gt;遥控搭子官网&lt;/a&gt; · &lt;a href=&quot;https://github.com/zfdang/remote-buddy/releases&quot; rel=&quot;nofollow&quot;&gt;版本更新记录&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;#遥控搭子 #RemoteBuddy #Mac 效率工具 #按键映射 #开源软件&lt;/p&gt;
+</description>
+    </item>
+    <item>
       <title>Claude 付完款就弹 kyc～</title>
       <link>https://www.v2ex.com/t/1260687</link>
       <guid>v2ex-1260687</guid>
@@ -55,25 +62,33 @@
 </description>
     </item>
     <item>
-      <title>最近的 Codex 是不是越来越容易失焦：没规划、丢上下文，越改越偏？</title>
-      <link>https://www.v2ex.com/t/1260636</link>
-      <guid>v2ex-1260636</guid>
-      <pubDate>Sat, 28 Nov 2026 14:37:34 GMT</pubDate>
-      <description>&lt;p&gt;最近的 codex 经常出现这种情况，是吗？&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;没有整体规划&lt;/li&gt;
-&lt;li&gt;上下文似乎丢失或者失焦&lt;/li&gt;
-&lt;li&gt;越改越错(越纠偏越失去任务目标)&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;img alt=&quot;codex online&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/Puhqp2c.png&quot;/&gt;&lt;/p&gt;
+      <title>mac 有必要更新系统吗</title>
+      <link>https://www.v2ex.com/t/1260701</link>
+      <guid>v2ex-1260701</guid>
+      <pubDate>Sun, 29 Nov 2026 05:41:49 GMT</pubDate>
+      <description>mac 有必要更新系统吗</description>
+    </item>
+    <item>
+      <title>想知道现在大学软件工程专业还教编程吗</title>
+      <link>https://www.v2ex.com/t/1260719</link>
+      <guid>v2ex-1260719</guid>
+      <pubDate>Sun, 29 Nov 2026 08:42:38 GMT</pubDate>
+      <description>&lt;p&gt;上学那会（15 年左右），学的 java 课程还是落后于工作中真实运用技术好几年的内容，不知道现在都用 ai 写了，大学课程有没有发生什么变化&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>几个月没关注，GPT 已经跟国模坐一桌了吗？</title>
-      <link>https://www.v2ex.com/t/1260648</link>
-      <guid>v2ex-1260648</guid>
-      <pubDate>Sat, 28 Nov 2026 17:16:17 GMT</pubDate>
-      <description>&lt;p&gt;今天看到大家的讨论，有不少人的意思是 GPT 已经不行了，这是真的假的？我一直开着 Pro 100 刀在用。如果真的不行了，除了 Claude 以外，现在的平替方案是啥？&lt;/p&gt;
+      <title>我用 agy 和 codex cli , 我如何一个问题让他们两个来回讨论? 现在是 来回 paste 好累</title>
+      <link>https://www.v2ex.com/t/1260689</link>
+      <guid>v2ex-1260689</guid>
+      <pubDate>Sun, 29 Nov 2026 04:26:57 GMT</pubDate>
+      <description>我用 agy 和 codex cli , 我如何一个问题让他们两个来回讨论? 现在是 来回 paste 好累</description>
+    </item>
+    <item>
+      <title>现在买年费 google ai pro 值吗？</title>
+      <link>https://www.v2ex.com/t/1260688</link>
+      <guid>v2ex-1260688</guid>
+      <pubDate>Sun, 29 Nov 2026 04:12:34 GMT</pubDate>
+      <description>&lt;p&gt;一年算下来 1200，好像还可以。一直用 gptpro，还买用过谷歌的 agy。有点纠结。gpt 最近好傻，还动不动思考一小时啥也不干。🤣&lt;/p&gt;
 </description>
     </item>
     <item>
