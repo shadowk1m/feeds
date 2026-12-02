@@ -4,133 +4,190 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Tue, 01 Dec 2026 06:15:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:12:22 GMT</lastBuildDate>
     <item>
-      <title>工作快十年了，才攒了不到 20 个，是不是拉完了</title>
-      <link>https://www.v2ex.com/t/1260954</link>
-      <guid>v2ex-1260954</guid>
-      <pubDate>Mon, 30 Nov 2026 07:05:53 GMT</pubDate>
-      <description>&lt;p&gt;看到一个老哥，工作四五年攒了一百多个，想想自己工资一万出头，工作快十年了，才攒了不到 20 个。无房、无车、无不良爱好、无购置任何资产，除了谈对象估计花了也有个大几万、健身买课花了五六万，偶尔旅个游，买个电子产品大几万，其他想不起来花哪儿了，平时吃喝方面还算比较舍得，一个月吃饭两三千估计有的。&lt;/p&gt;
+      <title>独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码</title>
+      <link>https://www.v2ex.com/t/1261381</link>
+      <guid>v2ex-1261381</guid>
+      <pubDate>Tue, 01 Dec 2026 13:38:31 GMT</pubDate>
+      <description>&lt;p&gt;大家好，我是 AuraPlayer 的作者。&lt;/p&gt;
+&lt;p&gt;家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。&lt;/p&gt;
+&lt;p&gt;App Store 直达：&lt;a href=&quot;https://apps.apple.com/cn/app/id6819907024&quot; rel=&quot;nofollow&quot;&gt;https://apps.apple.com/cn/app/id6819907024&lt;/a&gt; （搜 AuraPlayer 也能找到）&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;🎬 刮削是我下力气最多的地方&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;▶️ 播放上该有的都有&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;MKV、HEVC、4K、杜比视界直接放；BDMV、ISO 蓝光原盘直读；外挂字幕自动匹配，匹配不上还能在线搜；支持 DLNA 投屏。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🗄 连接 NAS 不折腾&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;SMB / WebDAV / FTP 直连，群晖、威联通、绿联、极空间、铁威马、飞牛都能直接用；Emby / Jellyfin / Plex / 飞牛的影视服务器一键添加。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;🎵 还做了个音乐库&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;FLAC / DSD / APE 无损直接播，NAS 里的曲库不用导来导去。说实话这是我做这个 App 的私心，实在受够了看电影一个 App、听歌一个 App。音乐这块还比较新，欢迎多提意见。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;💰 价格&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;终身 98&lt;/strong&gt;，一次买断&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;年付 68&lt;/strong&gt;，首年 48（到 12 月 30 号）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;月付 12&lt;/strong&gt;，有 7 天免费试用&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;哪种会员都是全功能，没有二次收费。Apple TV 版在做，上线后自动包含，老用户不加价。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;🎁 送码&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;按楼层分组抽：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;帖子每 10 层楼一组（重复盖楼会去重），每组随机抽 1 位送&lt;strong&gt;终身&lt;/strong&gt;，共 20 个名额，到第 200 楼封顶&lt;/li&gt;
+&lt;li&gt;把你的邮箱 base64 之后回在帖子里即可参与抽奖（命令行一行搞定：&lt;code&gt;echo -n &#39;你的邮箱&#39; | base64&lt;/code&gt;），中奖的层主，我会把兑换码发到你邮箱&lt;/li&gt;
+&lt;li&gt;优惠码有效期至 12 月 4 日，到期未兑换会重新在同组抽取另一个用户顺延使用&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;截图&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;新版本已经适配 iPhone Duo，放几张折叠屏的截图&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/zgWIROj.png&quot;/&gt;&lt;br/&gt;
+&lt;img alt=&quot;&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/wfIU908.png&quot;/&gt;&lt;br/&gt;
+&lt;img alt=&quot;&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/ewWUAGl.png&quot;/&gt;&lt;br/&gt;
+&lt;img alt=&quot;&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/cb1Z7V2.png&quot;/&gt;&lt;br/&gt;
+&lt;img alt=&quot;&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/r8fswgK.png&quot;/&gt;&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>焦虑症又有点严重了</title>
-      <link>https://www.v2ex.com/t/1261123</link>
-      <guid>v2ex-1261123</guid>
-      <pubDate>Tue, 01 Dec 2026 01:08:07 GMT</pubDate>
-      <description>&lt;p&gt;之前发作过一段时间，相对严重，去看医生，开了点抗抑郁和焦虑的药，吃了一颗那个副作用差点没给我送走，吐了几次。坚决不吃了。&lt;/p&gt;
-&lt;p&gt;后面轮番发作，着实难受，心理咨询，八段锦，看各种书，儒释道里面都去找过解法。中西方文化都去扣过门。慢慢好转。好了比较长一段时间。&lt;/p&gt;
-&lt;p&gt;最近因为工作的原因，压力逐渐累积，又有点复苏的痕迹，身体反应开始有点体现。&lt;/p&gt;
-&lt;p&gt;问问大家，有没有天涯沦落人&lt;/p&gt;
+      <title>减少开支，家里宽带电信换了联通有感</title>
+      <link>https://www.v2ex.com/t/1261204</link>
+      <guid>v2ex-1261204</guid>
+      <pubDate>Tue, 01 Dec 2026 03:41:47 GMT</pubDate>
+      <description>&lt;p&gt;原来是 59 元的江苏电信 50g 流量 1000 分钟通话，宽带 500mbps，上行 70mbps，（不是主卡）&lt;br/&gt;
+换了一个限定的联通套餐 19 元 70g 流量 900 通话和免费 300mbps,上行 30mbps。体感上晚高峰的时候，上行会有点限速，然后跨网使用 cn2 或者使用 9929 感觉抖动和延迟都比电信的略高，有点后悔了。。。&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>全网看到“张雪”两个字就想屏蔽</title>
-      <link>https://www.v2ex.com/t/1261059</link>
-      <guid>v2ex-1261059</guid>
-      <pubDate>Mon, 30 Nov 2026 12:32:57 GMT</pubDate>
-      <description>&lt;p&gt;不知道从什么时候开始，冒出来个张雪机车，铺天盖地的张雪，看到就烦，ithome，&lt;a href=&quot;http://mydrivers.com&quot; rel=&quot;nofollow&quot;&gt;mydrivers.com&lt;/a&gt; 已经屏蔽完了，没想到抽屉又能刷到这货。到底在火什么，跟 it 有半毛钱关系？&lt;/p&gt;
+      <title>把笔记本电脑当台式机用的朋友多么？</title>
+      <link>https://www.v2ex.com/t/1261219</link>
+      <guid>v2ex-1261219</guid>
+      <pubDate>Tue, 01 Dec 2026 04:34:57 GMT</pubDate>
+      <description>&lt;p&gt;听说不少码农笔记本 24 小时开机，笔记本散热没台式机好，这么用，是不是会降低笔记本电脑的使用寿命？&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>牛市要来了！股票 ETF 免五券商火热开通中！抽键盘迈从 Ace 68 V2</title>
-      <link>https://www.v2ex.com/t/1261121</link>
-      <guid>v2ex-1261121</guid>
-      <pubDate>Tue, 01 Dec 2026 00:59:05 GMT</pubDate>
-      <description>&lt;p&gt;果然 3400 点抄底了，哈哈，有没有胆子大的朋友抄底了？&lt;br/&gt;
-⚠️这周抽键盘迈从 Ace 68 V2&lt;br/&gt;
-⚠️回帖即可参与抽奖！&lt;br/&gt;
-⚠️大笑脸开户，股票基金 etf 最低费率，etf 低至“万 0.5 免五”，欢迎来开！&lt;br/&gt;
-⚠️大笑脸开户推荐：&lt;br/&gt;
-YH 证券：ETF 万 0.5 免 5 [etf 费率最低，打新，纳指，宽基，逆回购 1 折，新手必备]&lt;br/&gt;
-GTHT ： ETF 万 0.5 免 5 [etf 费率低，头部券商]&lt;br/&gt;
-GD 证券： 万 1 免 5 [低门槛股票 etf 双免 5,龙头券商]&lt;br/&gt;
-DB 证券： 万 0.641 免 5 [国企券商，股票 etf 费率都很低]&lt;br/&gt;
-GX 证券： 万 0.851 免 5 [头部龙头券商，综合费率也很低]&lt;/p&gt;
-&lt;p&gt;⚠️大笑脸联系方式和最新券商表格清单，随时更新 &lt;a href=&quot;http://www.daxiaolian.com&quot; rel=&quot;nofollow&quot;&gt;www.daxiaolian.com&lt;/a&gt;&lt;br/&gt;
-备用链接 &lt;a href=&quot;https://shimo.im/docs/rp3OMVG1KaCV6Lkm&quot; rel=&quot;nofollow&quot;&gt;https://shimo.im/docs/rp3OMVG1KaCV6Lkm&lt;/a&gt;&lt;br/&gt;
-备用联系方式 Z2FveWEyNTAw&lt;br/&gt;
-ZHhnODg0NA==&lt;/p&gt;
+      <title>Codex 明天上午 8 点重置</title>
+      <link>https://www.v2ex.com/t/1261254</link>
+      <guid>v2ex-1261254</guid>
+      <pubDate>Tue, 01 Dec 2026 06:28:11 GMT</pubDate>
+      <description>&lt;p&gt;Tibo 回来了，刚发了推，明天太平洋时间下午 4 点，换算了下应该是明天早上 8 点重置。&lt;/p&gt;
+&lt;p&gt;还有比较多额度的老哥可以站起来蹬了。&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>谷歌邮箱注册难度直线上升了</title>
-      <link>https://www.v2ex.com/t/1261032</link>
-      <guid>v2ex-1261032</guid>
-      <pubDate>Mon, 30 Nov 2026 10:25:56 GMT</pubDate>
-      <description>&lt;p&gt;之前注册后，都是没啥问题直接使用的。&lt;/p&gt;
-&lt;p&gt;最近发现新注册的账号必须手机扫码发验证码进行验证，而且老的账号登录时也会让你验证，这是风控变严了吗？&lt;/p&gt;
-&lt;p&gt;有没有老哥抬一手，教一下比较安全的注册谷歌邮箱的办法啊。&lt;/p&gt;
+      <title>全开源的纯 Go 渲染的轻量不弱的代码编辑器 - Huncrow，支持三端，毫秒级启动、低内存，LSP、Git 等均支持（评论回复随机抽 50 名回复用户送 50$V2EX）</title>
+      <link>https://www.v2ex.com/t/1261432</link>
+      <guid>v2ex-1261432</guid>
+      <pubDate>Wed, 02 Dec 2026 00:45:06 GMT</pubDate>
+      <description>&lt;h2&gt;介绍&lt;/h2&gt;
+&lt;p&gt;Huncrow 是一款为 macOS、Windows 与 Linux 打造的纯原生代码编辑器。&lt;/p&gt;
+&lt;p&gt;告别 Electron 与浏览器内核——毫秒级启动、内存占用低至 80 MB，却完整内置 LSP 智能补全、Git 提交图谱、分屏编辑、Markdown 预览与原生终端，轻而不弱。&lt;/p&gt;
+&lt;p&gt;且支持直接从 Vscode 导入项目数据，赶快试试吧 😁&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&quot;https://huncrow.com&quot; rel=&quot;nofollow&quot;&gt;https://huncrow.com&lt;/a&gt;&lt;br/&gt;
+Github：&lt;a href=&quot;https://github.com/Licoy/huncrow&quot; rel=&quot;nofollow&quot;&gt;https://github.com/Licoy/huncrow&lt;/a&gt;&lt;br/&gt;
+下载：&lt;a href=&quot;https://huncrow.com/download/&quot; rel=&quot;nofollow&quot;&gt;https://huncrow.com/download/&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;截图&lt;/h2&gt;
+&lt;p&gt;&lt;img alt=&quot;image.png&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://s3.ap-tokyo-2.megas4.com/lotek4kvdldmsi7bcqlu5uekid66gkw5yt6jo/piclink-cn/2026/12/02/PxacBZtl.png&quot;/&gt;&lt;br/&gt;
+&lt;img alt=&quot;image.png&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://s3.ap-tokyo-2.megas4.com/lotek4kvdldmsi7bcqlu5uekid66gkw5yt6jo/piclink-cn/2026/12/02/DEHXEJd7.png&quot;/&gt;&lt;br/&gt;
+&lt;img alt=&quot;image.png&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://s3.ap-tokyo-2.megas4.com/lotek4kvdldmsi7bcqlu5uekid66gkw5yt6jo/piclink-cn/2026/12/02/HOR0wyTW.png&quot;/&gt;&lt;br/&gt;
+&lt;img alt=&quot;image.png&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://s3.ap-tokyo-2.megas4.com/lotek4kvdldmsi7bcqlu5uekid66gkw5yt6jo/piclink-cn/2026/12/02/GVbKAQvB.png&quot;/&gt;&lt;br/&gt;
+&lt;img alt=&quot;image.png&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://s3.ap-tokyo-2.megas4.com/lotek4kvdldmsi7bcqlu5uekid66gkw5yt6jo/piclink-cn/2026/12/02/TEFbo0Zy.png&quot;/&gt;&lt;/p&gt;
+&lt;h2&gt;评论福利&lt;/h2&gt;
+&lt;p&gt;截止北京时间今日 21 点，随机抽取评论区 50 名回复者每位赠送 50 $V2EX ，注意若未绑定 SOL 则无法发放，视为无效，逾期不补。&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>自用省钱・分享赚钱・66API 强势来袭！🚀</title>
-      <link>https://www.v2ex.com/t/1261027</link>
-      <guid>v2ex-1261027</guid>
-      <pubDate>Mon, 30 Nov 2026 10:14:21 GMT</pubDate>
-      <description>&lt;p&gt;💎 为什么选择 66API？&lt;br/&gt;
-━━━━━━━━━━━━━━━&lt;br/&gt;
-✅ 全品类模型一站接入，海量商家比价，价格更低&lt;br/&gt;
-✅ 新用户注册 立送 10 元额度，零门槛体验&lt;br/&gt;
-✅ 充值福利加码，赠金叠加更划算&lt;br/&gt;
-✅ 高额推广佣金，五级裂变 + 阶段性奖励，人脉变收益&lt;br/&gt;
-✅ 企业级稳定，价格锁定，不随意替换线路&lt;/p&gt;
-&lt;p&gt;🔗 立即加入：&lt;a href=&quot;http://www.66api.ai&quot; rel=&quot;nofollow&quot;&gt;www.66api.ai&lt;/a&gt;&lt;br/&gt;
-🎟️ 填写邀请码：666&lt;/p&gt;
-&lt;p&gt;开启省钱 + 赚钱双通道，越早加入收益越可观！&lt;/p&gt;
+      <title>资产太分散每次都要翻好几个 App，自己写了个本地资产管理工具，想请教下大家做这个有意义吗？</title>
+      <link>https://www.v2ex.com/t/1261435</link>
+      <guid>v2ex-1261435</guid>
+      <pubDate>Wed, 02 Dec 2026 01:00:27 GMT</pubDate>
+      <description>&lt;p&gt;RT，最近断断续续写了个开源的个人资产管理工具（叫 Mokubo / 默簿），覆盖 &lt;strong&gt;Web、桌面 App 和手机 App&lt;/strong&gt; 多端，现在雏形已经能跑了，但越往深做越有点不确定，想发上来请教下各位 V 友：这个方向到底有没有意义？拍砖越狠越好。&lt;/p&gt;
+&lt;h3&gt;先说我自己的痛点&lt;/h3&gt;
+&lt;p&gt;我的钱和资产放得非常分散：几张储蓄卡、支付宝、微信、信用卡欠款、券商里的股票基金、还有一些定期/黄金之类的。每次想知道自己现在到底有多少钱、欠多少钱，就得把手机里七八个 App 挨个点开，心算或者拿计算器加一遍，有时候翻完一圈自己还是糊涂的。&lt;/p&gt;
+&lt;p&gt;试过一圈现成的方案，总觉得差点意思：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日常记账 App（钱迹、鲨鱼、一木这类）&lt;/strong&gt;：更偏向记每顿饭花了多少钱，多币种和投资/实物这类多资产汇总比较弱，而且财务数据都存在厂商云端。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;开源工具（Beancount / Firefly III / Actual Budget）&lt;/strong&gt;：Beancount 很强，但复式记账门槛太高，我试过几次都记断了；另外几款偏向欧美银行同步和预算，手机端体验也一般。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Excel / Numbers&lt;/strong&gt;：最自由，但手机上更新太折腾，时间一长表和历史记录就乱了。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;我现在打算怎么做（以及已经做了的部分）&lt;/h3&gt;
+&lt;p&gt;核心思路就两点：&lt;strong&gt;默认纯本地离线&lt;/strong&gt; + &lt;strong&gt;盘点优先，记账可选&lt;/strong&gt;。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;覆盖 Web + 桌面 App + 手机 App 多端&lt;/strong&gt;：桌面 App（Tauri）和手机 App（Expo / iOS &amp;amp; Android）默认直接写本地 SQLite，免注册、断网可用；Web 端支持浏览器直接使用或搭配自部署访问。有 NAS 或服务器的话支持 Docker Compose 一键自部署多端同步，后面也在做家庭共享账本（私人账和家庭共同账分开）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;不强迫逐笔记账&lt;/strong&gt;：如果你只想定期搞清楚「手里有多少钱、分布在哪、比上个月变了多少」，每月底花几分钟更新下各账户余额和持仓份额就行；如果平时也想细记收支、转账、信用卡还款和订阅，同样支持（做了多语言自然语言速记）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;目前还缺的&lt;/strong&gt;：自动行情（A 股/ETF/基金/黄金）还没接完，国内银行和券商也没法自动同步，现阶段主要靠手动盘点更新，后面计划补 CSV / 对账单导入。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;真正纠结的几个问题&lt;/h3&gt;
+&lt;p&gt;写到一半有点担心自己在「程序员自嗨造轮子」，想听听大家的真实想法：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;没有国内银行/支付宝/券商的自动同步，靠定期手动盘点余额，大家能坚持下来吗？&lt;/strong&gt; 还是说这玩意注定用两个月就吃灰？&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;大家平时资产分散的时候，是怎么看自己总资产的？&lt;/strong&gt; Excel、某款 App，还是根本不怎么算？现在用的方案最让你烦的是什么？&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;「单人纯本地 / 自部署」和「和家人共用账本」&lt;/strong&gt;，哪个对你来说更刚需？&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;已经有 Excel、Beancount、Firefly III、MoneyWiz 这些老牌工具了&lt;/strong&gt;，再做一个主打「离线 + 多端 + 界面克制」的个人资产盘点工具，还有没有继续打磨的价值？&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;如果大家觉得这就是个伪需求，趁早劝退我，我也好及时止损 😂；如果正好戳中了你的痛点，也欢迎说说你最想要什么功能。多谢各位！&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;桌面 App&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://static-qiniu.mrong.me/img/2026/12/1ffb38.webp&quot;/&gt;&lt;br/&gt;
+&lt;img alt=&quot;手机 App&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://static-qiniu.mrong.me/img/2026/12/2f0851.webp&quot;/&gt;&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>工作了 16 年第一次税前百万</title>
-      <link>https://www.v2ex.com/t/1261174</link>
-      <guid>v2ex-1261174</guid>
-      <pubDate>Tue, 01 Dec 2026 02:46:31 GMT</pubDate>
-      <description>&lt;p&gt;受益于一笔到期的股权，也算实现了一个小成就。&lt;br/&gt;
-最近几年身边每个季度都在裁人换新，有时焦虑有时认命有时不甘，最近每天到工位第一件事读一遍滕王阁序，渐渐有了宿命论的倾向。&lt;/p&gt;
+      <title>想搞个机器部署本地大模型供全家流畅使用，用什么方案比较好？</title>
+      <link>https://www.v2ex.com/t/1261398</link>
+      <guid>v2ex-1261398</guid>
+      <pubDate>Tue, 01 Dec 2026 15:12:18 GMT</pubDate>
+      <description>&lt;p&gt;今晚吃饭给家里的财主介绍大模型，听得他上头了，说要支持一下。一家老小大概有 10 人，基本就是我一天要写 8-10 小时代码，其他大人查各种资料写作，小孩子各种查作业和做一些小编程项目。预算尽量控制在 80 万？最多不要超过 100 万。当然有省钱方案更好。&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>真的服了，只装了个 360 压缩，后台偷偷给我塞了个隐身的 360 卫士</title>
-      <link>https://www.v2ex.com/t/1261070</link>
-      <guid>v2ex-1261070</guid>
-      <pubDate>Mon, 30 Nov 2026 12:59:39 GMT</pubDate>
-      <description>&lt;p&gt;今天翻主路由的 AdGuard Home 日志，发现内网有个 IPv6 地址每隔 60 秒就准时查一次 &lt;code&gt;&lt;a href=&quot;http://s.360.cn&quot; rel=&quot;nofollow&quot;&gt;s.360.cn&lt;/a&gt;&lt;/code&gt;（A 和 AAAA 各查一遍），因为被规则拦了收不到回应，就在那每分钟死循环重试。&lt;/p&gt;
-&lt;p&gt;我还纳闷家里哪台设备装了 360，进路由器拿 IPv6 查邻居表对到 MAC，再翻 DHCP 租约一看，居然是我自己的 Windows 电脑。&lt;/p&gt;
-&lt;p&gt;开了下 Windows 自带的 DNS 客户端日志抓了一分钟进程，抓出来一看直接傻眼：&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;C:\Program Files (x86)\360\360safe\safemon\360tray.exe&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;我电脑压根就没装过 360 安全卫士，唯一沾边的就是装过一个 360 压缩。最恶心的是，它不仅桌面没图标、右下角没托盘，连控制面板和设置里的“已安装的应用”列表里都完全查不到这玩意，纯后台隐身跑。要不是主路由挂了 AdGuard Home 顺手瞄了一眼，鬼知道它在我后台常驻了多久。&lt;/p&gt;
-&lt;p&gt;刚才去 &lt;code&gt;C:\Program Files (x86)\360\360safe&lt;/code&gt; 目录底下翻出 &lt;code&gt;uninst.exe&lt;/code&gt; 给卸了，再回 AdGuard Home 盯着看了几分钟，彻底清净了，&lt;code&gt;&lt;a href=&quot;http://s.360.cn&quot; rel=&quot;nofollow&quot;&gt;s.360.cn&lt;/a&gt;&lt;/code&gt; 一条都没再冒出来。&lt;/p&gt;
-&lt;p&gt;发出来给各位提个醒，电脑上装过 360 压缩（或者鲁大师之类）的，没事去 &lt;code&gt;C:\Program Files (x86)\360&lt;/code&gt; 看一眼，说不定里面早就多出来个 &lt;code&gt;360safe&lt;/code&gt; 在默默刷日活。有的话别直接强删文件夹，运行里面的 &lt;code&gt;uninst.exe&lt;/code&gt; 卸载。&lt;/p&gt;
-&lt;p&gt;顺手把刚才在 Windows 里抓 DNS 发包进程的命令留这，以后抓流氓进程挺好使（管理员 PowerShell 跑，查完记得把日志关了）：&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&quot;language-powershell&quot;&gt;# 开启日志
-wevtutil sl Microsoft-Windows-DNS-Client/Operational /e:true
-
-# 等一分钟后查具体域名是哪个进程发的
-Get-WinEvent -LogName &quot;Microsoft-Windows-DNS-Client/Operational&quot; -FilterXPath &quot;*[System[EventID=3006]]&quot; -ErrorAction SilentlyContinue |
-Where-Object { $_.Message -match &quot;s\.360\.cn&quot; -or $_.Properties[0].Value -match &quot;s\.360\.cn&quot; } |
-Select-Object -First 5 TimeCreated, ProcessId, @{N=&#39;Name&#39;;E={(Get-Process -Id $_.ProcessId -ErrorAction SilentlyContinue).Name}}, @{N=&#39;Path&#39;;E={(Get-Process -Id$_.ProcessId -ErrorAction SilentlyContinue).Path}} |
-Format-Table -AutoSize
-
-# 查完关掉
-wevtutil sl Microsoft-Windows-DNS-Client/Operational /e:false
-&lt;/code&gt;&lt;/pre&gt;
+      <title>荣耀手机可真特么是个广告机</title>
+      <link>https://www.v2ex.com/t/1261198</link>
+      <guid>v2ex-1261198</guid>
+      <pubDate>Tue, 01 Dec 2026 03:26:54 GMT</pubDate>
+      <description>&lt;p&gt;竟然把营销广告推送服务集成到短信中，关闭入口还特别深，用手机广告关闭插件都没把这个恶心的短信中的营销给关掉，找客服还一直引导着让我先只拒收就行，强烈要求下才给说关闭的操作入口，太恶心了&lt;br/&gt;
+1.png &lt;a href=&quot;https://i.imgur.com/w0imU0A.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/w0imU0A.png&quot;/&gt;&lt;/a&gt;&lt;br/&gt;
+2_400K.jpg &lt;a href=&quot;https://i.imgur.com/C9msgpj.jpeg&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/C9msgpj.jpeg&quot;/&gt;&lt;/a&gt;&lt;br/&gt;
+3_400K.jpg &lt;a href=&quot;https://i.imgur.com/6Kg1ucr.jpeg&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/6Kg1ucr.jpeg&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>谁能想到四年前今天，这条推文开启了 AI 时代</title>
-      <link>https://www.v2ex.com/t/1261135</link>
-      <guid>v2ex-1261135</guid>
-      <pubDate>Tue, 01 Dec 2026 01:34:11 GMT</pubDate>
-      <description>&lt;p&gt;短短四年，咱们的生活娱乐和工作都被彻底重塑了&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://i.imgur.com/Btcfbmq.jpeg&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/Btcfbmq.jpeg&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>目前公司厕所现状</title>
-      <link>https://www.v2ex.com/t/1260972</link>
-      <guid>v2ex-1260972</guid>
-      <pubDate>Mon, 30 Nov 2026 07:58:02 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href=&quot;//i.v2ex.co/xbT4JZe3l.jpeg&quot; target=&quot;_blank&quot; title=&quot;在新窗口打开图片 xbT4JZe3l.jpeg&quot;&gt;&lt;img class=&quot;embedded_image&quot; src=&quot;//i.v2ex.co/xbT4JZe3l.jpeg&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
+      <title>假如现在我刚毕业的那一年，我会持续这些什么事情让我过得好一点</title>
+      <link>https://www.v2ex.com/t/1261442</link>
+      <guid>v2ex-1261442</guid>
+      <pubDate>Wed, 02 Dec 2026 01:12:38 GMT</pubDate>
+      <description>&lt;p&gt;前段时间有一个小伙伴私信问我，自己计算机专业，感觉现在 AI 可以完全代替他们的作业和论文，问我这个行业还有没有前景，以及对未来的一些建议。&lt;/p&gt;
+&lt;p&gt;我在想假如现在是刚毕业的那一年，我会怎么做让自己未来之路少踩坑，走得顺一点，当然自己见识浅薄有限，欢迎交流。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;肯定还是会选择计算机方向，然后选择自己最感兴趣的子方向，借助 AI 协作极大放大这一块的效果，好比一毕业就有一种带团队干活的感觉。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;选择北上深杭这样技术氛围好，科技行业多的城市，假如学历和技术足够厉害，就去北京清华以南北大以东学院路以西大钟寺以北这个区域内找一个合适的 AI 公司工作，这样对于 AI 大模型的敏锐度会远高于其他的地方。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;工作时候，快速完成工作，愿意投资好的 AI  Token 帮助自己快速做好事情，对于自己感兴趣的项目做到 150%的效果，对于不感兴趣的项目做到 80 分合格但是效率最高，不浪费时间，这样才有时间去学习更多的东西，非常积极的拥抱新事物，愿意花钱投资最好 AI 的使用。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;把工资的一半拿来投资 VOO、QQQ，当做定投，当然也可以选择自己极度看好的一两个科技公司，比如特斯拉、英伟达、苹果这种，不碰任何 A 股、港股，不投机。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;更早的时候找到自己的另一半，不要拖到工作几年以后，多看另一半处理问题时候的能力和耐心，在意你的感受，乐观，出什么事情都站到你这边的那个。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;不要借钱任何人包括亲戚、同学、老乡，借钱会让年轻的你心情不好，不要炫耀自己赚了多少钱，也不乱花钱，先让自己的第一桶金能够到你感觉即使 2 年不工作也可以过得很舒服的地步。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;保持持续学习，持续交流，持续创造一些好玩的东西给到社区、圈子、推特，不逐利的去做自己的 GitHub、X 等账号，形成自己的个人品牌，永远抱着用户是好人的心态去提供服务。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;专业工作之外，培养自己的兴趣点，可以去上一些课，不管是摄影、乐器、运动甚至是跑步骑行这种，这样会让你工作之外，不会太无聊，也会让你可以多出去走走。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;身体健康永远放到第一位，睡眠很重要，一定不要熬夜，不要久坐，多喝水，多走走挺好的，以及工作不要干太猛，别一鼓作气，再而衰，三而竭，把自己可以工作的战线拉得更长一点。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;最终尽早找到自己让自己不上班的自由之路，可以工作但是可以不上班，通过自己的兴趣、专业、特长、学习去赚钱，并持续的在这个过程提高自己，很高兴的把钱赚了。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
 </description>
     </item>
   </channel>
