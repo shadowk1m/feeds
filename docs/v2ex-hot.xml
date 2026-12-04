@@ -4,185 +4,132 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Thu, 03 Dec 2026 02:46:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:42:15 GMT</lastBuildDate>
     <item>
-      <title>是否要离婚</title>
-      <link>https://www.v2ex.com/t/1261774</link>
-      <guid>v2ex-1261774</guid>
-      <pubDate>Thu, 03 Dec 2026 01:25:14 GMT</pubDate>
-      <description>&lt;p&gt;需要老哥的指点。&lt;br/&gt;
-结婚多年了，之前非常相爱，但是后面由于有了孩子，老人帮忙带孩子引发了很多家庭矛盾，最近几年我又在异地工作，周末回家，有时候她的情绪接不住。&lt;br/&gt;
-去年初打电话给我控诉家庭委屈的，哭了很久，说我们的关系已经变了。&lt;br/&gt;
-过了一个月给我打电话说有男同事 a 骚扰她，并且她已经和 a 的老婆说了，说让她老婆管着 a 点，a 的老婆要给我打电话，后面这事不了了之了。&lt;br/&gt;
-今年她和同事 a 一块出差，一块吃饭，在同一个酒店开了两间房，我和老婆晚上还开视频，我还叮嘱她无论谁敲门都不要开。但是晚上同事 a 敲开了我老婆房间的门，同事 a 说要和老婆离婚，想发生关系被我老婆以给同事 a 老婆打电话为由阻止了。男同事 a 拍了他和我老婆的合照，并且还有他自己的下体照，老婆回家后被我发现回收站里的照片。&lt;br/&gt;
-事情发生后，老婆和我一块想办法惩罚同事 a，我给同事 a 打电话，强制让他给他老婆说明情况并且约在了小公园见面。同事 a 的老婆当着我们的面给同事 a 好几巴掌，我也打了几下同事 a 以及我老婆，达成的结果是同事 a 主动调离现有岗位。后面同事 a 的老婆把情况给他父母说了，家庭地位一点也没有了，后面我有一次去他们公司找他，他在我面前自己扇了很多巴掌，表现的痛改前非。&lt;br/&gt;
-我这边和老婆反反复复一个月提了很多次离婚，最后由于我对老婆还有感情，而且没有发生实质关系，还有一个孩子，最终保留了婚姻关系。&lt;br/&gt;
-但是一开始我老婆没有主动删除对方微信，还和对方正常沟通工作上的事情，我要求删除后才删除，并且没有删除聊天记录，我主动给他删的。我和老婆一直保持手机透明，她的手机一直让我随便翻，我的也是。但是感觉感情也无法恢复到以前那么亲密了。&lt;br/&gt;
-异地工作，我一直不安心，人和人的信任只有一次，要离婚吗？这种事情之前都没有想过，有没有有经验的老哥分享下这种情况下如何处理比较好。&lt;/p&gt;
+      <title>已经没人关心雾霾了？</title>
+      <link>https://www.v2ex.com/t/1262045</link>
+      <guid>v2ex-1262045</guid>
+      <pubDate>Fri, 04 Dec 2026 01:13:17 GMT</pubDate>
+      <description>&lt;p&gt;全国好多地方都是重度污染，早上还看到很多人跑步打篮球……&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>[送码] emby、nas 视频播放器 Vidzer v1.2.2 发布，送码活动持续到 12 月 4 日 12 点</title>
-      <link>https://www.v2ex.com/t/1261517</link>
-      <guid>v2ex-1261517</guid>
-      <pubDate>Wed, 02 Dec 2026 03:20:28 GMT</pubDate>
-      <description>&lt;h2&gt;前言&lt;/h2&gt;
-&lt;p&gt;支持的平台：macOS、Windows、Android / Android TV&lt;/p&gt;
-&lt;p&gt;支持的媒体源：Emby、Jellyfin、Plex、WebDAV、SMB、NFS、FTP&lt;/p&gt;
-&lt;p&gt;Vidzer 发布后一直在根据用户的反馈进行功能开发和 bug 修复，其中大部分是 v 友提出的，非常感谢！v1.2.2 对比 v1.2.0 新增了如下功能：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;支持杜比视界和 HDR，解决画面发紫、发灰问题。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;网络代理：应用设置中添加 系统代理、自定义代理、关闭代理 选项，支持为服务器和文件源单独设置代理。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;免费版媒体服务器数量上限由 1 个提升至 3 个。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Android TV 支持（第一个版本，遇到 bug 还请见谅，可以提 issue 和反馈）。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;服务器和文件管理页新增网格卡片，显示媒体数量、上次播放时间和在线状态。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;电视剧列表支持按「最新一集加入日期」排序。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;播放设置新增「开始播放时自动全屏」选项，默认关闭。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Windows 发布包新增免安装 ZIP，解压后可直接运行。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;服务器管理：新增备注管理和自定义图标。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;学习模式新增「显示译文」开关，关闭后字幕只显示英文原文。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;优化第三方 Emby 服务器兼容性。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;支持视频版本切换及跨服务器搜索其他版本。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;支持从「继续观看」中移除记录。&lt;/p&gt;
-&lt;/li&gt;
+      <title>多年经验开发的面后感：现在开发在外行人眼里真的那么不值钱了吗？</title>
+      <link>https://www.v2ex.com/t/1261947</link>
+      <guid>v2ex-1261947</guid>
+      <pubDate>Thu, 03 Dec 2026 08:42:12 GMT</pubDate>
+      <description>&lt;p&gt;今天去面了一个医疗方向的全栈岗位。因为 JD 上写的是“薪资面议”，我想着去看看也行。结果聊完，试用期只给 6K。听到这个数字我确实吓一跳，大概率是看我空窗期一年半，想狠狠压价。&lt;/p&gt;
+&lt;p&gt;简单交代下背景：我 13 年开发经验，纯技术流，一直专注写代码。因为一些原因空窗了一年半。这期间没闲着，尝试过无人机培训、AI 漫剧，还独立全栈开发了几个产品（虽然暂时没怎么推广，用户不多，但全链路的坑我都自己踩了一遍）。折腾一圈发现，自己最爱的还是安安静静写代码。&lt;/p&gt;
+&lt;p&gt;现在生存压力倒不大，但周围人（尤其是家里人）对我职业未来的焦虑，让我备受压力，甚至觉得“有 6K 的班上就不错了”。&lt;/p&gt;
+&lt;p&gt;发这个帖子主要是想吐槽下，外行人是不是真的觉得开发现在不值钱了？另外也想请教下 V 站的前辈们：&lt;/p&gt;
+&lt;p&gt;像我这种 13 年经验、之前只顾低头写代码没攒什么人脉的开发，现在空窗期重返职场，简历该怎么包装？&lt;/p&gt;
+&lt;p&gt;我独立开发的产品（偏 AI 应用和全栈），因为没有业务指标背书，在面试时该怎么证明自己的价值？&lt;/p&gt;
+&lt;p&gt;感谢各位，祝大家都能避开这种 6K 的坑。&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>非对称加密可能已经不安全，感觉 BTC 归零已经进入倒计时了</title>
+      <link>https://www.v2ex.com/t/1261913</link>
+      <guid>v2ex-1261913</guid>
+      <pubDate>Thu, 03 Dec 2026 07:34:34 GMT</pubDate>
+      <description>&lt;p&gt;&lt;img alt=&quot;&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.v2ex.co/H6V3WQCX.png&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;看到这个消息感觉整个人都不好了，可能整个互联网的信任基础都要炸了吧。&lt;/p&gt;
+&lt;p&gt;估计先是虚拟货币，再是各个网络基础设施，然后是民生基础设置，都要炸一波。&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>便宜机场就是用的烧心</title>
+      <link>https://www.v2ex.com/t/1261967</link>
+      <guid>v2ex-1261967</guid>
+      <pubDate>Thu, 03 Dec 2026 09:56:14 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;最近经常要上 GitHub 和其他网站，系统需要下载大文件。自己原来的机场质量不错，就是流量不够用，只好去找些量大管饱的。先用了 LinkCube，100G 流量很快就跑完了，还是不够；后来在 V 站看到其它 V 友推荐这个机场，又换了现在的 iKuuu。结果不是断流就是超时，用得真烧心。真佩服一些 V 友，把它当主力机场使用。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2&gt;链接&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;支持：&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://vidzer.app/zh&quot; rel=&quot;nofollow&quot;&gt;官网&lt;/a&gt; &lt;a href=&quot;https://github.com/vidzer-app/vidzer-releases&quot; rel=&quot;nofollow&quot;&gt;Github&lt;/a&gt; &lt;a href=&quot;https://t.me/+71lcg5GEq0w5MDhh&quot; rel=&quot;nofollow&quot;&gt;讨论群&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;下载：&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;macOS：&lt;a href=&quot;https://vidzer.app/api/download/arm64&quot; rel=&quot;nofollow&quot;&gt;apple&lt;/a&gt; &lt;a href=&quot;https://vidzer.app/api/download/x64&quot; rel=&quot;nofollow&quot;&gt;intel&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Windows：&lt;a href=&quot;https://vidzer.app/api/download/windows-x64&quot; rel=&quot;nofollow&quot;&gt;x64&lt;/a&gt; &lt;a href=&quot;https://vidzer.app/api/download/windows-x64-portable&quot; rel=&quot;nofollow&quot;&gt;免安装版&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;安卓：&lt;a href=&quot;https://vidzer.app/api/download/android-arm64&quot; rel=&quot;nofollow&quot;&gt;arm64&lt;/a&gt; &lt;a href=&quot;https://vidzer.app/api/download/android-arm&quot; rel=&quot;nofollow&quot;&gt;arm32&lt;/a&gt; &lt;a href=&quot;https://vidzer.app/api/download/android-x64&quot; rel=&quot;nofollow&quot;&gt;x64&lt;/a&gt;&lt;/p&gt;
-&lt;h2&gt;截图&lt;/h2&gt;
-&lt;p&gt;服务器首页&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;image-20261202104725976&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://img.zeroflx.com/2026/12/0adb706595c98830251b886bd2b8bdeb.png&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;服务器管理页&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/V5jGaHu.png&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;剧集详情页&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;Screenshot 2026-12-02 at 09.53.13&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://img.zeroflx.com/2026/12/b8efcd0ec1f3e7d7ac587652951640d2.png&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;学习模式&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/aq3awLm.png&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;播放器&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;Screenshot 2026-12-02 at 11.08.12&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://img.zeroflx.com/2026/12/86c85f69cf7f3f856af5de4a13265b62.png&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;自定义图标&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/1zkQd0C.png&quot;/&gt;&lt;/p&gt;
-&lt;h2&gt;送码&lt;/h2&gt;
-&lt;p&gt;v 友的话评论区发送邮箱地址即可。如果没有 v 站账号，可以加入&lt;a href=&quot;https://t.me/+71lcg5GEq0w5MDhh&quot; rel=&quot;nofollow&quot;&gt;讨论群&lt;/a&gt;发我下邮箱地址。&lt;/p&gt;
-&lt;p&gt;12 月 4 日 12 点之前的评论都会发送激活邮件。激活码最多支持 3 台设备，超出会自动踢掉最久未使用的设备，收到激活码的 bro 麻烦&lt;a href=&quot;https://github.com/vidzer-app/vidzer-releases&quot; rel=&quot;nofollow&quot;&gt;github&lt;/a&gt;点下 star，多谢了！&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://vidzer.app/zh#pricing&quot; rel=&quot;nofollow&quot;&gt;永久 pro&lt;/a&gt; 我设置了半价优惠码：V2EX，感觉好用的话可以¥9.9 支持下，非常感谢！&lt;/p&gt;
-&lt;p&gt;目前免费版其实也可以满足大部分需求了，如果觉得用着还可以，可以推荐给朋友同事，哈哈&lt;/p&gt;
+&lt;hr/&gt;
+&lt;ul&gt;
+&lt;li&gt;LinkCube&lt;br/&gt;
+&lt;a href=&quot;https://i.imgur.com/UBXtkWW.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/UBXtkWW.png&quot;/&gt;&lt;/a&gt; &lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr/&gt;
+&lt;ul&gt;
+&lt;li&gt;iKuuu 几乎全部节点网络超时&lt;br/&gt;
+&lt;a href=&quot;https://i.imgur.com/A5L3aIe.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/A5L3aIe.png&quot;/&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
 </description>
     </item>
     <item>
-      <title>大家会在街上怼烟人吗</title>
-      <link>https://www.v2ex.com/t/1261648</link>
-      <guid>v2ex-1261648</guid>
-      <pubDate>Wed, 02 Dec 2026 09:10:16 GMT</pubDate>
-      <description>&lt;p&gt;回家路上有一条路特别窄，基本只能通行一个人，经常会碰到有人在前面吸烟，在后面闻到烟味，避也避不开。好几次想叫住对方让我先过，真的很想怼一句：这么窄的路抽啥烟啊。但抱着多一事不如少一声的态度屡屡放弃。&lt;/p&gt;
+      <title>真是对 GPT 额度太失望了，用了 6.2 Astra Ultra，一分钟左右五小时的额度立马耗尽</title>
+      <link>https://www.v2ex.com/t/1261888</link>
+      <guid>v2ex-1261888</guid>
+      <pubDate>Thu, 03 Dec 2026 06:10:48 GMT</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;本想着要被重置周额度了，来把 6.2 Astra Ultra 试一下，本想着怎么着 5 小时额度&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;一个问题也够用吧，没想到一分钟左右给干完，问题还没回答出来&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://i.imgur.com/Tncbj4g.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/Tncbj4g.png&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>3、2、1 晒出你右下角的托盘软件！看看有哪些软件沉淀在你的电脑里面了？</title>
-      <link>https://www.v2ex.com/t/1261504</link>
-      <guid>v2ex-1261504</guid>
-      <pubDate>Wed, 02 Dec 2026 03:01:55 GMT</pubDate>
-      <description>&lt;p&gt;推荐大家直接截图，然后交给 AI 生成&lt;br/&gt;
-&lt;a href=&quot;https://i.imgur.com/0lbL3GF.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/0lbL3GF.png&quot;/&gt;&lt;/a&gt;&lt;br/&gt;
-1.电脑灵动岛，快速提醒电量天气提醒我喝水站起来活动&lt;br/&gt;
-2.性能监控面板&lt;br/&gt;
-3.Arke 第三方文件管理器 速度快，而且提供了很多实用功能&lt;br/&gt;
-4.梯子&lt;br/&gt;
-5.过&lt;br/&gt;
-6.鼠标手势软件&lt;br/&gt;
-7.Lertaro 选择文件的时候快速转跳+全局搜索&lt;br/&gt;
-8.orca AI 编排工具，与图形界面，快速管理多个 AI 以及美化等实用功能&lt;br/&gt;
-9.gpt 过&lt;br/&gt;
-10. UniGetUI 全局管理 Windows 软件与更新&lt;br/&gt;
-11. PixPin 截图、长截图、贴图、OCR 文字识别&lt;br/&gt;
-12. TranslucentTB 任务栏透明美化&lt;br/&gt;
-13. wallpaper engine 过&lt;br/&gt;
-14. Everything 毫秒级全局文件搜索&lt;br/&gt;
-15. uu 远程 过&lt;br/&gt;
-16. pico 过&lt;br/&gt;
-17. NVIDIA 过&lt;br/&gt;
-18. Steam 过&lt;br/&gt;
-19. utools 快捷启动工具 有非常多三方实用工具&lt;br/&gt;
-20. Mykeymap 键盘映射与快捷输入工具，在不离开主键区的情况下输入方向和退格等&lt;br/&gt;
-21. Windows 安全弹出 USB 设备&lt;br/&gt;
-22. 蓝牙&lt;/p&gt;
+      <title>大家会焦虑磁盘写入量吗</title>
+      <link>https://www.v2ex.com/t/1261855</link>
+      <guid>v2ex-1261855</guid>
+      <pubDate>Thu, 03 Dec 2026 03:47:19 GMT</pubDate>
+      <description>&lt;p&gt;曾经我也觉得 SSD 正常使用就行了，无奈今年连续硬吃了 Codex 和 Nvidia 驱动疯狂写磁盘两个 bug。考虑 Vibe coding 下未来不靠谱的 bug 可能会变多，而我日常使用习惯（开发编译，以及看到新模型就下载下来玩）本就会重度写磁盘，开始焦虑硬盘写入量。&lt;/p&gt;
+&lt;p&gt;我知道 sysinternals 几个工具可以监测，但感觉日常用不到那么复杂的功能，又没找到简单点后台挂着监测预警写入量的程序。我也知道 unified write filter 和内存盘，uwf win 专业版也用不了，内存盘只能保护已知的写入。日常应该如何检测及保护磁盘写入呢？&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>laravel rust 出了，rust 会变成世界上最好的语言吗？</title>
-      <link>https://www.v2ex.com/t/1261523</link>
-      <guid>v2ex-1261523</guid>
-      <pubDate>Wed, 02 Dec 2026 03:41:39 GMT</pubDate>
-      <description>&lt;p&gt;大家看看说说想法&lt;/p&gt;
-&lt;p&gt;让搞 php 的换发第二春吗&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://laravel.com/rust/docs/installation&quot; rel=&quot;nofollow&quot;&gt;https://laravel.com/rust/docs/installation&lt;/a&gt;&lt;/p&gt;
+      <title>个税 app 更新了，闲鱼上卖个东西也要交税了？</title>
+      <link>https://www.v2ex.com/t/1261891</link>
+      <guid>v2ex-1261891</guid>
+      <pubDate>Thu, 03 Dec 2026 06:22:37 GMT</pubDate>
+      <description>个税 app 更新了，闲鱼上卖个东西也要交税了？</description>
+    </item>
+    <item>
+      <title>昨天去转了套餐,成都联通, 97 元 2000M 和 120G</title>
+      <link>https://www.v2ex.com/t/1261894</link>
+      <guid>v2ex-1261894</guid>
+      <pubDate>Thu, 03 Dec 2026 06:25:39 GMT</pubDate>
+      <description>&lt;p&gt;昨天去转了套餐, 顺便把之前停机保号的转为副卡进主套餐了&lt;br/&gt;
+成都联通, 原价 139, 不要 FTTR 设备打 7 折 3 年 97 元&lt;br/&gt;
+2000M + 120G + 700 分钟&lt;/p&gt;
+&lt;p&gt;店长说不用专用设备, 就算是 2.5G 光猫也跑不够 2000M&lt;/p&gt;
+&lt;p&gt;感觉好便宜!&lt;/p&gt;
+&lt;p&gt;一个月后装完试试具体能到多少&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>公务员原来不能编程接私活啊</title>
-      <link>https://www.v2ex.com/t/1261765</link>
-      <guid>v2ex-1261765</guid>
-      <pubDate>Thu, 03 Dec 2026 01:02:22 GMT</pubDate>
-      <description>&lt;p&gt;前妻的亲弟一线大厂多年，然后上岸公务员，但是嫌薪资低，又重操旧业，然后被举报，私活+偷税漏税，大会批斗，刑不刑事不确定，但是目前不太好，问我怎么办，我的第一反应是，都能开滴滴了，接编程私活应该没啥问题，但是目前来看是不能，第二反应，那能怎么办啊，我能捞他还是咋地，并且都离婚，关我啥事🤣&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>Gemini 的 Pro 用量情况怎么样？</title>
-      <link>https://www.v2ex.com/t/1261595</link>
-      <guid>v2ex-1261595</guid>
-      <pubDate>Wed, 02 Dec 2026 07:04:10 GMT</pubDate>
-      <description>&lt;p&gt;GPT Plus 6.2 sol high 现在 5 小时大概有 40m-50m，查 bug 小改动就够用，要开始实现功能时就只能跑 2-3 个任务就拉闸了。现在都不敢让 sol 直接实现了，只能让他规划和出提示词，公司给的 deepseek flash 去实现，再丢回 codex review，哪怕这样 5h 额度也是 2 小时拉闸。&lt;/p&gt;
-&lt;p&gt;最近开发任务多了，可能要双持订阅才行，看下是不是开个 gemini pro。&lt;/p&gt;
-&lt;p&gt;gemini pro 的 neon 5h 能跑多少量呢？开了个 plus 只能用 hydrogen，周额度实现了一个功能就用完了，不过体感不错，160tokens 速度，写出来的东西也可以。更好奇 neon 的效果了。&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>极搜自杀了</title>
-      <link>https://www.v2ex.com/t/1261498</link>
-      <guid>v2ex-1261498</guid>
-      <pubDate>Wed, 02 Dec 2026 02:54:11 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href=&quot;https://i.imgur.com/V5PlpkC.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/V5PlpkC.png&quot;/&gt;&lt;/a&gt;&lt;br/&gt;
-极搜自杀了，稍后启动退款及账户清算工作。&lt;br/&gt;
-所有款项，广告、收益、保险，都会折价退款，无需担心。退款程序正在构建中、、、预计两小时内完成&lt;br/&gt;
-听说肉身在国内。&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>一直没有找不到工作，去学习啄木鸟维修如何</title>
-      <link>https://www.v2ex.com/t/1261509</link>
-      <guid>v2ex-1261509</guid>
-      <pubDate>Wed, 02 Dec 2026 03:05:59 GMT</pubDate>
-      <description>&lt;p&gt;坐标余杭良渚，如果有软件开发的坑，希望给个机会，酬劳一个月薪水（每个月发薪日给 35%，分三笔给）。&lt;br/&gt;
-十年安卓开发，希望有个坑。远程，短期都可以。只要不违法乱纪，什么岗位都可以。&lt;/p&gt;
+      <title>长沙捞一个全栈, 12-15K</title>
+      <link>https://www.v2ex.com/t/1261864</link>
+      <guid>v2ex-1261864</guid>
+      <pubDate>Thu, 03 Dec 2026 04:15:27 GMT</pubDate>
+      <description>&lt;p&gt;基本信息:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;小团队&lt;/li&gt;
+&lt;li&gt;中型项目&lt;/li&gt;
+&lt;li&gt;地点长沙&lt;/li&gt;
+&lt;li&gt;全职&lt;/li&gt;
+&lt;li&gt;薪资 12-15K&lt;/li&gt;
+&lt;li&gt;周末双休 8:30 - 17:30&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;要求:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;全栈工程师(全干工程师?)&lt;/li&gt;
+&lt;li&gt;1 年以上工作经验&lt;/li&gt;
+&lt;li&gt;中大型项目研发经验&lt;/li&gt;
+&lt;li&gt;后端不限具体技术栈&lt;/li&gt;
+&lt;li&gt;前端不限具体框架&lt;/li&gt;
+&lt;li&gt;本科(可放宽)&lt;/li&gt;
+&lt;li&gt;年龄不限&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;加分项:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;工程师思维&lt;/li&gt;
+&lt;li&gt;从 0 到 1 做过任意产品, 有独立开发经验优先&lt;/li&gt;
+&lt;li&gt;对中型以上项目做过架构或参与过架构&lt;/li&gt;
+&lt;li&gt;有自己的开源项目或参与过开源项目(附 github 链接)&lt;/li&gt;
+&lt;li&gt;会古法编程(曾经写过或现在还在写都行)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;联系/投递简历:&lt;/p&gt;
+&lt;p&gt;bGl1aGFvLnN1ZG9AMTM5LmNvbQ==&lt;/p&gt;
 </description>
     </item>
   </channel>
