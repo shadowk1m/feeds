@@ -4,7 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Sat, 05 Dec 2026 20:44:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:57:40 GMT</lastBuildDate>
     <item>
       <title>[聊感情] 和另一半关于周末出不出门带来的矛盾</title>
       <link>https://www.v2ex.com/t/1262406</link>
@@ -30,12 +30,12 @@
 </description>
     </item>
     <item>
-      <title>大家在 PC 端的语音输入法用的哪个?</title>
-      <link>https://www.v2ex.com/t/1262345</link>
-      <guid>v2ex-1262345</guid>
-      <pubDate>Sat, 05 Dec 2026 02:34:31 GMT</pubDate>
-      <description>&lt;p&gt;之前尝试过 typeless 和 lazytyper.&lt;br/&gt;
-我现在用的是微信聊天里面自带的语音输入&lt;/p&gt;
+      <title>便宜没好货！慎用.xyz 域名</title>
+      <link>https://www.v2ex.com/t/1262423</link>
+      <guid>v2ex-1262423</guid>
+      <pubDate>Sat, 05 Dec 2026 10:05:09 GMT</pubDate>
+      <description>&lt;p&gt;6 位数字的.xyz 域名，用了几年了，不停的写博客，google 和 bing 基本不收录。&lt;/p&gt;
+&lt;p&gt;便宜没好货！&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -46,6 +46,15 @@
       <description>&lt;p&gt;免费的画质完全看不清文字了..&lt;br/&gt;
 一年也用不到几次.买会员完全不值得了..&lt;br/&gt;
 所以各位有推荐可以替代么?&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>大家在 PC 端的语音输入法用的哪个?</title>
+      <link>https://www.v2ex.com/t/1262345</link>
+      <guid>v2ex-1262345</guid>
+      <pubDate>Sat, 05 Dec 2026 02:34:31 GMT</pubDate>
+      <description>&lt;p&gt;之前尝试过 typeless 和 lazytyper.&lt;br/&gt;
+我现在用的是微信聊天里面自带的语音输入&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -82,15 +91,6 @@
 </description>
     </item>
     <item>
-      <title>便宜没好货！慎用.xyz 域名</title>
-      <link>https://www.v2ex.com/t/1262423</link>
-      <guid>v2ex-1262423</guid>
-      <pubDate>Sat, 05 Dec 2026 10:05:09 GMT</pubDate>
-      <description>&lt;p&gt;6 位数字的.xyz 域名，用了几年了，不停的写博客，google 和 bing 基本不收录。&lt;/p&gt;
-&lt;p&gt;便宜没好货！&lt;/p&gt;
-</description>
-    </item>
-    <item>
       <title>做了一个签证照片处理网站</title>
       <link>https://www.v2ex.com/t/1262378</link>
       <guid>v2ex-1262378</guid>
@@ -99,30 +99,53 @@
 </description>
     </item>
     <item>
-      <title>这是被封了吗？You can find the next step in the Anthropic Verification Portal:</title>
-      <link>https://www.v2ex.com/t/1262332</link>
-      <guid>v2ex-1262332</guid>
-      <pubDate>Sat, 05 Dec 2026 01:03:36 GMT</pubDate>
-      <description>&lt;p&gt;iOS 订阅用了一个月昨天突然提示这个 API Error: Your account can&#39;t receive replies from Claude right now. You can find the next step in the Anthropic Verification Portal:&lt;br/&gt;
-各位知道怎么办吗？&lt;/p&gt;
+      <title>现在的重置不与自然重置冲突了吗？ 我刚刚好像又重置了</title>
+      <link>https://www.v2ex.com/t/1262356</link>
+      <guid>v2ex-1262356</guid>
+      <pubDate>Sat, 05 Dec 2026 03:31:29 GMT</pubDate>
+      <description>现在的重置不与自然重置冲突了吗？ 我刚刚好像又重置了</description>
+    </item>
+    <item>
+      <title>做了一个免拆机、免采集棒把旧 5K iMac 变身 Mac 外接显示器的工具 BoltDisplay（5K 60Hz + 4:4:4 清晰文字）</title>
+      <link>https://www.v2ex.com/t/1262405</link>
+      <guid>v2ex-1262405</guid>
+      <pubDate>Sat, 05 Dec 2026 07:58:58 GMT</pubDate>
+      <description>&lt;p&gt;家里/公司闲置着一台 2014–2020 款 27 寸 5K iMac，屏幕素质至今能打 Apple Studio Display，但苹果砍掉了 Target Display Mode。&lt;br/&gt;
+以前要么割胶拆机改驱动板（毁掉整机且摄像头/音箱废了），要么买 $89.99 的 Luna Display 硬件棒，要么交 Duet 年费订阅。&lt;/p&gt;
+&lt;p&gt;我做了一款专注 &lt;strong&gt;Mac 到 Mac 雷雳直连&lt;/strong&gt; 的纯软件工具 &lt;strong&gt;BoltDisplay&lt;/strong&gt;（已通过 Apple Developer ID 签名与公证，支持 Intel + Apple Silicon 通用二进制）：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;一根雷雳线直连，零硬件棒：&lt;/strong&gt; 2017–2020 款 5K iMac 用一根雷雳 3/4/5 线直连即可（2014–2015 款用苹果 TB3→TB2 转接头 + 雷雳 2 线，或千兆网线）；内置 1.5 秒线缆测速器，插错苹果 480Mbps 白色充电线会直接提醒。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;原生 5K@60Hz + 4:4:4 清晰文字模式：&lt;/strong&gt; 写代码时普通 4:2:0 HEVC 压缩容易让深色主题里的红蓝小字发虚，BoltDisplay 额外做了基于 &lt;code&gt;LZ4_RAW&lt;/code&gt; 脏矩形的 4:4:4 文字通道。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;完整盘活 iMac 扬声器、麦克风与摄像头：&lt;/strong&gt; 内置 CoreAudio HAL v3 虚拟音频驱动，MacBook 键盘按 F10–F12 可直接调 iMac 扬声器音量；内置 CoreMediaIO 系统扩展，开会可直接调用 iMac 摄像头与麦克风。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;纯本地加密，零云账号：&lt;/strong&gt; 首次 6 位 PIN 完成端到端加密配对（&lt;code&gt;SB-SEC-v1&lt;/code&gt;），之后插线 1-RTT 自动重连，所有流媒体不经过任何服务器。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;安装方式（24 小时全功能免费试用，免注册免绑卡）&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;方式一：Homebrew 一键安装（同时装好 Sender + Receiver）&lt;/strong&gt;&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;brew install --cask douwantech/tap/boltdisplay
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;&lt;strong&gt;方式二：官网直接下载 Apple 公证版 DMG&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;官网：&lt;a href=&quot;https://boltdisplay.com/?utm_source=v2ex&amp;amp;utm_medium=create&amp;amp;utm_campaign=launch_202612&quot; rel=&quot;nofollow&quot;&gt;https://boltdisplay.com/?utm_source=v2ex&amp;amp;utm_medium=create&amp;amp;utm_campaign=launch_202612&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;选线避坑指南：&lt;a href=&quot;https://boltdisplay.com/guide/cable&quot; rel=&quot;nofollow&quot;&gt;https://boltdisplay.com/guide/cable&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;诚实说明限制与定价&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;适用边界：&lt;/strong&gt; 仅支持 Mac 到 Mac（发送端需 macOS 14+，接收端需 macOS 11+），不支持 Windows / PS5 / iPad。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;买断定价：&lt;/strong&gt; 试用满意后中国区 &lt;strong&gt;¥88 一次买断&lt;/strong&gt;（无订阅、14 天离线 Ed25519 宽限 + 3 次换机 + 14 天无理由退款）。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;V 友福利（送 5 个永久买断激活码）&lt;/h3&gt;
+&lt;p&gt;评论区聊聊你的 &lt;strong&gt;主力 Mac + 旧 iMac / 旧 Mac 机型&lt;/strong&gt;，或者试用后的真实体验/建议，&lt;strong&gt;48 小时后（12 月 7 日晚）按楼层随机抽 5 位 V 友送 ¥88 永久激活码&lt;/strong&gt;，欢迎各位老 5K iMac 机主实测拍砖！&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>哪种 windows 触屏电脑支持从 iso 安装系统？</title>
-      <link>https://www.v2ex.com/t/1262337</link>
-      <guid>v2ex-1262337</guid>
-      <pubDate>Sat, 05 Dec 2026 01:29:38 GMT</pubDate>
-      <description>&lt;p&gt;平板几乎都是厂商定制好的刷机包，可能夹带私货，&lt;br/&gt;
-如果可以从 iso 装系统就好了，&lt;br/&gt;
-有这样的触屏电脑么？&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>一觉醒来，掉到 4.4+了。</title>
-      <link>https://www.v2ex.com/t/1262327</link>
-      <guid>v2ex-1262327</guid>
-      <pubDate>Fri, 04 Dec 2026 23:17:51 GMT</pubDate>
-      <description>&lt;p&gt;感觉还不是底。&lt;/p&gt;
+      <title>翻译插件到了重新选择的时候</title>
+      <link>https://www.v2ex.com/t/1262408</link>
+      <guid>v2ex-1262408</guid>
+      <pubDate>Sat, 05 Dec 2026 09:02:41 GMT</pubDate>
+      <description>&lt;p&gt;我使用了一年 Trancy 会员，现在在想是否可以换一下，购买会员其实更适合平时英语学习积累&lt;/p&gt;
+&lt;p&gt;Bob 翻译很多人在推荐，很好用，但是好像不支持油管视频字幕翻译&lt;/p&gt;
+&lt;p&gt;最开始使用的沉浸式翻译，现在用着如何？&lt;/p&gt;
+&lt;p&gt;还是说，要不我自己跟 AI 做一个出来自己用？&lt;/p&gt;
 </description>
     </item>
   </channel>
