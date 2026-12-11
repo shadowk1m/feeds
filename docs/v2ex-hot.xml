@@ -4,7 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Thu, 10 Dec 2026 07:44:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:49:41 GMT</lastBuildDate>
     <item>
       <title>你们公司有这样的人吗</title>
       <link>https://www.v2ex.com/t/1263560</link>
@@ -14,16 +14,6 @@
 济南分公司有个运营小伙喜欢折腾代码，挺受分公司领导的喜欢，就买了 claude 套餐，把我们技术部的一个小系统重构了，重构完拿着界面去给分公司领导看，分公司领导觉得挺好，claude 套餐随便他开，要是封了就再买，系统也在分公司推开使用，两个月后把我们的那个小系统停了&lt;/p&gt;
 &lt;p&gt;这事传到了大老板的耳朵里，大老板看了也觉得做的不错，就把技术部领导训了，意思是技术部每人拿着公司的顶薪（虽然和其他互联网公司没法比）做的东西，却被人不到一个月 1000 的套餐块就做出来了，于是我们部门现在处于水深火热的地步，裁员还是怎么样都还不好说&lt;/p&gt;
 &lt;p&gt;我知道即便这个小伙不这么干也会有张三或者李四这么干，毕竟现在写代码已经没有门槛可言了，这算是一个人掀了一群人的饭碗吧&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>失业了感到深深的绝望</title>
-      <link>https://www.v2ex.com/t/1263447</link>
-      <guid>v2ex-1263447</guid>
-      <pubDate>Wed, 09 Dec 2026 13:30:16 GMT</pubDate>
-      <description>&lt;p&gt;不想退租，不想失去自己的生活，但是大城市每月的房租，不断减少的存款逼着你作出选择。对于有些人来说，可以选择回到老家，但是对于有些人来说，很难。&lt;/p&gt;
-&lt;p&gt;回到老家寄人篱下意味着要按照别人的意愿而活，不能喝饮料，不能打游戏，不能留长发，不能躺在家里不上班，也不能跑滴滴或者外卖这种“丢脸”的工作，没有女朋友没有结婚对老一辈来说就是 loser，都已经是一个成年人了，却还是不能自由做主自己的人生，还是得低声下气的回老家苟活着，人活着的意义在哪里呢&lt;/p&gt;
-&lt;p&gt;真的很羡慕那些老早就参加互联网行业的人，就算现在毕业了靠着早年的积累也有着足够维持自己生活的积蓄，对于 00 后，这世界还是太残酷了，还没攒出多少钱，就要谢幕了&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -38,6 +28,28 @@
 </description>
     </item>
     <item>
+      <title>115 网盘， 18 年 VIP/800 元/无空间，值不值得上车，有没有跑路风险？</title>
+      <link>https://www.v2ex.com/t/1263499</link>
+      <guid>v2ex-1263499</guid>
+      <pubDate>Thu, 10 Dec 2026 01:36:16 GMT</pubDate>
+      <description>&lt;p&gt;如题，115 生活 18 周年三重礼领了 75T 空间，开个这个无空间的会员怎么样？&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>真是离了大谱了，我司要求 Redis 挂了的情况下应用必须正常运行</title>
+      <link>https://www.v2ex.com/t/1263638</link>
+      <guid>v2ex-1263638</guid>
+      <pubDate>Thu, 10 Dec 2026 07:14:02 GMT</pubDate>
+      <description>&lt;p&gt;理由是技术规范里明确说明 [Redis 只能作为缓存，不应作为唯一数据源]&lt;br/&gt;
+最近有一个生产故障是因为 Redis 挂了导致的，举一反三要求各应用去分析&lt;br/&gt;
+但是这种情况不应该去推动运维提高 Redis 可用性吗？反倒是倒逼应用开发侧实现 Redis 挂了要降级，但是服务不能挂&lt;br/&gt;
+我就想不明白，我们应用是在 Redis 里存 Session，这么一搞完犊子了，没法用了&lt;br/&gt;
+真是离了大谱了&lt;/p&gt;
+&lt;p&gt;PS：&lt;br/&gt;
+补充一下：生产故障是因为网络变更导致的，并非 Redis 本身挂了（这更凸显决策层的 SB，这完全是头疼医屁股，MySQL 也可能因为网络变更导致访问不了，它咋不要求各应用系统在 MySQL 挂了的情况下能够正常运行）&lt;/p&gt;
+</description>
+    </item>
+    <item>
       <title>北京高性价比、干净早餐（练薄肌）</title>
       <link>https://www.v2ex.com/t/1263487</link>
       <guid>v2ex-1263487</guid>
@@ -47,23 +59,11 @@
 </description>
     </item>
     <item>
-      <title>115 网盘， 18 年 VIP/800 元/无空间，值不值得上车，有没有跑路风险？</title>
-      <link>https://www.v2ex.com/t/1263499</link>
-      <guid>v2ex-1263499</guid>
-      <pubDate>Thu, 10 Dec 2026 01:36:16 GMT</pubDate>
-      <description>&lt;p&gt;如题，115 生活 18 周年三重礼领了 75T 空间，开个这个无空间的会员怎么样？&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>115 周年庆福利，免费领取几十 T 空间，我领了 60T</title>
-      <link>https://www.v2ex.com/t/1263466</link>
-      <guid>v2ex-1263466</guid>
-      <pubDate>Wed, 09 Dec 2026 16:29:46 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href=&quot;https://i.imgur.com/zhyCQ4n.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/zhyCQ4n.png&quot;/&gt;&lt;/a&gt;&lt;br/&gt;
-14 年注册的了，领到了 60T&lt;br/&gt;
-活动到元宵节 2027 年 02 月 20 日 结束。&lt;/p&gt;
-&lt;p&gt;领取链接：&lt;a href=&quot;https://115.com/storage/endorse&quot; rel=&quot;nofollow&quot;&gt;https://115.com/storage/endorse&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;看看你们能领到多少&lt;/p&gt;
+      <title>小怪癖收集，我先来</title>
+      <link>https://www.v2ex.com/t/1263546</link>
+      <guid>v2ex-1263546</guid>
+      <pubDate>Thu, 10 Dec 2026 02:53:43 GMT</pubDate>
+      <description>&lt;p&gt;突发奇想，我自己的怪癖是喜欢拔胡子，已经拔到食指上长茧的程度，我朋友是喜欢把自己手的皮肤捏在一起...已经捏成海沟了&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -78,20 +78,6 @@
 </description>
     </item>
     <item>
-      <title>我开始讨厌 AI</title>
-      <link>https://www.v2ex.com/t/1263486</link>
-      <guid>v2ex-1263486</guid>
-      <pubDate>Thu, 10 Dec 2026 00:47:38 GMT</pubDate>
-      <description>&lt;p&gt;自从 AI 盛行后，论坛便成了 APP 推广站、Token 贩卖站，没有了昔日技术交流、生活百态的讨论&lt;br/&gt;
-各大图文媒体、资讯站也是 AI 稿满天飞，文不对题，AI 图漏洞百出&lt;br/&gt;
-下载下来的 App 也是 AI 缝合怪，处处充满 bug&lt;br/&gt;
-视频短剧也不过是 AI 生成的无脑剧，长视频也都换成了难受的 AI 配音&lt;br/&gt;
-哎，没有了活人感，没有了精致感&lt;br/&gt;
-更气愤的是，就在昨天，我看的小电影，不光上面是假的，下面也是假的&lt;br/&gt;
-我开始讨厌 AI。&lt;/p&gt;
-</description>
-    </item>
-    <item>
       <title>最近卸载了 codex 里 superpowers</title>
       <link>https://www.v2ex.com/t/1263517</link>
       <guid>v2ex-1263517</guid>
@@ -101,162 +87,39 @@
 </description>
     </item>
     <item>
-      <title>倍控 N100 软路由避坑！频繁死机，内存型号严重不符，SSD 来源存疑！</title>
-      <link>https://www.v2ex.com/t/1263397</link>
-      <guid>v2ex-1263397</guid>
-      <pubDate>Wed, 09 Dec 2026 08:37:39 GMT</pubDate>
-      <description>&lt;p&gt;倍控 G31F N100 六网口工控机，配置为 16GB DDR5 内存、512GB NVMe SSD。&lt;/p&gt;
-&lt;h2&gt;一、频繁死机，连基本的稳定性都无法保障&lt;/h2&gt;
-&lt;p&gt;安装 PVE 后，设备频繁出现整机死机、全屋断网、无法远程管理的情况，只能强制重启。&lt;/p&gt;
-&lt;p&gt;经过一个多月的排查，包括系统日志、硬件检测、心跳监控、CPU 电源管理等，发现以下规律：&lt;/p&gt;
+      <title>免费开源的 V2EX 客户端上架了</title>
+      <link>https://www.v2ex.com/t/1263510</link>
+      <guid>v2ex-1263510</guid>
+      <pubDate>Thu, 10 Dec 2026 01:51:16 GMT</pubDate>
+      <description>&lt;p&gt;知道这里的客户端没有一万也有八千了，但各有各的特色：&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;默认 C-State 配置：一天左右就可能死机；&lt;/li&gt;
-&lt;li&gt;禁用 C8、C10：能够坚持一星期左右；&lt;/li&gt;
-&lt;li&gt;即使禁用深度休眠，依然无法彻底解决死机问题。&lt;/li&gt;
+&lt;li&gt;好看又好用的要收费&lt;/li&gt;
+&lt;li&gt;个性化带上小组件的要收费&lt;/li&gt;
+&lt;li&gt;免费的还不开源&lt;/li&gt;
+&lt;li&gt;又开源又免费的不咋更新了或者被上架拦住了&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;一台定位为 7×24 小时运行的工控机，竟然连稳定运行都做不到。&lt;/p&gt;
-&lt;h2&gt;二、所谓的美光内存，型号竟然完全对不上！&lt;/h2&gt;
-&lt;p&gt;通过 PVE 的 dmidecode 命令发现了内存信息异常。&lt;/p&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;参数&lt;/th&gt;
-&lt;th&gt;系统检测结果&lt;/th&gt;
-&lt;th&gt;美光同系列官方规格&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;品牌&lt;/td&gt;
-&lt;td&gt;Micron（美光）&lt;/td&gt;
-&lt;td&gt;Micron（美光）&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;型号&lt;/td&gt;
-&lt;td&gt;MTA16ATF4G64HZ-3G2FZ&lt;/td&gt;
-&lt;td&gt;MTA16ATF4G64HZ-3G2 系列&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;容量&lt;/td&gt;
-&lt;td&gt;16GB&lt;/td&gt;
-&lt;td&gt;32GB&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;类型&lt;/td&gt;
-&lt;td&gt;DDR5&lt;/td&gt;
-&lt;td&gt;DDR4&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;速度&lt;/td&gt;
-&lt;td&gt;4800 MT/s&lt;/td&gt;
-&lt;td&gt;3200 MT/s&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;电压&lt;/td&gt;
-&lt;td&gt;1.1V&lt;/td&gt;
-&lt;td&gt;1.2V&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;Rank&lt;/td&gt;
-&lt;td&gt;单 Rank&lt;/td&gt;
-&lt;td&gt;双 Rank&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;&lt;strong&gt;一条 DDR5 4800MHz 的 16GB 内存，竟然上报了 DDR4 3200MHz 32GB 内存的产品料号！&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;美光官方产品查询：&lt;br/&gt;
-&lt;a href=&quot;https://www.micron.com/products/memory/dram-modules/sodimm/part-catalog/part-detail/mta16atf4g64hz-3g2e2&quot; rel=&quot;nofollow&quot;&gt;https://www.micron.com/products/memory/dram-modules/sodimm/part-catalog/part-detail/mta16atf4g64hz-3g2e2&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;当初我以为可能只是 BIOS 信息错误，现在结合频繁死机的情况，不得不重新怀疑这条内存的真实身份、质量以及兼容性。&lt;/p&gt;
-&lt;p&gt;究竟是 BIOS 信息错误、SPD 数据异常，还是使用了非原厂组装、重新编程的内存？&lt;/p&gt;
-&lt;h2&gt;三、再看看这块 SSD，用的又是什么配件？&lt;/h2&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;检测项目&lt;/th&gt;
-&lt;th&gt;检测结果&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;硬盘型号&lt;/td&gt;
-&lt;td&gt;BKKJ nvme 512G&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;主控厂商&lt;/td&gt;
-&lt;td&gt;慧荣 Silicon Motion&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;主控系列&lt;/td&gt;
-&lt;td&gt;SM2263EN / SM2263XT&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;固件版本&lt;/td&gt;
-&lt;td&gt;T1103L0L&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;IEEE OUI&lt;/td&gt;
-&lt;td&gt;0x000000&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;NAND 颗粒&lt;/td&gt;
-&lt;td&gt;无法确认&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;累计通电时间&lt;/td&gt;
-&lt;td&gt;3098 小时&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;通电次数&lt;/td&gt;
-&lt;td&gt;55 次&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;不安全关机次数&lt;/td&gt;
-&lt;td&gt;47 次&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;累计写入&lt;/td&gt;
-&lt;td&gt;221GB&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;寿命消耗&lt;/td&gt;
-&lt;td&gt;0%&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;介质错误&lt;/td&gt;
-&lt;td&gt;0&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;硬盘使用 BKKJ 自有名称上报，采用较早期的慧荣主控方案，实际生产厂家、闪存颗粒品牌、额定写入寿命均无法通过现有信息确认。&lt;/p&gt;
-&lt;p&gt;虽然 SMART 检测暂未发现故障，但配件信息的透明度实在令人失望。&lt;/p&gt;
-&lt;p&gt;使用 OEM、贴牌配件不是问题，问题是配件品质是否有保障？有没有经过充分的兼容性和稳定性测试？&lt;/p&gt;
-&lt;h2&gt;四、查了一圈，发现遇到问题的远不止我一个！&lt;/h2&gt;
-&lt;p&gt;国内外多个技术论坛，都有用户反馈倍控 N100 设备出现类似的死机及内存兼容性问题。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;案例一：V2EX — 同款倍控 G31F N100 六网口频繁死机&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;用户使用英睿达 16GB DDR5 内存频繁死机、重启，更换金百达内存后有所改善，但仍然每隔两三周死机一次。&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://www.v2ex.com/t/1138283&quot; rel=&quot;nofollow&quot;&gt;https://www.v2ex.com/t/1138283&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;案例二：V2EX — 倍控 N100 不定时整机死机&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;用户使用阿斯加特 16GB DDR5 内存，PVE 和 OpenWrt 全部失去响应。更换三星颗粒内存后解决，原内存后来在另一台主机上也被检测出故障。&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://www.v2ex.com/t/1035438&quot; rel=&quot;nofollow&quot;&gt;https://www.v2ex.com/t/1035438&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;案例三：TrueNAS 官方社区 — 倍控 BKHD N100 内存兼容性问题&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;用户反馈，即使通过 MemTest 内存测试，设备仍会在 24 小时内随机死机。将英睿达 16GB DDR5 更换为 Timetec 16GB DDR5 后，恢复稳定。&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://forums.truenas.com/t/imstability-with-n100-board/59156&quot; rel=&quot;nofollow&quot;&gt;https://forums.truenas.com/t/imstability-with-n100-board/59156&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;案例四：Proxmox 官方社区 — 倍控 G30W N100 频繁崩溃&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;用户尝试多种设置仍无法解决死机，将英睿达 DDR5 更换为海盗船 DDR5 后，反馈系统恢复正常。&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://forum.proxmox.com/threads/host-hard-crashes-pve-8-1-4.141464/page-3&quot; rel=&quot;nofollow&quot;&gt;https://forum.proxmox.com/threads/host-hard-crashes-pve-8-1-4.141464/page-3&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;案例五：TrueNAS 官方社区 — 倍控 BKHD-1264-NAS 随机死机、重启&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;用户反馈设备频繁死机或自动重启，更换主板、内存、电源及升级系统后，仍未解决。&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://forums.truenas.com/t/truenas-hangs-or-reboots-by-itself/37100&quot; rel=&quot;nofollow&quot;&gt;https://forums.truenas.com/t/truenas-hangs-or-reboots-by-itself/37100&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;从国内 V2EX 到国外 TrueNAS、Proxmox 社区，从软路由到 NAS，都有类似的故障反馈。&lt;/p&gt;
-&lt;p&gt;这些案例虽然不能证明所有倍控设备都存在质量问题，但足以让我对其硬件兼容性和稳定性产生严重质疑。&lt;/p&gt;
-&lt;h2&gt;五、倍控，请给消费者一个解释！&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;为什么内存的产品料号与实际识别规格严重不符？&lt;/li&gt;
-&lt;li&gt;SSD 的实际生产厂家及闪存颗粒是什么？&lt;/li&gt;
-&lt;li&gt;有没有进行充分的内存兼容性测试？&lt;/li&gt;
-&lt;li&gt;有没有进行长时间、低负载及深度休眠状态下的稳定性测试？&lt;/li&gt;
-&lt;li&gt;面对国内外用户反馈的类似问题，有没有明确的解决方案？&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;买的是工控机，不是半成品，更不是为了替厂家做硬件兼容性测试！&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;省下来的硬件成本，如果最终变成消费者无休止的故障排查、断网和时间损失，那么这种产品又有什么性价比可言？&lt;/p&gt;
-&lt;p&gt;朋友买的，他不懂，用了几个月估计也是因为断电问题就闲置了两年，今年 10 月转给我的。&lt;/p&gt;
-&lt;p&gt;以上均为个人真实使用经历、实际硬件检测数据及公开论坛案例，供准备购买倍控软路由工控机的朋友参考。&lt;/p&gt;
+&lt;p&gt;那么我蹬一个，已经上架 appstore（不包含国区）&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://i.imgur.com/OTMKXzH.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/OTMKXzH.png&quot;/&gt;&lt;/a&gt;&lt;br/&gt;
+&lt;a href=&quot;https://i.imgur.com/ZGJs6k7.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/ZGJs6k7.png&quot;/&gt;&lt;/a&gt;&lt;br/&gt;
+&lt;a href=&quot;https://i.imgur.com/SRnIwyS.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/SRnIwyS.png&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;github 地址：&lt;a href=&quot;https://github.com/lusfern/v2pal&quot; rel=&quot;nofollow&quot;&gt;https://github.com/lusfern/v2pal&lt;/a&gt;&lt;br/&gt;
+appstore 地址: &lt;a href=&quot;https://apps.apple.com/us/app/v2pal/id6843578318&quot; rel=&quot;nofollow&quot;&gt;https://apps.apple.com/us/app/v2pal/id6843578318&lt;/a&gt;&lt;br/&gt;
+或搜索: v2pal&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>年后招聘市场行情会好一点吗？</title>
+      <link>https://www.v2ex.com/t/1263647</link>
+      <guid>v2ex-1263647</guid>
+      <pubDate>Thu, 10 Dec 2026 07:28:08 GMT</pubDate>
+      <description>&lt;p&gt;国庆节前被裁员了，裁员后边玩边躺了一个多月到十一月中旬。 准备了下简历开始海投前端和全栈，投了半个月时间，每天二三十家，99% 都是未读，偶尔一两家看完简历直接礼貌婉拒。&lt;/p&gt;
+&lt;p&gt;认真梳理了下自己的现状，即使现在有面试，我肯定也过不了。不是科班出身，做的都是些没有技术含量的普通工作，完全不知道有什么亮点能讲的。&lt;/p&gt;
+&lt;p&gt;我也根本没有经历过正规的面试，之前的几份工作面试都特别简单，几年前面试时，面试官就问了 Vue 父子组件怎么传值，问了几个项目上的问题，全程不到 10 分钟，我就入职了。&lt;/p&gt;
+&lt;p&gt;而且自从今年高强度使用 AI， Vue、React 那些底层原理甚至 API 都忘光了，只记得 Proxy 和 Fiber 什么的关键字。 后端和 Agent 开发也只是会一些皮毛，简历上我都不知道写什么。&lt;/p&gt;
+&lt;p&gt;随着连续十几天没有回应的打招呼，我的心理压力也越来越大，眼看自己心态要崩掉，赶紧停止了这种无意义的行为，停止投递休息了一天之后，情绪总算好多了。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;一同被裁员的同事们和我情况都差不多，基本都没有面试，好多人都已经回老家了，更有甚者已经开始卖炸串了，给我说一天能赚 1000 多，我看的很是羡慕，但觉得似乎也没那么简单。&lt;/p&gt;
+&lt;p&gt;房租交到年底了，还有两个月时间，我也只能在这两个月时间恶补一下相关知识，准备年后的面试了。 如果年后这样再找不到工作，那我到底还能干嘛呢？ 只有天知道。&lt;/p&gt;
 </description>
     </item>
   </channel>
