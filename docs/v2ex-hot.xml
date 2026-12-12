@@ -4,91 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Sat, 12 Dec 2026 07:56:34 GMT</lastBuildDate>
-    <item>
-      <title>瘫坐！6.3 很好用！</title>
-      <link>https://www.v2ex.com/t/1264049</link>
-      <guid>v2ex-1264049</guid>
-      <pubDate>Sat, 12 Dec 2026 00:44:40 GMT</pubDate>
-      <description>&lt;p&gt;用了会感觉出来的&lt;/p&gt;
-&lt;p&gt;沟通更自然，更容易理解用户意图&lt;br/&gt;
-写代码不容易干到一半就停&lt;br/&gt;
-前端视觉设计改善明显&lt;br/&gt;
-额度非常耐等&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>我也做了一个爆火的网站</title>
-      <link>https://www.v2ex.com/t/1264015</link>
-      <guid>v2ex-1264015</guid>
-      <pubDate>Fri, 11 Dec 2026 15:15:37 GMT</pubDate>
-      <description>&lt;p&gt;最近浏览 twitter，一个 two strangers 的网站火了是部署在 cloudflare 的，因为太火宕机了。&lt;br/&gt;
-我感觉机会来了，最近好多早期互联网的玩儿法又在火了。&lt;/p&gt;
-&lt;p&gt;我注册了域名 &lt;a href=&quot;http://twostrangers.org/?ref=v2ex&quot; rel=&quot;nofollow&quot;&gt;twostrangers.org&lt;/a&gt;, 借助 gemini 4 Neon + Cloudflare，网页开发了匿名聊天网站，不敢想象——现在竟然如此的容易。&lt;/p&gt;
-&lt;p&gt;上线之后，很快就火起来了，我接到了 x 上开发者宕机的流量，后来这个人还发了一个币，我感觉走偏了。&lt;/p&gt;
-&lt;p&gt;我坚持不断的更新，后来域名的新站越来越多了。&lt;/p&gt;
-&lt;p&gt;昨天一天的数据如下，今天估计更加好，30 分钟在线，最高 4500 人。&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;在线统计&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/dHq1kkv.png&quot;/&gt;&lt;br/&gt;
-昨天差不多 16w PV，3.9w 人玩过。我从没有做过这么火的网站。&lt;/p&gt;
-&lt;p&gt;但第一天，我并没有找到付费点。&lt;/p&gt;
-&lt;p&gt;我只加了打赏，但是一毛钱也没有。后来，随着用户的增多，需求出现了。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;自动翻译&lt;/li&gt;
-&lt;li&gt;屏蔽某一些国家&lt;/li&gt;
-&lt;li&gt;找到聊过的朋友&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;所以，我理解了，需求是做了产品之后才出现的，靠想很难知道。&lt;/p&gt;
-&lt;p&gt;还有一个坑，我最初没觉会火，就把同时在线设置了 1000 的上限，怕 cloudflare 被刷（现在我加了很多防护），很多用户等待太久就离开了。&lt;br/&gt;
-我直到今天中午才发现，增加了上限，对不起之前等待的用户。这些用户也被我赶走了。&lt;/p&gt;
-&lt;p&gt;我还在设计新的玩儿法，围绕着匿名聊天这个核心。&lt;/p&gt;
-&lt;p&gt;竞争也越来越激烈了，一天增加了十几个域名，能不能打过还不知道。&lt;/p&gt;
-&lt;p&gt;我还增加了新的玩儿法，用户可以创建一个新的 room，他的粉丝，或者别的朋友可以进来。&lt;br/&gt;
-他的朋友知道他是谁，但他不知道。&lt;/p&gt;
-&lt;p&gt;希望可以社交裂变，写这个文章之前才上，后面有效果，这里更新。大家也可以玩 &lt;a href=&quot;http://twostrangers.org/&quot; rel=&quot;nofollow&quot;&gt;Two Strangers&lt;/a&gt;，有什么思路，可以指教。&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>体制内降薪一半，还去吗？</title>
-      <link>https://www.v2ex.com/t/1263973</link>
-      <guid>v2ex-1263973</guid>
-      <pubDate>Fri, 11 Dec 2026 09:38:11 GMT</pubDate>
-      <description>&lt;p&gt;还有三四年就 35 了，有两个 offer，一个是可以继续在互联网干（AI 产业链相关，大厂内包，偏管理，公司环境好），一个是体制内（事业编，比较老旧的办公环境）技术岗但是年包几乎少一半。二线城市，且通勤距离一样。&lt;br/&gt;
-假设能苟到 35，继续在体制外混，相当于体制内干到快 40 的收入，而且体制内也可能以后会温水煮青蛙降薪，但确实裁员风险比较小。&lt;br/&gt;
-如果是你，各位佬会怎么选？&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>失业期间，大家都在干啥子尼？</title>
-      <link>https://www.v2ex.com/t/1263951</link>
-      <guid>v2ex-1263951</guid>
-      <pubDate>Fri, 11 Dec 2026 08:37:21 GMT</pubDate>
-      <description>&lt;p&gt;先说下我的情况，中秋节前裁员，拿到补偿到现在快三个月了。&lt;/p&gt;
-&lt;p&gt;要是放在以前，我都会天天焦虑的，但是最近突然都不焦虑了，不知道为啥。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;然后这几个月尼，主要是干了几件事。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;11 月份去上海、杭州等城市溜达了一圈，见了些前同事、前领导。&lt;/li&gt;
-&lt;li&gt;被裁前后开始运营 X 账号，到现在不温不火的，哈哈哈。虽然坚持下去了，是不够卷吗？&lt;/li&gt;
-&lt;li&gt;不想花太多时间去运营 X，所以就开发了一个网站来帮忙运营，现在还是零收入。有需要的朋友可以来体验下，顺便帮忙找找问题。哈哈哈。&lt;/li&gt;
-&lt;li&gt;学习英语，目前还在 B1 与 B2 之间吧，一些高级词汇不熟，在考虑要不要续费尼。&lt;/li&gt;
-&lt;li&gt;学习 AI Agent，想着后面找工作，想找 AI 方向，现在半放弃。&lt;/li&gt;
-&lt;li&gt;每天坚持去健身房，现在唯一的外出机会。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;总而言之，感觉要做的事情太多了尼。但是很多都是要长期坚持才有收益的尼，昨天因为一个花时间搞的页面上线后，没流量，把我搞郁闷了，哈哈哈。&lt;/p&gt;
-&lt;p&gt;然后 AI 告诉我，要转变身份，从开发者转成运营，做产品不要沉迷于开发这个身份。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;所以大家失业期间都在干啥尼？？欢迎交流的尼。&lt;/p&gt;
-&lt;p&gt;如果有独立开发者与运营 X 的同学，那么更好了。哈哈哈。&lt;/p&gt;
-&lt;p&gt;对了，如果有招人的公司，那也非常好尼。目前在成都尼，以前主要是 flutter、Android 方向。&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>处于这个时间，2026 年末，还有必要学习一门新编程语言吗？</title>
-      <link>https://www.v2ex.com/t/1263959</link>
-      <guid>v2ex-1263959</guid>
-      <pubDate>Fri, 11 Dec 2026 08:58:40 GMT</pubDate>
-      <description>处于这个时间，2026 年末，还有必要学习一门新编程语言吗？</description>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 23:34:47 GMT</lastBuildDate>
     <item>
       <title>何去，何从</title>
       <link>https://www.v2ex.com/t/1264100</link>
@@ -108,6 +24,38 @@
 </description>
     </item>
     <item>
+      <title>瘫坐！6.3 很好用！</title>
+      <link>https://www.v2ex.com/t/1264049</link>
+      <guid>v2ex-1264049</guid>
+      <pubDate>Sat, 12 Dec 2026 00:44:40 GMT</pubDate>
+      <description>&lt;p&gt;用了会感觉出来的&lt;/p&gt;
+&lt;p&gt;沟通更自然，更容易理解用户意图&lt;br/&gt;
+写代码不容易干到一半就停&lt;br/&gt;
+前端视觉设计改善明显&lt;br/&gt;
+额度非常耐等&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra 这一波 直接真正拉开了与国模的差距</title>
+      <link>https://www.v2ex.com/t/1264108</link>
+      <guid>v2ex-1264108</guid>
+      <pubDate>Sat, 12 Dec 2026 06:31:16 GMT</pubDate>
+      <description>&lt;p&gt;完全不在一个段位了。&lt;br/&gt;
+尾灯马上就看不到了。&lt;br/&gt;
+哎。&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>看看你的咪咪，想看谁就发给谁。</title>
+      <link>https://www.v2ex.com/t/1264131</link>
+      <guid>v2ex-1264131</guid>
+      <pubDate>Sat, 12 Dec 2026 09:08:14 GMT</pubDate>
+      <description>&lt;p&gt;做了个小网站&lt;/p&gt;
+&lt;p&gt;看看你的咪咪，想看谁就发给谁。&lt;/p&gt;
+&lt;p&gt;上传有码需要点赞解码，好朋友们帮我体验一下，记得来反馈，感谢。https://kkmm.wslj.website&lt;/p&gt;
+</description>
+    </item>
+    <item>
       <title>没有人觉得“数字游民”这个概念本身很骗局吗</title>
       <link>https://www.v2ex.com/t/1264097</link>
       <guid>v2ex-1264097</guid>
@@ -122,50 +70,62 @@
 </description>
     </item>
     <item>
-      <title>大家有没有收集限免 app 的习惯？</title>
-      <link>https://www.v2ex.com/t/1263988</link>
-      <guid>v2ex-1263988</guid>
-      <pubDate>Fri, 11 Dec 2026 11:30:55 GMT</pubDate>
-      <description>&lt;p&gt;截止目前，已经收集了 900 多个 App。&lt;/p&gt;
-&lt;p&gt;每天几乎不间断，看到有意思的 App 就会顺手收集一下。最近感觉 App 上新越来越频繁，每天要处理的数量也越来越多，突然有点收集不过来了。🤣&lt;/p&gt;
-&lt;p&gt;一开始只是觉得挺有意思，没想到慢慢变成了一件需要持续投入时间的事情。&lt;/p&gt;
-&lt;p&gt;顺便分享一下我自己做的一个小项目：AppStash: App Archive Notes&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;IMG_2026-12-11-19-21-13-1.webp&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://cdn.jsdelivr.net/gh/zhen-ke/img@main/202606/IMG_2026-12-11-19-21-13-1.webp&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;不知道 V2EX 上有没有同样喜欢收集 App 的朋友？你们一般怎么管理这些收藏？&lt;/p&gt;
+      <title>从我被喝茶 到闲鱼正式不允许境外 AI 服务 还不到一周</title>
+      <link>https://www.v2ex.com/t/1264095</link>
+      <guid>v2ex-1264095</guid>
+      <pubDate>Sat, 12 Dec 2026 04:52:36 GMT</pubDate>
+      <description>&lt;p&gt;前几天我被查水表的时候，是因为触发了苹果境外 id 的关键词，让我把苹果 id 相关的链接都删了。&lt;/p&gt;
+&lt;p&gt;第二天再次联系我，让我把境外 AI 相关的链接也删了，因为我只是一个导航，所以只是我删了不要收录了就行。&lt;/p&gt;
+&lt;p&gt;然后对方说淘宝闲鱼也有从事这个服务的，但这些平台也会慢慢让下架的。&lt;/p&gt;
+&lt;p&gt;这还不到一周时间，果然闲鱼就先发公告了，不让做了。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;pup53LT.jpg&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://s41.ax1x.com/2026/12/12/pup53LT.jpg&quot;/&gt;&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>为什么大家这么喜欢旁路由而不是二级路由</title>
-      <link>https://www.v2ex.com/t/1264032</link>
-      <guid>v2ex-1264032</guid>
-      <pubDate>Fri, 11 Dec 2026 17:20:20 GMT</pubDate>
-      <description>&lt;p&gt;我一直很好奇，为什么大家这么喜欢旁路由，明明部署上它带来的问题并不少（非对称转发、IPv6 不受控等)。&lt;/p&gt;
-&lt;p&gt;为什么很少有人选择把需要科学上网的网关作为二级路由？&lt;/p&gt;
-&lt;p&gt;如果是为了避免双重 Nat，对于 IPv4 来说，完全可以把二级路由的 Nat 功能关掉，让二级路由只做三层转发而不做地址转换，然后再在主路由上写一条静态路由回程嘛。而对于 IPv6 来说，则可以直接让二级路由接受上级路由委派的 ULA 地址的 PD 前缀，然后让代理软件处理 IPv6 的 ULA 地址。&lt;/p&gt;
-&lt;p&gt;这样网关之间的状态就清晰了，也没有不对称三角转发带来的各种问题了。&lt;/p&gt;
+      <title>GPT-6.3 Astra 到底咋样啊</title>
+      <link>https://www.v2ex.com/t/1264062</link>
+      <guid>v2ex-1264062</guid>
+      <pubDate>Sat, 12 Dec 2026 01:57:52 GMT</pubDate>
+      <description>&lt;p&gt;还没用上，可急死我了，谁能告诉我，到底有啥提升啊！！！&lt;br/&gt;
+看到好多制作了炫酷的视屏的，GPT 咋做的视屏啊。是有什么特殊工具吗？我用 codex 做不了。&lt;br/&gt;
+我是非视屏专业人员，但看着那些酷炫视屏，想玩一玩&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>GPT-6.3 Astra 发布，全面升级</title>
-      <link>https://www.v2ex.com/t/1264041</link>
-      <guid>v2ex-1264041</guid>
-      <pubDate>Fri, 11 Dec 2026 19:54:03 GMT</pubDate>
-      <description>&lt;h2&gt;基本信息&lt;/h2&gt;
-&lt;p&gt;刚发布还正在实测，从报告书来看，几乎把之前的问题都解决了&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;比 Fable 便宜很多，相比 GPT-6.2 Astra，用量增加 3 倍&lt;/li&gt;
-&lt;li&gt;比 6.2 快 25%&lt;/li&gt;
-&lt;li&gt;加入了音频和视频理解能力&lt;/li&gt;
-&lt;li&gt;前端设计风格增强&lt;/li&gt;
-&lt;li&gt;最重要的，更擅长协作：表达清晰，能有效利用你提供的上下文，也更懂你的意思&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;内测人员评价&lt;/h2&gt;
-&lt;p&gt;之前狂喷 6.2 的 theo 这次的评价是「They should have called this GPT 7.」&lt;/p&gt;
-&lt;h2&gt;新增了持久模式&lt;/h2&gt;
-&lt;p&gt;&lt;img alt=&quot;img&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/Jgxdxzc.png&quot;/&gt;&lt;/p&gt;
-&lt;h2&gt;跑分&lt;/h2&gt;
-&lt;p&gt;&lt;img alt=&quot;img&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/jpkSctL.png&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;img&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/bulYbPd.png&quot;/&gt;&lt;/p&gt;
+      <title>想在家架一个机房式服务器，朋友们有推荐的型号吗，要安静的</title>
+      <link>https://www.v2ex.com/t/1264068</link>
+      <guid>v2ex-1264068</guid>
+      <pubDate>Sat, 12 Dec 2026 02:34:10 GMT</pubDate>
+      <description>&lt;p&gt;想在家架一个机房式服务器，朋友们有推荐的型号吗，要安静的，平时跑的任务也不多，负载不大。&lt;br/&gt;
+我目前大致了解了一下，感觉 NEC Express5800(迷你的)、HPE DL20Gen10、HPE DL380Gen10、HPE DL360Gen10 等，或者其他推荐的型号。&lt;br/&gt;
+求朋友们帮我谋划谋划，谢谢&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>[友提] 这次 6.3 发布还附带送一次重置</title>
+      <link>https://www.v2ex.com/t/1264056</link>
+      <guid>v2ex-1264056</guid>
+      <pubDate>Sat, 12 Dec 2026 01:29:53 GMT</pubDate>
+      <description>&lt;p&gt;@&lt;a href=&quot;/member/Tibo&quot;&gt;Tibo&lt;/a&gt;&lt;br/&gt;
+Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 &lt;/p&gt;
+&lt;p&gt;Another fun fact, today is OpenAI&#39;s 11th birthday. It&#39;s December 11. Tweet went out at 11:11.&lt;/p&gt;
+&lt;p&gt;Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.&lt;/p&gt;
+&lt;p&gt;中午 12 点前&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>大陆如何入金到港卡损耗最小？</title>
+      <link>https://www.v2ex.com/t/1264176</link>
+      <guid>v2ex-1264176</guid>
+      <pubDate>Sat, 12 Dec 2026 13:08:06 GMT</pubDate>
+      <description>&lt;p&gt;今天去香港办了众安，汇丰，还有老虎。&lt;/p&gt;
+&lt;p&gt;目前还差入金到港卡完成薅羊毛。&lt;/p&gt;
+&lt;p&gt;目前有大概 6w 多 RMB 需要转到港卡。&lt;/p&gt;
+&lt;p&gt;请问如何损耗最小，费用最划算？&lt;/p&gt;
+&lt;p&gt;在线等。&lt;/p&gt;
+&lt;p&gt;或者有没有老哥深圳的，能够面交换汇？&lt;/p&gt;
+&lt;p&gt;我给您国内卡转人民币，您给我转港币或美元？&lt;/p&gt;
+&lt;p&gt;一个疑惑：这种线下交易换汇，如何保证安全。&lt;/p&gt;
 </description>
     </item>
   </channel>
