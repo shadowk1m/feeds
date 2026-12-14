@@ -4,136 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Mon, 14 Dec 2026 02:14:09 GMT</lastBuildDate>
-    <item>
-      <title>[AIask]GPT-6.3 Astra，真的猛，一天调用量好几个 B。还好，倍率只有 0.013x，压力不大。</title>
-      <link>https://www.v2ex.com/t/1264250</link>
-      <guid>v2ex-1264250</guid>
-      <pubDate>Sun, 13 Dec 2026 03:37:53 GMT</pubDate>
-      <description>&lt;p&gt;GPT-6.3 Astra，真的猛，一天调用量好几个 B。还好，倍率只有&lt;strong&gt;0.013x&lt;/strong&gt;，压力不大。  &lt;/p&gt;
-&lt;p&gt;爽吃地址：&lt;a href=&quot;https://aiask.me&quot; rel=&quot;nofollow&quot;&gt;https://aiask.me&lt;/a&gt; ，分组：gpt - 跑量 2 ，&lt;strong&gt;稳定满血满智，限时送 8 倍极速&lt;/strong&gt;！&lt;/p&gt;
-&lt;p&gt;顺带发点&lt;strong&gt;赛博鸡蛋&lt;/strong&gt;，回复用户 id 就发。 用户 ID，在登录后面板的左边 LOGO 旁边。  &lt;/p&gt;
-&lt;p&gt;[&lt;strong&gt;最新福利&lt;/strong&gt;]&lt;br/&gt;
-1，分组：&lt;strong&gt;Opus5.5 haiku-5-5 sonnet-5-5 跑量&lt;/strong&gt;，满血满智商极速。这次除了支持 claude-opus-5-5、还支持 claude-haiku-5-5、claude-sonnet-5-5。倍率不变，还是原来的 &lt;strong&gt;0.05x&lt;/strong&gt; &lt;/p&gt;
-&lt;p&gt;2，分组：&lt;strong&gt;视频-按秒计费&lt;/strong&gt;，上架 &lt;strong&gt;happywan&lt;/strong&gt; (短剧制作神器) 视频模型，生成视频时间可长达 45 秒，适合短剧制作，价格低至&lt;strong&gt;0.042&lt;/strong&gt; / 秒。happywan 视频模型 单次生成最多可接入 70 个全模态参考元素（素材）。    &lt;/p&gt;
-&lt;p&gt;3，分组：&lt;strong&gt;AI 生图&lt;/strong&gt;，上线 gemini-3-pro-image-preview、gemini-nano-banana-3、gemini-nano-banana-2.1、gemini-3.1-flash-image-preview 等 gemini 生图模型（细节颗粒度拉满），只需 &lt;strong&gt;0.012&lt;/strong&gt; / 张，原生通道，非超分。香蕉模型生图，细节颗粒度拉满。gpt-image-2.6-flare、gpt-image-2.6-sunburst 生图限时特惠，只需 &lt;strong&gt;0.003&lt;/strong&gt; / 张  &lt;/p&gt;
-&lt;p&gt;4，分组：&lt;strong&gt;Gemini 按次/按量收费 抗截断&lt;/strong&gt;，gemini-4-neon 一次调用只需 &lt;strong&gt;0.023&lt;/strong&gt;，gemini-4-hydrogen 一次调用只需 &lt;strong&gt;0.00874&lt;/strong&gt; &lt;/p&gt;
-&lt;p&gt;5，分组：&lt;strong&gt;国模-跑量 1&lt;/strong&gt;，倍率：&lt;strong&gt;0.06x&lt;/strong&gt;，deepseek-v4.1-flash 等模型可用  &lt;/p&gt;
-&lt;p&gt;[&lt;strong&gt;智力测试图&lt;/strong&gt;]&lt;br/&gt;
-&lt;img alt=&quot;IQ check&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://picui.ogmua.cn/s1/2026/12/13/6b1e126acc3b2.webp&quot;/&gt;&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>年初我还在嘲笑用 ai 剪辑视频的人</title>
-      <link>https://www.v2ex.com/t/1264289</link>
-      <guid>v2ex-1264289</guid>
-      <pubDate>Sun, 13 Dec 2026 07:40:04 GMT</pubDate>
-      <description>&lt;p&gt;但是认为用 ai 剪辑视频太浪费 token 了，得不偿失&lt;/p&gt;
-&lt;p&gt;但是现在用 6.3Astra 剪辑视频真的太流畅了，效果又好，甚至不需要剪辑软件直接就完成了&lt;/p&gt;
-&lt;p&gt;AI 发展实在太快了&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>首选密码管理器？2026</title>
-      <link>https://www.v2ex.com/t/1264348</link>
-      <guid>v2ex-1264348</guid>
-      <pubDate>Sun, 13 Dec 2026 13:07:52 GMT</pubDate>
-      <description>&lt;p&gt;1.Bitwarden&lt;br/&gt;
-2.1Password&lt;br/&gt;
-3.Google 密码管理工具&lt;br/&gt;
-4.Apple Password&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>macOS 加密备份工具 Arklet 更新到 0.5.0：新增 Apple 照片冷备、压缩限速与快照对比（送 Pro 买断码）</title>
-      <link>https://www.v2ex.com/t/1264242</link>
-      <guid>v2ex-1264242</guid>
-      <pubDate>Sun, 13 Dec 2026 02:59:54 GMT</pubDate>
-      <description>&lt;p&gt;前几天在 V2EX 发了 Arklet 0.1.0 的介绍贴（基础定位和原理详情可以看上一篇：&lt;a href=&quot;https://v2ex.com/t/1263281&quot; rel=&quot;nofollow&quot;&gt;https://v2ex.com/t/1263281&lt;/a&gt; ）。这几天集中迭代了一轮，连发了几个版本，刚刚把 &lt;strong&gt;0.5.0&lt;/strong&gt; 推了上去，整理一下相对 0.1.0 比较大的变化，也再送一批 Pro 买断码给 V 友体验。&lt;/p&gt;
-&lt;h3&gt;一、几个主要的新功能&lt;/h3&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;strong&gt;Apple 照片零锁定冷备份（0.5.0）&lt;/strong&gt;&lt;br/&gt;
-新增了独立的 Apple 照片备份计划，不再是把整个封闭的 &lt;code&gt;.photoslibrary&lt;/code&gt; 硬塞进去，而是将原图、Live Photo（&lt;code&gt;.heic&lt;/code&gt; + &lt;code&gt;.mov&lt;/code&gt;）、RAW+JPEG 配对和编辑成片，按拍摄时间整理成跨平台可读的普通目录（&lt;code&gt;Apple Photos/YYYY/YYYY-MM/&lt;/code&gt; 或 &lt;code&gt;YYYY/&lt;/code&gt;）。恢复到 macOS、Windows、Linux 或 NAS 上都能直接打开看。&lt;ul&gt;
-&lt;li&gt;本地原图走 APFS 零额外空间克隆；&lt;/li&gt;
-&lt;li&gt;兼容 iCloud「优化 Mac 储存空间」：默认只备本地原图并明确报告跳过数量，也支持按需开启 iCloud 原图流式下载归档（带默认 5 GB 防爆盘余量守卫和备份后自动清缓存）；&lt;/li&gt;
-&lt;li&gt;可选导出轻量 &lt;code&gt;.arklet-meta.json&lt;/code&gt;，保留相簿、收藏与拍摄位置；&lt;/li&gt;
-&lt;li&gt;历史照片快照的浏览和恢复同样永久免费。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;img alt=&quot;&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://pub-090ff96852964827a2c4749318e5097a.r2.dev/2026/12/13/v2ex-arklet-050-apple-photos.jpg&quot;/&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;快照对比、存储洞察与单快照删除&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;可以直接对比同一计划的两份快照，看清楚两次之间新增、修改、删除了哪些文件；&lt;/li&gt;
-&lt;li&gt;存储位置页新增实际占用 vs 历史逻辑总量的空间洞察；&lt;/li&gt;
-&lt;li&gt;快照浏览器支持右键或顶栏菜单安全删除单个历史快照（可选是否立即回收未引用空间）；&lt;/li&gt;
-&lt;li&gt;快照现已按计划严格归类，同一存储位置挂多个计划时，自动清理只动本计划自己的快照。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;备份前试运行（Dry Run）与更灵活的调度&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;备份前可以先跑一次试运行，预估当前排除规则下会扫描和上传多少体积，不写入数据；&lt;/li&gt;
-&lt;li&gt;每日、每周支持自定义具体时间，新增「仅接入电源时备份」和「静默时段」；&lt;/li&gt;
-&lt;li&gt;菜单栏新增一键「全部备份」，按顺序排队执行所有计划。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;支持 Homebrew 安装&lt;/strong&gt;&lt;br/&gt;
-&lt;code&gt;brew install --cask solocraft-app/tap/arklet&lt;/code&gt;（也可以在官网 &lt;a href=&quot;https://arklet.app/zh/&quot; rel=&quot;nofollow&quot;&gt;https://arklet.app/zh/&lt;/a&gt; 直接下 DMG）。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h3&gt;二、性能与传输优化&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;按计划配置压缩与上传限速&lt;/strong&gt;：支持为每个计划选择压缩级别，进一步节省云端对象存储空间和流量；远端上传支持限速，避免大备份占满宽带（外置硬盘始终全速），进度条实时显示已传输体积与预计剩余时间。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;多目标并行预检 + 永久错误熔断&lt;/strong&gt;：多目的地备份启动前并行探测所有目标，遇到局域网 NAS 连不上、403 凭证失效或存储桶不存在时秒级跳过或立刻中止，不再傻等十几分钟阻塞其他健康副本；部分完成时会给出清晰的故障分类和一键检查入口。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;无变动不产生空快照&lt;/strong&gt;：目录没变化时默认跳过生成空快照，版本历史更干净。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;实测一个包含 30,315 个文件的代码工程，开启压缩备份到远端 S3（RustFS）约 1 分钟完成，新增上传 698.9 MB：&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://pub-090ff96852964827a2c4749318e5097a.r2.dev/2026/12/13/v2ex-arklet-050-perf-benchmark.png&quot;/&gt;&lt;/p&gt;
-&lt;h3&gt;三、UI 升级与细节修复&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;深浅色视觉重构&lt;/strong&gt;：主窗口、存储详情、快照恢复、设置和所有弹窗统一了三层卡片视觉层级与按钮规范，把「仓库维护」和「移除存储位置」危险区做了清晰隔离；重写了菜单栏弹出窗口，高度随计划自适应。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;实用改进与 Bug 修复&lt;/strong&gt;：排除规则里的实时路径测试器现在支持直接从访达拖入真实文件或文件夹测试；修复了外观切换时局部短暂错色、相对时间（如“上次备份”）停滞不刷新、授予完全磁盘访问权限后有弹窗时无法正常「退出并重新打开」，以及粘贴激活码带空格换行报错等问题。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr/&gt;
-&lt;h3&gt;送码（Arklet Pro 买断码）&lt;/h3&gt;
-&lt;p&gt;这次同样准备了一批 &lt;strong&gt;Arklet Pro 正式买断码&lt;/strong&gt;送给 V 友体验（含 1 年更新，1 年内发布的所有版本均可永久使用，支持 3 台 Mac，激活一次后离线校验）。&lt;/p&gt;
-&lt;p&gt;有兴趣试用的朋友，直接回复留个邮箱（明文或 Base64 都行）我直接发过去。&lt;strong&gt;另外说一句，1 年更新期满后如果你还在继续用、想升后续新版本，直接再找我就行。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;官网：&lt;a href=&quot;https://arklet.app/zh/&quot; rel=&quot;nofollow&quot;&gt;https://arklet.app/zh/&lt;/a&gt;&lt;br/&gt;
-更新日志：&lt;a href=&quot;https://arklet.app/zh/changelog&quot; rel=&quot;nofollow&quot;&gt;https://arklet.app/zh/changelog&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://arklet.app/assets/images/restore-zh.webp&quot;/&gt;&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>学点什么面对以后的生活呢？</title>
-      <link>https://www.v2ex.com/t/1264317</link>
-      <guid>v2ex-1264317</guid>
-      <pubDate>Sun, 13 Dec 2026 10:29:40 GMT</pubDate>
-      <description>&lt;p&gt;应该分 2 种类型？ 婚前婚后？&lt;br/&gt;
-我和 ai 多次沟通 ai 说还是学电工 然后搞 plc 编程 以后可以润出去。 再有就是出国学修飞机 你们觉得怎么样？ 值不值得背水一战？ 还是学学后端 再找找工作？（题主 10 年前端）  你说没工作吧，干点啥还挣不出口吃的呢？我刚进 30，我前女友刚毕业都去了个医疗运营公司 一个月 3000 块都能吊我，我之前工资是她 16 倍，但是人家 3000 块挣的都很开心，还让我也去她那上班。。。你们怎么抉择？是再等等？ 还是随便找个工作应付生活？等到啥时候？&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>美国针对 HuggingFace 和 Github 的 KYC 提案，可能是灭顶之灾？</title>
-      <link>https://www.v2ex.com/t/1264395</link>
-      <guid>v2ex-1264395</guid>
-      <pubDate>Mon, 14 Dec 2026 00:34:53 GMT</pubDate>
-      <description>&lt;p&gt;搜了一下站内无此话题的讨论。目的是为了打击开源 AI 模型，但手段是：HF 和 GH 的 KYC。Github 进行 KYC，极有可能迫使那些开发让我们访问互联网的各种协议（你肯定知道我在说什么）和客户端的开发者也 KYC，那么，这部分项目还怎么继续呢？好像还没有人意识到这个问题的严重性。&lt;/p&gt;
-&lt;p&gt;具体可见：&lt;a href=&quot;https://x.com/solidintel_x/status/2130950396583748045&quot; rel=&quot;nofollow&quot;&gt;https://x.com/solidintel_x/status/2130950396583748045&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;主要内容：&lt;/p&gt;
-&lt;p&gt;美国众议员 Josh Gottheimer（民主党-新泽西州）和 John Moolenaar（共和党-密歇根州）提出了这项跨党派的 TRACE 法案，旨在打击对强大人工智能模型及黑客工具的匿名访问行为。该法案的内容包括：&lt;/p&gt;
-&lt;p&gt;要求如 GitHub 和 Hugging Face 这样的平台对上传或下载相关人工智能模型及工具的用户进行身份验证和注册操作；&lt;br/&gt;
-针对由外国对手（包括中国）开发的模型，以及符合特定能力门槛的模型实施监管；&lt;br/&gt;
-赋予商务部制定和执行这些要求的权力；&lt;br/&gt;
-对不符合要求的平台处以最高 50,000 美元的罚款，对用户处以 10,000 美元的罚款。&lt;/p&gt;
-&lt;p&gt;该法案虽然已经提出，但尚未获得通过。这些要求目前仍不属于法律条文。&lt;/p&gt;
-&lt;p&gt;来源：美国众议员 Josh Gottheimer 和 John Moolenaar，Semafor。&lt;/p&gt;
-</description>
-    </item>
+    <lastBuildDate>Mon, 14 Dec 2026 17:45:03 GMT</lastBuildDate>
     <item>
       <title>提车了</title>
       <link>https://www.v2ex.com/t/1264402</link>
@@ -144,11 +15,11 @@
 </description>
     </item>
     <item>
-      <title>gpt 6.3 astra ultra 未能解决我的项目问题，花了一天 10-20 小时高强度使用未果，换 gemini 不到 1 小时完美解决</title>
-      <link>https://www.v2ex.com/t/1264237</link>
-      <guid>v2ex-1264237</guid>
-      <pubDate>Sun, 13 Dec 2026 02:39:50 GMT</pubDate>
-      <description>&lt;p&gt;看样子 gpt 6.3 astra 所谓的 [陆地神仙] 还在睡大觉中，我暂时唤不醒它&lt;/p&gt;
+      <title>这个月杠杆赚了 32.1W 刀，怎么运回国难住我了，特来请教</title>
+      <link>https://www.v2ex.com/t/1264519</link>
+      <guid>v2ex-1264519</guid>
+      <pubDate>Mon, 14 Dec 2026 05:38:18 GMT</pubDate>
+      <description>&lt;p&gt;我已经很久不玩了，刚开始接触还是十年前，第一次接触 btc 还是 7000 左右人民币的时候，后来 18 年又玩了一阵，当时是冲这狗狗币去的，扔里点钱最后也没剩下啥，然后也就没管剩下的钱，这个月把剩下的钱直接梭哈 btc 了，现在着实已经回本，但不知道怎么把米运回国，我想着用币安 c2c 的方式，感觉这个是不是靠谱点？有没有人了解给出个主意&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -170,209 +41,129 @@
 </description>
     </item>
     <item>
-      <title>超好看超好用的「免费」Jellyfin/Emby 播放器</title>
-      <link>https://www.v2ex.com/t/1264305</link>
-      <guid>v2ex-1264305</guid>
-      <pubDate>Sun, 13 Dec 2026 09:28:44 GMT</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;软件名称&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Jellume&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;一句简介&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;一款颜值与实力兼具的免费 Jellyfin / Emby 第三方客户端，拥有液态玻璃设计、MPV 播放内核、弹幕、在线字幕搜索、AI 字幕翻译等功能。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;应用平台&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Android、iOS、iPadOS、Android TV、Apple TV&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;推荐类型&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;[开发者自荐]&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;是否收费&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;完全免费，所有客户端功能均可免费使用。&lt;/p&gt;
+      <title>20261214 深圳买车买哪个油车还是电车？</title>
+      <link>https://www.v2ex.com/t/1264437</link>
+      <guid>v2ex-1264437</guid>
+      <pubDate>Mon, 14 Dec 2026 02:30:17 GMT</pubDate>
+      <description>&lt;h1&gt;目前深漂十几年了，从没摸过车，只是有驾照，想买个车&lt;/h1&gt;
+&lt;h2&gt;看的有 rav4 和 宋 ultra 和 model y&lt;/h2&gt;
+&lt;h4&gt;需求是没有用车的地方，仅仅只是为了回老家过年拜年&lt;/h4&gt;
+&lt;h4&gt;深圳回老家 700km 左右，买电车怕充电好久，自己也没冲电固定车位&lt;/h4&gt;
+&lt;h4&gt;目前主推看了 rav4 落地龙华店 15.8w 挂东莞惠州牌还没试驾&lt;/h4&gt;
+&lt;h4&gt;请问有车的大佬们选哪个好呀谢谢&lt;/h4&gt;
+</description>
+    </item>
+    <item>
+      <title>[送码][macOS] iShot 又要续订阅了，自己做了个截图录屏工具 PokoShot：一个 App 替代 iShot + Snipaste + Screen Studio</title>
+      <link>https://www.v2ex.com/t/1264572</link>
+      <guid>v2ex-1264572</guid>
+      <pubDate>Mon, 14 Dec 2026 07:16:12 GMT</pubDate>
+      <description>&lt;p&gt;今天发布我的第一个 App：&lt;strong&gt;PokoShot&lt;/strong&gt;，一款 Mac 上的截图 + 录屏工具。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://pokoshot.app/&quot; rel=&quot;nofollow&quot;&gt;https://pokoshot.app/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;都说 AI 开发者一上来最爱做的就是待办、截图和记账，我也没能免俗😅，虽然截图 App 早就泛滥了，但为什么还是想做呢。我觉得现在有了 SOTA 模型去做这些确实简单多了，但是不能拿着锤子找钉子，否则就是为了做而做了，要做的话，不如就从自己日常需要和不太顺手的地方入手。&lt;/p&gt;
+&lt;p&gt;我之前一直在用 iShot，每年都要续订阅，刚好最近又快到期了，加上它也缺少我需要的几个功能，有些设计用着也不太顺手，就想干脆自己写一个。&lt;/p&gt;
+&lt;p&gt;于是就做了 PokoShot。简单来说，我希望它能同时替代 iShot 这类截图 App，以及 Snipaste 和 Screen Studio。&lt;br/&gt;
+当然，我不希望只是把三类工具的功能拼到一起，我也按自己的想法做了一些不一样的细节。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;PokoShot 功能总览&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://download.pokoshot.app/v2ex/pokoshot/card-01.png&quot;/&gt;&lt;/p&gt;
 &lt;hr/&gt;
-&lt;h2&gt;应用简介&lt;/h2&gt;
-&lt;p&gt;大家好，我是 Jellume 的开发者，今天给大家带来一款我自己开发的 Jellyfin / Emby 播放器。&lt;/p&gt;
-&lt;p&gt;不知道各位玩 NAS 的朋友，有没有和我一样的经历。&lt;/p&gt;
-&lt;p&gt;花了不少钱买硬盘，花了不少时间整理影视资源，又折腾了半天自动化下载、刮削、海报墙，终于搭建好了一个属于自己的私人影院。&lt;/p&gt;
-&lt;p&gt;结果到了最后一步，&lt;strong&gt;却始终找不到一款各方面都让自己满意的播放器。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;好看的，可能功能不够丰富；功能丰富的，界面又不太符合自己的审美；好看又好用的，往往还需要订阅或者买断。&lt;/p&gt;
-&lt;p&gt;尤其是对于喜欢追番、看美剧的朋友来说，弹幕、在线字幕、双语字幕这些功能，有时候还真挺重要的。&lt;/p&gt;
-&lt;p&gt;于是，作为一个既喜欢折腾 NAS，又喜欢折腾代码的程序员，我产生了一个想法。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;既然如此，为什么不自己写一个呢？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;然后就有了今天的 &lt;strong&gt;Jellume&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;开发之初，我给它定了几个小目标。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;界面一定要好看，配得上我辛辛苦苦整理的海报墙。&lt;/li&gt;
-&lt;li&gt;播放能力一定要强，尽可能发挥原片的画质优势。&lt;/li&gt;
-&lt;li&gt;国内用户常用的弹幕、字幕、手势操作，一个都不能少。&lt;/li&gt;
-&lt;li&gt;手机、平板、电视都能用。&lt;/li&gt;
-&lt;li&gt;最重要的是，&lt;strong&gt;免费！免费！还是免费！&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;说了这么多，还是先看图吧。&lt;/p&gt;
-&lt;p&gt;以下是手机端的实际截图，其他平台也欢迎大家下载安装体验。&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;Jellume 首页与继续观看&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://images.altriayu.uk/blog/photo_2026-12-13%2017.18.04.jpeg&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;Jellume 服务器列表&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://images.altriayu.uk/blog/photo_2026-12-13%2017.18.07.jpeg&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;Jellume 搜索结果&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://images.altriayu.uk/blog/photo_2026-12-13%2017.18.09.jpeg&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;Jellume 观看记录&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://images.altriayu.uk/blog/photo_2026-12-13%2017.18.11.jpeg&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;Jellume 设置&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://images.altriayu.uk/blog/photo_2026-12-13%2017.18.13.jpeg&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;Jellume 横屏播放&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://images.altriayu.uk/blog/photo_2026-12-13%2017.18.33.jpeg&quot;/&gt;&lt;/p&gt;
-&lt;h2&gt;🫧 液态玻璃设计，让看电影这件事从打开应用就开始享受&lt;/h2&gt;
-&lt;p&gt;我一直觉得，对于喜欢收藏电影的人来说，逛自己的媒体库本身就是一种乐趣。&lt;/p&gt;
-&lt;p&gt;有时候打开播放器，也没有特别想看的电影，就是想翻一翻自己的收藏，欣赏一下精心挑选的海报和背景图。&lt;/p&gt;
-&lt;p&gt;相信不少 NAS 玩家都懂这种感觉（笑）。&lt;/p&gt;
-&lt;p&gt;所以在 Jellume 的开发过程中，我花了相当多的时间打磨界面。&lt;/p&gt;
-&lt;p&gt;从首页的影视推荐、海报墙，到影视详情页、导航栏，再到播放时的控制面板，都采用了液态玻璃设计，搭配半透明材质与背景模糊效果，让影视作品本身成为界面的主角。&lt;/p&gt;
-&lt;p&gt;同时支持深色、浅色主题，并针对手机、平板和电视分别进行了界面与交互适配。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;毕竟，辛辛苦苦刮削出来的海报，当然要用一个足够好看的播放器来展示。&lt;/strong&gt;&lt;/p&gt;
-&lt;h2&gt;🎬 MPV 播放内核，好看也要好用&lt;/h2&gt;
-&lt;p&gt;作为一款播放器，播放能力自然是重中之重。&lt;/p&gt;
-&lt;p&gt;Jellume 采用大家熟悉的 MPV 播放内核，目前已经支持以下功能。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;原片直放、服务器转码、播放码率切换&lt;/li&gt;
-&lt;li&gt;多版本影片选择&lt;/li&gt;
-&lt;li&gt;多音轨切换&lt;/li&gt;
-&lt;li&gt;内嵌字幕、外挂字幕切换&lt;/li&gt;
-&lt;li&gt;TrueHD 音轨本地解码（部分平台）&lt;/li&gt;
-&lt;li&gt;倍速播放、章节跳转、快速切集&lt;/li&gt;
-&lt;li&gt;断点续播、播放进度同步&lt;/li&gt;
-&lt;li&gt;Android 画中画小窗播放&lt;/li&gt;
-&lt;li&gt;手机和平板 DLNA 投屏&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;在家连接局域网，可以尽情享受高码率原片；出门使用移动网络，也可以根据网络情况调整播放码率。&lt;/p&gt;
-&lt;p&gt;晚上在电视上没看完的电影，第二天打开手机，还能接着上次的进度继续看。&lt;/p&gt;
-&lt;h2&gt;💬 私人影院，也可以有弹幕&lt;/h2&gt;
-&lt;p&gt;对于一个喜欢追番的人来说，没有弹幕总感觉少了点什么。&lt;/p&gt;
-&lt;p&gt;尤其是看到某些名场面的时候，就想看看大家都在吐槽些什么。&lt;/p&gt;
-&lt;p&gt;所以，弹幕也是我在开发 Jellume 时非常重视的一个功能。&lt;/p&gt;
-&lt;p&gt;目前支持三种弹幕来源。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Jellyfin / Emby 服务器弹幕插件&lt;/li&gt;
-&lt;li&gt;自定义弹幕 API&lt;/li&gt;
-&lt;li&gt;本地 XML、JSON 弹幕文件&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;还可以根据个人喜好调整弹幕的显示效果。&lt;/p&gt;
-&lt;p&gt;遇到精彩剧情的时候，满屏弹幕一起飘过，熟悉的追番体验又回来了。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;谁说自己搭建的影视库就只能一个人安安静静地看？&lt;/strong&gt;&lt;/p&gt;
-&lt;h2&gt;🔍 没有中文字幕？直接在播放器里搜&lt;/h2&gt;
-&lt;p&gt;相信大家都遇到过这种情况。&lt;/p&gt;
-&lt;p&gt;好不容易下载了一部几十 GB 的电影，零食准备好了，灯也关了，躺在沙发上准备享受一下。&lt;/p&gt;
-&lt;p&gt;点击播放。&lt;/p&gt;
-&lt;p&gt;发现没有中文字幕。&lt;/p&gt;
-&lt;p&gt;然后又得爬起来找字幕、下载、解压、重命名、上传到 NAS……&lt;/p&gt;
-&lt;p&gt;为了省去这些麻烦，Jellume 内置了 &lt;strong&gt;迅雷字幕搜索&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;播放过程中打开字幕搜索，应用会自动填入影片名称，选择合适的字幕即可直接加载。&lt;/p&gt;
-&lt;p&gt;无需额外登录，也不用手动下载和重命名字幕文件。&lt;/p&gt;
-&lt;p&gt;整个过程都可以在播放器里完成。&lt;/p&gt;
-&lt;h2&gt;🤖 AI 字幕翻译，生肉也能啃&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;这是我个人最喜欢的功能之一，也是特别想推荐给大家的功能。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;有些比较冷门的电影、纪录片，或者刚刚更新的海外剧集，可能全网都找不到合适的中文字幕。&lt;/p&gt;
-&lt;p&gt;但只要有一份可用的外语文本字幕，就可以尝试让 AI 帮忙翻译。&lt;/p&gt;
-&lt;p&gt;Jellume 已经将 AI 字幕翻译直接集成到了播放器中。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;支持兼容 OpenAI API 的模型服务&lt;/li&gt;
-&lt;li&gt;支持自定义 API 地址、模型及翻译目标语言&lt;/li&gt;
-&lt;li&gt;优先翻译当前播放位置附近的字幕&lt;/li&gt;
-&lt;li&gt;支持原文与译文双语同屏&lt;/li&gt;
-&lt;li&gt;支持翻译结果缓存&lt;/li&gt;
-&lt;li&gt;支持将翻译后的字幕导出为 SRT 文件&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;考虑到一部电影可能有上千条字幕，Jellume 会优先处理你正在观看的部分，无需等待整部电影全部翻译完成再开始观看。&lt;/p&gt;
-&lt;p&gt;如果你平时喜欢通过美剧学习英语，或者通过日漫学习日语，也可以开启双语字幕，一边看剧，一边对照原文。&lt;/p&gt;
-&lt;p&gt;甚至还可以把翻译好的字幕导出来，收藏到自己的媒体库中。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;AI 翻译功能本身免费，需要自行配置模型服务。第三方 API 可能产生费用，目前支持文本字幕翻译。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h2&gt;👆 该有的手势操作，一个都不能少&lt;/h2&gt;
-&lt;p&gt;用惯了国内的视频播放器，很多操作早就形成了肌肉记忆。&lt;/p&gt;
-&lt;p&gt;这些熟悉的操作，在 Jellume 里也能找到。&lt;/p&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;手势&lt;/th&gt;
-&lt;th&gt;功能&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;左右滑动&lt;/td&gt;
-&lt;td&gt;快进、快退&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;左半屏上下滑动&lt;/td&gt;
-&lt;td&gt;调节屏幕亮度&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;右半屏上下滑动&lt;/td&gt;
-&lt;td&gt;调节播放音量&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;长按右半屏&lt;/td&gt;
-&lt;td&gt;2 倍速播放&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;长按左半屏&lt;/td&gt;
-&lt;td&gt;0.5 倍速播放&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;松开手指&lt;/td&gt;
-&lt;td&gt;恢复原来的播放速度&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;遇到拖沓的剧情，长按右边快速跳过；遇到精彩的打斗场面，长按左边慢慢欣赏。&lt;/p&gt;
-&lt;p&gt;长按倍率也支持自定义，可以按照自己的使用习惯进行调整。&lt;/p&gt;
-&lt;h2&gt;📚 给喜欢囤电影的朋友，准备了一些小功能&lt;/h2&gt;
-&lt;p&gt;我知道，很多 NAS 玩家的爱好其实分为两种。&lt;/p&gt;
-&lt;p&gt;一种是看电影。&lt;/p&gt;
-&lt;p&gt;另一种是下载电影、整理电影、收藏电影，然后没时间看电影。&lt;/p&gt;
-&lt;p&gt;很不幸，我两种都占。&lt;/p&gt;
-&lt;p&gt;所以除了播放功能之外，我也在 Jellume 里加入了不少方便管理和浏览媒体库的功能。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;同时管理多个 Jellyfin / Emby 服务器&lt;/li&gt;
-&lt;li&gt;媒体库分类、筛选与排序&lt;/li&gt;
-&lt;li&gt;收藏、已看与未看状态管理&lt;/li&gt;
-&lt;li&gt;继续观看与历史记录&lt;/li&gt;
-&lt;li&gt;按电视剧聚合观看记录&lt;/li&gt;
-&lt;li&gt;查看每部电视剧具体看过哪些集数&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;此外，还有一个我觉得很有意思的小功能。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;一键导出媒体库海报长图。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;可以选择想要展示的影片数量，将自己的电影收藏生成一张精美的海报长图，保存到本地。&lt;/p&gt;
-&lt;p&gt;以后在群里和朋友交流电影收藏，终于不用一张一张截图拼接了。&lt;/p&gt;
-&lt;p&gt;至于硬盘里到底存了多少部还没看的电影，就只有自己知道了。😂&lt;/p&gt;
-&lt;h2&gt;☁️ 加密云端备份，换设备也不用从头配置&lt;/h2&gt;
-&lt;p&gt;对于拥有多个服务器、多个设备的朋友来说，每换一台设备就要重新输入服务器地址、登录账号、调整播放器参数，确实是一件挺麻烦的事情。&lt;/p&gt;
-&lt;p&gt;Jellume 支持通过以下方式备份服务器连接和应用设置。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;iCloud&lt;/li&gt;
-&lt;li&gt;Google Drive&lt;/li&gt;
-&lt;li&gt;WebDAV&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;备份数据采用 AES-256-GCM 加密，方便在更换设备后恢复自己的配置。&lt;/p&gt;
-&lt;p&gt;如果你同时使用苹果和安卓设备，也可以选择通过 WebDAV 进行跨平台备份与恢复。&lt;/p&gt;
-&lt;p&gt;目前部分跨设备备份流程仍在进一步验证和完善中。&lt;/p&gt;
-&lt;h2&gt;❤️ 关于免费这件事&lt;/h2&gt;
-&lt;p&gt;可能有朋友看到这里会问，做了这么多功能，真的免费吗？&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;是的，目前所有客户端功能均可免费使用。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;不需要为了使用某个播放功能而购买会员，也不需要为了开启弹幕、在线字幕搜索或者双语字幕而单独付费。&lt;/p&gt;
-&lt;p&gt;Jellume 最初只是一个为了满足自己日常观影需求而开发的个人项目。&lt;/p&gt;
-&lt;p&gt;一开始只想做一个好看的播放器，后来觉得应该加个弹幕，再后来觉得在线字幕也挺实用，既然有了在线字幕，干脆再加个 AI 翻译……&lt;/p&gt;
-&lt;p&gt;就这样，一不小心越做越多。&lt;/p&gt;
-&lt;p&gt;现在，它已经逐渐变成了当初我自己一直想要的那款播放器。&lt;/p&gt;
-&lt;p&gt;既然已经做出来了，那就分享给大家，希望同样喜欢折腾 NAS、喜欢收藏电影、喜欢追剧的朋友也能用得开心。&lt;/p&gt;
-&lt;h2&gt;📥 下载与体验&lt;/h2&gt;
-&lt;p&gt;目前 Jellume 已经支持 Android、iOS、iPadOS、Android TV 和 Apple TV，欢迎大家参与内测。&lt;/p&gt;
-&lt;p&gt;🍎 &lt;strong&gt;iOS / iPadOS / Apple TV · TestFlight 内测&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;[此处插入 TestFlight 邀请链接]&lt;/p&gt;
-&lt;p&gt;🤖 &lt;strong&gt;Android · Google Play 内测&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://play.google.com/apps/internaltest/4701543897320422666&quot; rel=&quot;nofollow&quot;&gt;https://play.google.com/apps/internaltest/4701543897320422666&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;📦 &lt;strong&gt;Android / Android TV · APK 直接下载&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/eater-altria/Jellume/releases/latest&quot; rel=&quot;nofollow&quot;&gt;https://github.com/eater-altria/Jellume/releases/latest&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;⭐ &lt;strong&gt;GitHub 项目主页&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/eater-altria/Jellume&quot; rel=&quot;nofollow&quot;&gt;https://github.com/eater-altria/Jellume&lt;/a&gt;&lt;/p&gt;
-&lt;h2&gt;写在最后&lt;/h2&gt;
-&lt;p&gt;目前 Jellume 仍在积极开发中，各个平台的功能完成度有所差异，面对不同的服务器版本、设备型号和影视资源，也难免会存在一些 Bug 和兼容性问题。&lt;/p&gt;
-&lt;p&gt;如果大家在使用过程中遇到了问题，欢迎随时反馈。&lt;/p&gt;
-&lt;p&gt;如果你觉得还有什么功能特别好用，希望 Jellume 也能拥有，也欢迎在评论区告诉我。说不定下一次更新，就能看到你想要的功能。&lt;/p&gt;
-&lt;p&gt;当然，如果你喜欢这个项目，也欢迎顺手在 GitHub 上点一个免费的 &lt;strong&gt;Star ⭐&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;对于一个用爱发电的独立开发者来说，看到有人喜欢自己开发的软件，愿意把它作为日常使用的播放器，真的是一件非常有成就感的事情。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;希望大家花了那么多心思搭建的私人影院，都能拥有一个配得上它的播放器。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;感谢大家看到这里，祝各位观影愉快！🍿&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;em&gt;Jellume 仅提供媒体播放与管理功能，不提供任何影视资源。使用前需自行准备 Jellyfin 或 Emby 服务器及账号。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;📌 比如「截图历史」：我经常要找回之前截过的图再用，以前只能重新截一张。现在一键就能唤出截图历史，默认以优雅的轮播形式展示，方便快速翻找；如果觉得轮播效率低，按 Tab 就能直接切到平铺模式。&lt;br/&gt;
+另外，还可以直接搜索图片里的文字来定位，甚至按来源 App 筛选截图。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;PokoShot 截图历史&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://download.pokoshot.app/v2ex/pokoshot/card-03.gif&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;📌 再比如「钉图」，当你需要把多张截图钉在屏幕上一起看时，钉得多了很容易乱。PokoShot 提供了一键整理功能，可以按横向或纵向帮你排齐，方便你一边看钉图，一边做其他工作。&lt;/p&gt;
+&lt;p&gt;当然，钉图也一样支持编辑、缩放和保存。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;PokoShot 钉图整理&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://download.pokoshot.app/v2ex/pokoshot/card-04.gif&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;📌 &lt;strong&gt;不过我自己更喜欢的，反而是一个不实用的「截图背景」功能。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;里面内置了不少好看的背景图，也有纯色和渐变色可选。截图时会自动加上所选背景。加了背景之后，我觉得会更让人愿意点开看，拿去发社交媒体也不会显得单调无聊。&lt;/p&gt;
+&lt;p&gt;并且你还可以上传自己喜欢的图片来当背景。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;PokoShot 截图美化&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://download.pokoshot.app/v2ex/pokoshot/card-02.gif&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;📌 录屏：这块其实没太多可说的，如果你有录屏需求，可能不用再花大价钱去订阅 Screen Studio 了。像鼠标自动跟随缩放、视频背景这些全都有，还支持导出 4K 60 帧视频。&lt;/p&gt;
+&lt;p&gt;当然，还有一些细节需要继续打磨，后面也会陆续加上新功能，比如录屏和摄像头同时录制、视频提词器等等。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;PokoShot 录屏自动缩放&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://download.pokoshot.app/v2ex/pokoshot/card-06.gif&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;其他就不多说了，标注、长截图、导出格式选择、CLI 接入这些也都有，目前支持简体中文、繁体中文以及英语，更多细节也希望大家慢慢去发现～&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;PokoShot 滑动长截图&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://download.pokoshot.app/v2ex/pokoshot/card-05.gif&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;PokoShot 命令行与 Agent&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://download.pokoshot.app/v2ex/pokoshot/card-07.gif&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;感兴趣的朋友可以去官网下载试试。大部分功能都是免费的，只有部分高级功能需要付费，而且每个新用户都能免费体验 14 天完整 Pro 功能！&lt;/p&gt;
+&lt;p&gt;使用下面的兑换码可以获得一台设备的永久 Pro 解锁 👇&lt;/p&gt;
+&lt;h2&gt;送码&lt;/h2&gt;
+&lt;p&gt;POKO-58ZD-WHQD-8PKF-1G72&lt;br/&gt;
+POKO-9ZWZ-9JRV-P2C0-HCXB&lt;br/&gt;
+POKO-5G09-68PR-VRSW-HC2R&lt;br/&gt;
+POKO-T997-WHCQ-PTHC-7VB2&lt;br/&gt;
+POKO-BKEE-F3T5-HNGG-BCRG&lt;br/&gt;
+POKO-62TX-VH4M-ZPTP-KR5W&lt;br/&gt;
+POKO-4HSF-419K-CJ23-1S1Y&lt;br/&gt;
+POKO-BEXK-E2RZ-0CVT-FPH1&lt;br/&gt;
+POKO-KM8C-FAPB-HFDS-91DH&lt;br/&gt;
+POKO-V91Y-N9X4-685J-ZQ82&lt;br/&gt;
+POKO-W0KP-YACM-TJYN-5ZBP&lt;br/&gt;
+POKO-HWJV-T8WR-Z57Q-MVHD&lt;br/&gt;
+POKO-S8X3-01YZ-0ZMK-5TES&lt;br/&gt;
+POKO-BX02-Q4AB-S9CP-QZK3&lt;br/&gt;
+POKO-ENB5-S03G-6P0M-YM2F&lt;br/&gt;
+POKO-NFV3-AM5F-QQ5V-H614&lt;br/&gt;
+POKO-KP8Y-DR9H-P5JF-EDJ2&lt;br/&gt;
+POKO-B4KH-8AQZ-SJPQ-HTCH&lt;br/&gt;
+POKO-8MEF-2JDC-F0V8-V87T&lt;br/&gt;
+POKO-8H13-NCQN-XE6C-YWTX&lt;/p&gt;
+&lt;p&gt;第一次在 V 站发自己做的 App，遇到 bug 或者有想要的功能，直接回帖就行，我看到会尽快优化。&lt;/p&gt;
+&lt;p&gt;也欢迎大家能给我提出更多的建议和你们的需求～～&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>美国针对 HuggingFace 和 Github 的 KYC 提案，可能是灭顶之灾？</title>
+      <link>https://www.v2ex.com/t/1264395</link>
+      <guid>v2ex-1264395</guid>
+      <pubDate>Mon, 14 Dec 2026 00:34:53 GMT</pubDate>
+      <description>&lt;p&gt;搜了一下站内无此话题的讨论。目的是为了打击开源 AI 模型，但手段是：HF 和 GH 的 KYC。Github 进行 KYC，极有可能迫使那些开发让我们访问互联网的各种协议（你肯定知道我在说什么）和客户端的开发者也 KYC，那么，这部分项目还怎么继续呢？好像还没有人意识到这个问题的严重性。&lt;/p&gt;
+&lt;p&gt;具体可见：&lt;a href=&quot;https://x.com/solidintel_x/status/2130950396583748045&quot; rel=&quot;nofollow&quot;&gt;https://x.com/solidintel_x/status/2130950396583748045&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;主要内容：&lt;/p&gt;
+&lt;p&gt;美国众议员 Josh Gottheimer（民主党-新泽西州）和 John Moolenaar（共和党-密歇根州）提出了这项跨党派的 TRACE 法案，旨在打击对强大人工智能模型及黑客工具的匿名访问行为。该法案的内容包括：&lt;/p&gt;
+&lt;p&gt;要求如 GitHub 和 Hugging Face 这样的平台对上传或下载相关人工智能模型及工具的用户进行身份验证和注册操作；&lt;br/&gt;
+针对由外国对手（包括中国）开发的模型，以及符合特定能力门槛的模型实施监管；&lt;br/&gt;
+赋予商务部制定和执行这些要求的权力；&lt;br/&gt;
+对不符合要求的平台处以最高 50,000 美元的罚款，对用户处以 10,000 美元的罚款。&lt;/p&gt;
+&lt;p&gt;该法案虽然已经提出，但尚未获得通过。这些要求目前仍不属于法律条文。&lt;/p&gt;
+&lt;p&gt;来源：美国众议员 Josh Gottheimer 和 John Moolenaar，Semafor。&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>给老年人买手机，有推荐的吗？预算是 2500，品牌没限制（苹果不用推荐）Android 就可以</title>
+      <link>https://www.v2ex.com/t/1264398</link>
+      <guid>v2ex-1264398</guid>
+      <pubDate>Mon, 14 Dec 2026 00:52:07 GMT</pubDate>
+      <description>给老年人买手机，有推荐的吗？预算是 2500，品牌没限制（苹果不用推荐）Android 就可以</description>
+    </item>
+    <item>
+      <title>鸡毛蒜皮</title>
+      <link>https://www.v2ex.com/t/1264585</link>
+      <guid>v2ex-1264585</guid>
+      <pubDate>Mon, 14 Dec 2026 07:40:00 GMT</pubDate>
+      <description>&lt;p&gt;前天晚上老婆要去打球，外面刚下过雨。&lt;/p&gt;
+&lt;p&gt;她让我开车送她过去，说自己开车技术不太好，怕剐蹭，而且回来的时候可能还会下雨。说球场停车免费，可以在车里玩两个小时手机等她。&lt;/p&gt;
+&lt;p&gt;我觉得球场离家不到三公里，当时也没下雨，开车、骑电动车或者打车都可以，就跟她说到时候看。&lt;/p&gt;
+&lt;p&gt;七点半左右准备出门，我出去看了一下，确实没下雨，但家里的车被堵住了，开不出来。我说那你骑电动车去吧。&lt;/p&gt;
+&lt;p&gt;她当时就不高兴了，说：“现在要你做点事都叫不动了吗？你以后有事也不要叫我。”&lt;/p&gt;
+&lt;p&gt;然后自己骑电动车走了。&lt;/p&gt;
+&lt;p&gt;我觉得这事有点莫名其妙。&lt;/p&gt;
+&lt;p&gt;让我开车送她过去，我在车里等两个小时，就为了不到三公里的路。&lt;/p&gt;
+&lt;p&gt;这两天都没说话，开始冷战了。&lt;/p&gt;
+&lt;p&gt;我比较困惑的是：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;夫妻之间，提出这样的要求是否合理？对方不愿意或不方便，是否就意味着不关心、不愿意付出？&lt;/li&gt;
+&lt;li&gt;我没有答应接送，真的有必要被上升到“以后你有事也不要叫我”的程度吗？&lt;/li&gt;
+&lt;li&gt;夫妻之间是不是应该尽量满足对方的需求，哪怕自己觉得这件事没必要？&lt;/li&gt;
+&lt;li&gt;这件事是谁的问题？&lt;/li&gt;
+&lt;/ol&gt;
+</description>
+    </item>
+    <item>
+      <title>今年出现了很多 IDE、编辑器类开源项目，大家体验下来哪个更适合看代码</title>
+      <link>https://www.v2ex.com/t/1264472</link>
+      <guid>v2ex-1264472</guid>
+      <pubDate>Mon, 14 Dec 2026 03:22:36 GMT</pubDate>
+      <description>&lt;p&gt;本人目前使用场景就是过一遍 AI 写的代码，做到流程心里有数，偶尔改改配置文件和简单代码，git 操作都少&lt;/p&gt;
+&lt;p&gt;今年新出了 OpenIDEA、Lithe-IDEA、Winc、RSCode 等等，本人没有一一体验，用过 OpenIDEA 还是感觉太重了&lt;/p&gt;
+&lt;p&gt;想看下大家的使用反馈&lt;/p&gt;
 </description>
     </item>
   </channel>
