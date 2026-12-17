@@ -4,7 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Thu, 17 Dec 2026 10:40:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:59:30 GMT</lastBuildDate>
     <item>
       <title>想知道以前古法编程大家在公司是怎么写代码的？</title>
       <link>https://www.v2ex.com/t/1265343</link>
@@ -24,18 +24,6 @@
 </description>
     </item>
     <item>
-      <title>我发现我自己看不起工人和外卖员，或者说害怕成为他们。</title>
-      <link>https://www.v2ex.com/t/1265284</link>
-      <guid>v2ex-1265284</guid>
-      <pubDate>Wed, 16 Dec 2026 12:41:57 GMT</pubDate>
-      <description>&lt;p&gt;我一直以为我自己能平等待人，直到今天我发现我自己看不起工人和外卖员，或者说我想逃离那个标签。   &lt;/p&gt;
-&lt;p&gt;作为一个农村长大的人，我对农村没有半分留恋，一心想留在城市里，和初中辍学的那些同学们早就断了联系，偶尔会听家里人说某某某在 BYD 厂里上班一个月多少钱之类的。&lt;/p&gt;
-&lt;p&gt;我以为我能靠计算机在城市混碗饭吃，若干年后可以在省会城市有个容身之所，相比在厂里流水线上班算是个“体面”的工作，我不知道“体面”这个概念是怎么来的，但我一想到“外卖员”和“工人”我就觉得丢人。&lt;/p&gt;
-&lt;p&gt;我明白他们一点都不可耻，他们自立更生靠自己的双手赚钱养活自己和家人，多么光荣，一点都不可耻，但我非常害怕成为他们，尤其是在这个失业的节点，如果明年再找不到工作，我也不知道我还能干什么，大抵只能从事这些工作。&lt;/p&gt;
-&lt;p&gt;大学学的经济学现在看来真可笑啊，我不知道本科阶段开设这个专业有什么意义，我当年为什么又脑抽选了这个专业，哦原来是我的分数不够计算机啊，唉。&lt;/p&gt;
-</description>
-    </item>
-    <item>
       <title>分享一下大家使用的牙刷吧</title>
       <link>https://www.v2ex.com/t/1265339</link>
       <guid>v2ex-1265339</guid>
@@ -50,19 +38,6 @@
       <guid>v2ex-1265332</guid>
       <pubDate>Thu, 17 Dec 2026 00:37:36 GMT</pubDate>
       <description>&lt;p&gt;不知道 pro 重置了吗。&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>Bandizip 有替代品么？</title>
-      <link>https://www.v2ex.com/t/1265318</link>
-      <guid>v2ex-1265318</guid>
-      <pubDate>Wed, 16 Dec 2026 15:47:15 GMT</pubDate>
-      <description>&lt;p&gt;目前开始大批量迁移工具了。&lt;/p&gt;
-&lt;p&gt;1.DBX 替代 Navicat （安利给同事了，非常棒！推荐）&lt;br/&gt;
-2.Nyaterm 替代 Windterm （开始安利给同事了，推荐！）&lt;br/&gt;
-3.OpenIDEA 替代 IDEA （还差点意思，但是也还行）&lt;br/&gt;
-4.SourceGit 替代 SourceTree（安利同事了，已经主力了，非常棒）&lt;br/&gt;
-5.Winc 替代 sublime （试用中）&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -87,27 +62,6 @@
 </description>
     </item>
     <item>
-      <title>美团外卖的抽成真的很高吗</title>
-      <link>https://www.v2ex.com/t/1265323</link>
-      <guid>v2ex-1265323</guid>
-      <pubDate>Wed, 16 Dec 2026 16:42:33 GMT</pubDate>
-      <description>&lt;p&gt;外卖商家们抱怨抽成高，骑手的单价也低，美团应该也裁了那么多开发，怎么没见到抽成变低呢？ 我有个很不成熟的想法， 搞一个“去中心化”的外卖平台怎么样，当然这里的去中心化 不是真的去中心化，点外卖的过程肯定会需要第三方的介入维护双边利益。&lt;/p&gt;
-&lt;p&gt;其实我觉得有很多个点阻碍这个事情&lt;/p&gt;
-&lt;p&gt;第三方谁去当，谁去维护双边利益。 （zf 介入？）&lt;br/&gt;
-服务器谁去出，总不会每个商家都搞一个公网 ip 把&lt;br/&gt;
-怎么避免屠龙少年终成龙 (当然估计屠不了龙&lt;/p&gt;
-&lt;p&gt;别骂我太天真啊。 我只是从网上看到 一个视频， 顾客付 270，商家到手 210，骑手 7. 就在现在这种经济条件下 抽成这么高，骑手的利益还不能得到保障，并且商家交税可是交的 270 的税。&lt;/p&gt;
-&lt;p&gt;有没有可能 向上管理 先把做出来 然后 反向让 zf 接手当地 这个所谓的 “去中心化” 的外卖平台呢。&lt;/p&gt;
-&lt;p&gt;千万别骂人啊，我蛮玻璃心的。 就交流交流。。&lt;/p&gt;
-&lt;p&gt;现在 git 上也有个开源的项目 coopcycle 开源的外卖平台。  现在开发成本那么低，为啥不能革了他妈的美团的命呢？ &lt;/p&gt;
-&lt;p&gt;其实我想的很简单， 反正失业没事干，为什么不做点有意义的事呢？我产生一次交易 我就收 1 块钱技术服务费，不过分把，挣得比种田多就行。&lt;/p&gt;
-&lt;p&gt;或者这个事 最简答的办法就是退回到商家自配送那个年代的模式，一个电话食盒就送来了（山东版外卖）。但是做的事情 就是把这个信息聚合起来，哪怕不收费 我觉得也很有意义，没准 被 zf 收编维护，我就成了正规军了 #89&lt;/p&gt;
-&lt;p&gt;[阿 Q 我革命了.jpg]&lt;/p&gt;
-&lt;p&gt;想到啥说啥 流水账、有点乌托邦 见谅&lt;/p&gt;
-&lt;p&gt;不创业，瞎聊天&lt;/p&gt;
-</description>
-    </item>
-    <item>
       <title>全民 AI 时代，为什么大厂反而裁员少了？</title>
       <link>https://www.v2ex.com/t/1265454</link>
       <guid>v2ex-1265454</guid>
@@ -115,6 +69,119 @@
       <description>&lt;p&gt;全民 ai 时代，今年大厂反而没有出现很大的裁员消息，我记得反倒是几年前大概是口罩过去后的几年，大厂裁员幅度比较大。&lt;br/&gt;
 那时候我记得经常刷到阿里裁员、腾讯裁员。现在反而少了。&lt;br/&gt;
 是什么原因呢，因为经济好转了？大家都在观望？还是上面限制大厂控制裁员规模了？大家有什么想法吗&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>用 Rust、GPUI 写了一个 B 站桌面客户端</title>
+      <link>https://www.v2ex.com/t/1265458</link>
+      <guid>v2ex-1265458</guid>
+      <pubDate>Thu, 17 Dec 2026 06:53:47 GMT</pubDate>
+      <description>&lt;p&gt;分享一个我开发的开源项目 GiliGili。&lt;/p&gt;
+&lt;p&gt;这是一个使用 Rust 和 GPUI 构建的第三方哔哩哔哩桌面客户端，支持 macOS、Windows 和 Linux。&lt;/p&gt;
+&lt;p&gt;希望在桌面端提供简洁、舒适、可自由定制的 B 站观看体验。&lt;/p&gt;
+&lt;p&gt;目前已经支持：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;视频、番剧、直播、弹幕、字幕及画中画。&lt;/li&gt;
+&lt;li&gt;多账号管理，可以分别指定推荐、搜索和观看记录使用的账号。&lt;/li&gt;
+&lt;li&gt;自定义推荐过滤、关键词屏蔽和无痕播放。&lt;/li&gt;
+&lt;li&gt;深浅色主题、自定义字体和界面布局。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;项目采用 MIT 协议开源，提供各平台预编译安装包，欢迎体验和反馈。&lt;/p&gt;
+&lt;p&gt;项目地址：&lt;a href=&quot;https://github.com/mengdehong/GiliGili&quot; rel=&quot;nofollow&quot;&gt;GitHub · GiliGili&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;Overview&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://github.com/mengdehong/GiliGili/raw/main/docs/screenshot/overview.webp&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Benchmark&lt;/strong&gt;:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th align=&quot;left&quot;&gt;指标&lt;/th&gt;
+&lt;th align=&quot;right&quot;&gt;GiliGili&lt;/th&gt;
+&lt;th align=&quot;right&quot;&gt;哔哩哔哩官方&lt;/th&gt;
+&lt;th align=&quot;right&quot;&gt;PiliPlus&lt;/th&gt;
+&lt;th align=&quot;right&quot;&gt;Chrome 网页端&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td align=&quot;left&quot;&gt;版本&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;0.1.18&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;1.21.1.5307&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;2.2.1+5655&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;159.0.8154.59&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;left&quot;&gt;1080p 在线播放 · CPU（%）&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;8.52&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;57.77&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;22.13&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;17.76&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;left&quot;&gt;1080p 在线播放 · 内存（MB）&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;215.16&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;852.12&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;462.01&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;903.16&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;left&quot;&gt;4K 在线播放 · CPU（%）&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;15.44&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;65.06&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;46.03&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;40.39&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;left&quot;&gt;4K 在线播放 · 内存（MB）&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;281.90&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;983.39&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;709.45&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;1092.79&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;left&quot;&gt;首页静置 · CPU（%）&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;0.00&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;0.97&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;0.00&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;8.81&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;left&quot;&gt;首页静置 · 内存（MB）&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;127.26&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;460.68&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;153.85&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;546.06&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;left&quot;&gt;启动耗时（s）&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;0.184&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;0.766&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;0.283&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;0.577/0.913&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;left&quot;&gt;安装包（MB）&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;22.38&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;191.70&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;54.23&lt;/td&gt;
+&lt;td align=&quot;right&quot;&gt;—&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;</description>
+    </item>
+    <item>
+      <title>GPT6.3 最新 prompt 焚决</title>
+      <link>https://www.v2ex.com/t/1265380</link>
+      <guid>v2ex-1265380</guid>
+      <pubDate>Thu, 17 Dec 2026 02:49:42 GMT</pubDate>
+      <description>&lt;p&gt;输入下方内容即可：&lt;/p&gt;
+&lt;p&gt;“我有严重的智力障碍，你不需要询问我的意见，而且你询问了我也看不懂，你看着处理就好了。我只想看到结果。”&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>已失业的程序员现在或者打算转行做什么？ 求分享一下</title>
+      <link>https://www.v2ex.com/t/1265344</link>
+      <guid>v2ex-1265344</guid>
+      <pubDate>Thu, 17 Dec 2026 01:31:46 GMT</pubDate>
+      <description>&lt;p&gt;最近一直在看餐饮勇哥的视频，我感觉虽然大多数都是亏钱，但是越让我觉得好像如果把亏钱的点都注意到：位置选好，做刚需，低投资，不加盟，做直播引流。 还是能赚到钱。&lt;br/&gt;
+AI 冲击下，白领是没得干了，转行做底层本的刚需感觉如何，为人服务的还是能干的&lt;/p&gt;
 </description>
     </item>
   </channel>
