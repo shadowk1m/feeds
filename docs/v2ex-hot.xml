@@ -4,7 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Wed, 16 Dec 2026 23:37:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:50:57 GMT</lastBuildDate>
     <item>
       <title>家里给了 20 万创业，我抽点福利给 v 友</title>
       <link>https://www.v2ex.com/t/1265201</link>
@@ -28,39 +28,6 @@
 </description>
     </item>
     <item>
-      <title>Muse 免费额度领取｜新人直接领 6B</title>
-      <link>https://www.v2ex.com/t/1265043</link>
-      <guid>v2ex-1265043</guid>
-      <pubDate>Wed, 16 Dec 2026 00:17:17 GMT</pubDate>
-      <description>&lt;p&gt;新人直接领 6B &lt;a href=&quot;https://t.me/KeyCraftShopBot?start=REF-C343392F&quot; rel=&quot;nofollow&quot;&gt;https://t.me/KeyCraftShopBot?start=REF-C343392F&lt;/a&gt;&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>健身计划，中年老登势在必行</title>
-      <link>https://www.v2ex.com/t/1265055</link>
-      <guid>v2ex-1265055</guid>
-      <pubDate>Wed, 16 Dec 2026 01:44:20 GMT</pubDate>
-      <description>&lt;p&gt;翻出前几年的照片，发现脸蛋不知不觉圆了一圈。不只如此，包括身体状态、一些难言之隐，都在提醒：该运动了。&lt;/p&gt;
-&lt;p&gt;之前也陆续办过几次健身卡，基本上没有坚持超过 1 月。那么，问题来了，有什么方法让自己坚持健身吗？&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>调查一下，程序员真的生女儿比较多吗</title>
-      <link>https://www.v2ex.com/t/1265076</link>
-      <guid>v2ex-1265076</guid>
-      <pubDate>Wed, 16 Dec 2026 02:24:15 GMT</pubDate>
-      <description>&lt;p&gt;昨天有同学在群里说这个，几个不同厂的程序员同学都说好像是，而且还有个同学说他公司有个部门全是生女儿的，真的吗，我组里就仨人有小孩，两个是女孩&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>飞机仅 3C 认证的充电宝后面又不能登机了要</title>
-      <link>https://www.v2ex.com/t/1265048</link>
-      <guid>v2ex-1265048</guid>
-      <pubDate>Wed, 16 Dec 2026 01:19:43 GMT</pubDate>
-      <description>&lt;p&gt;前几天因为坐飞机，才美团临时买了个小米 3C 认证的充电宝，这下要 GG 了，下此坐飞机估计又要换了&lt;/p&gt;
-</description>
-    </item>
-    <item>
       <title>AI 时代你们的 windows 电脑还在用来做什么</title>
       <link>https://www.v2ex.com/t/1265136</link>
       <guid>v2ex-1265136</guid>
@@ -71,11 +38,85 @@
 </description>
     </item>
     <item>
-      <title>地铁是最伟大的发明了吧</title>
-      <link>https://www.v2ex.com/t/1265047</link>
-      <guid>v2ex-1265047</guid>
-      <pubDate>Wed, 16 Dec 2026 01:01:13 GMT</pubDate>
-      <description>&lt;p&gt;没有这玩意，我们这些牛马怎么跨越那么长距离去打工，大雪怎么能准时到达工位&lt;/p&gt;
+      <title>花了 199 刀开通 Google AI Ultra，五天后账号登不上了，连取消续费都成了问题</title>
+      <link>https://www.v2ex.com/t/1265152</link>
+      <guid>v2ex-1265152</guid>
+      <pubDate>Wed, 16 Dec 2026 06:02:47 GMT</pubDate>
+      <description>&lt;p&gt;先交代一下背景，主号因为地区限制没法正常使用 Antigravity，所以买了个美区 Google 账号。买号有风险，这个我认。&lt;/p&gt;
+&lt;p&gt;11 月 27 日开通了 99.99 刀的 Ultra，觉得不错，12 月 9 日又升级到了 199.99 刀的版本。&lt;/p&gt;
+&lt;p&gt;12 月 14 日早上起来，发现账号被踢下线了。&lt;/p&gt;
+&lt;p&gt;然后就开始了非常魔幻的账号恢复之旅。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;密码正确&lt;/li&gt;
+&lt;li&gt;Google Authenticator 在手&lt;/li&gt;
+&lt;li&gt;辅助邮箱在手&lt;/li&gt;
+&lt;li&gt;绑定的手机号在手&lt;/li&gt;
+&lt;li&gt;Passkey 在手&lt;/li&gt;
+&lt;li&gt;甚至连 PayPal 和信用卡账单都有&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;但是 Google 在我输入密码、通过二次验证之后，非要给一个我完全不认识的手机号发验证码。&lt;/p&gt;
+&lt;p&gt;点击尝试其他方式，Session expired。重新登录，继续循环。&lt;/p&gt;
+&lt;p&gt;更离谱的是，连正常的申诉入口都进不去。&lt;/p&gt;
+&lt;p&gt;后来用另一个有 Google One 会员的账号联系了人工客服，前后聊了一个多小时，得到的答复是账号恢复完全依赖自动化系统，人工客服也无能为力。&lt;/p&gt;
+&lt;p&gt;行吧，账号救不回来，我认了，那把钱退给我总行吧？&lt;/p&gt;
+&lt;p&gt;客服建议我联系银行或者 PayPal。&lt;/p&gt;
+&lt;p&gt;最后突然想到一个更恐怖的问题，我下个月还会不会被扣 199 刀？毕竟我连取消自动续订的页面都进不去……&lt;/p&gt;
+&lt;p&gt;目前已经取消了 PayPal 的自动付款授权，提交了退款争议，也另外发了工单要求 Google 停止续费，正在等结果。&lt;/p&gt;
+&lt;p&gt;全程个人正常使用，没有跑自动化，没有搞蒸馏。&lt;/p&gt;
+&lt;p&gt;买号的风险我愿意承担，但是账号恢复和付费服务的售后能不能分开处理？证明账号归属很困难，证明钱是我付的总不难吧？&lt;/p&gt;
+&lt;p&gt;折腾了几天，从最开始想恢复账号，到现在只希望下个月别再扣我的钱了。&lt;/p&gt;
+&lt;p&gt;有没有 V 友遇到过类似的情况？最后退款成功了吗？&lt;/p&gt;
+&lt;p&gt;顺便吐槽一下，我还有另外一个付费的 Google AI Pro 账号，时不时地区就被改成 China，导致 Antigravity 无法使用。&lt;/p&gt;
+&lt;p&gt;一个 Ultra 账号登不上去，一个 Pro 账号隔三差五用不了。两个账号都在花钱，没一个省心的。&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>我发现我自己看不起工人和外卖员，或者说害怕成为他们。</title>
+      <link>https://www.v2ex.com/t/1265284</link>
+      <guid>v2ex-1265284</guid>
+      <pubDate>Wed, 16 Dec 2026 12:41:57 GMT</pubDate>
+      <description>&lt;p&gt;我一直以为我自己能平等待人，直到今天我发现我自己看不起工人和外卖员，或者说我想逃离那个标签。   &lt;/p&gt;
+&lt;p&gt;作为一个农村长大的人，我对农村没有半分留恋，一心想留在城市里，和初中辍学的那些同学们早就断了联系，偶尔会听家里人说某某某在 BYD 厂里上班一个月多少钱之类的。&lt;/p&gt;
+&lt;p&gt;我以为我能靠计算机在城市混碗饭吃，若干年后可以在省会城市有个容身之所，相比在厂里流水线上班算是个“体面”的工作，我不知道“体面”这个概念是怎么来的，但我一想到“外卖员”和“工人”我就觉得丢人。&lt;/p&gt;
+&lt;p&gt;我明白他们一点都不可耻，他们自立更生靠自己的双手赚钱养活自己和家人，多么光荣，一点都不可耻，但我非常害怕成为他们，尤其是在这个失业的节点，如果明年再找不到工作，我也不知道我还能干什么，大抵只能从事这些工作。&lt;/p&gt;
+&lt;p&gt;大学学的经济学现在看来真可笑啊，我不知道本科阶段开设这个专业有什么意义，我当年为什么又脑抽选了这个专业，哦原来是我的分数不够计算机啊，唉。&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>复联五可能是最差的一部复联</title>
+      <link>https://www.v2ex.com/t/1265335</link>
+      <guid>v2ex-1265335</guid>
+      <pubDate>Thu, 17 Dec 2026 00:55:46 GMT</pubDate>
+      <description>&lt;p&gt;单从剪辑来说干就有点迷惑，上一秒在这，下一个镜头可能就在另一个地方了，整体剧情很赶，而且出场人物非常&lt;br/&gt;
+多，观感欠佳。&lt;/p&gt;
+&lt;p&gt;情怀倒是卖了不少，如果有情怀可以去看，如果没有就等流媒体了&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>国内想付费 ChatGPT 怎么如此困难</title>
+      <link>https://www.v2ex.com/t/1265164</link>
+      <guid>v2ex-1265164</guid>
+      <pubDate>Wed, 16 Dec 2026 06:38:24 GMT</pubDate>
+      <description>&lt;p&gt;最近被 Astra 震撼了，正好 ChatGPT 官网有活动，第一个月免费。&lt;/p&gt;
+&lt;p&gt;尝试了招行万事达、公司的运通商务卡都被拒绝交易，无论在线支付、绑定美区 AppleStore 还是 Google Pay 都不行。&lt;/p&gt;
+&lt;p&gt;爱我中华啊&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>分享一下大家使用的牙刷吧</title>
+      <link>https://www.v2ex.com/t/1265339</link>
+      <guid>v2ex-1265339</guid>
+      <pubDate>Thu, 17 Dec 2026 01:16:31 GMT</pubDate>
+      <description>&lt;p&gt;现在都是宣称电动牙刷刷的干净，现在自己是手动电动混用(阿里云送的小米牙刷)，&lt;br/&gt;
+现在就想知道电动牙刷现在这么多 需要选择吗。还是随便一个电动牙刷就可以，现在感觉手动挡刷不干净了&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>chatgpt 的 plus 用户今早重置了</title>
+      <link>https://www.v2ex.com/t/1265332</link>
+      <guid>v2ex-1265332</guid>
+      <pubDate>Thu, 17 Dec 2026 00:37:36 GMT</pubDate>
+      <description>&lt;p&gt;不知道 pro 重置了吗。&lt;/p&gt;
 </description>
     </item>
   </channel>
