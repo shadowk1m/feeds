@@ -4,7 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Sat, 19 Dec 2026 15:57:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:29:14 GMT</lastBuildDate>
     <item>
       <title>[求助] 先接受保底 Offer，还是继续等机会</title>
       <link>https://www.v2ex.com/t/1265894</link>
@@ -47,6 +47,22 @@
 </description>
     </item>
     <item>
+      <title>NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端</title>
+      <link>https://www.v2ex.com/t/1265858</link>
+      <guid>v2ex-1265858</guid>
+      <pubDate>Sat, 19 Dec 2026 02:25:17 GMT</pubDate>
+      <description>&lt;p&gt;NativeWarden 是一个开源的跨平台 Bitwarden 原生桌面客户端，兼容 Bitwarden 官方服务与自建 Vaultwarden，支持 Passkey 和 SSH Agent。&lt;/p&gt;
+&lt;p&gt;那么我们是怎么做到既要跨平台，又要真原生的呢？&lt;/p&gt;
+&lt;p&gt;答案当然是用每个平台的原生技术栈分别写一遍啦（笑）。&lt;/p&gt;
+&lt;p&gt;macOS 版用 Swift 和 AppKit，Windows 版用 C++ 和 WinUI 3。界面上也尽量贴合各自系统的设计规范，不强求所有平台长得一模一样；各平台共用的核心逻辑则统一用 Rust 实现。&lt;/p&gt;
+&lt;p&gt;除了界面，我们也尽量接入了各平台的系统特性：macOS 上支持系统级 AutoFill，以及 Touch ID 和 Apple Watch 解锁；Windows 上则支持 Windows Hello 解锁。&lt;/p&gt;
+&lt;p&gt;另外，我们也做了配套的浏览器扩展。以防你不知道，浏览器扩展往往是拖慢网页加载的元凶，装得越多越明显。Bitwarden 官方扩展基本相当于在浏览器里塞了一个全量客户端；而 NativeWarden 的扩展非常轻量，本身不负责解密密码库，只和本地桌面端通信，把解密交给原生客户端来做。根据我们的 benchmark，启用 NativeWarden 扩展后的页面加载速度与裸浏览器相比，差距基本在误差噪声之内；而官方扩展则会在一定程度上拖慢页面加载。&lt;/p&gt;
+&lt;p&gt;应用还附带了 nw 命令行工具，方便接入终端工作流。&lt;/p&gt;
+&lt;p&gt;项目地址：&lt;a href=&quot;https://github.com/hronro/nativewarden&quot; rel=&quot;nofollow&quot;&gt;https://github.com/hronro/nativewarden&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;顺便预告一下，Linux 支持也在计划中，稍后会发布。&lt;/p&gt;
+</description>
+    </item>
+    <item>
       <title>工作困境，该何去何从(二)</title>
       <link>https://www.v2ex.com/t/1265869</link>
       <guid>v2ex-1265869</guid>
@@ -69,27 +85,20 @@
 </description>
     </item>
     <item>
-      <title>NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端</title>
-      <link>https://www.v2ex.com/t/1265858</link>
-      <guid>v2ex-1265858</guid>
-      <pubDate>Sat, 19 Dec 2026 02:25:17 GMT</pubDate>
-      <description>&lt;p&gt;NativeWarden 是一个开源的跨平台 Bitwarden 原生桌面客户端，兼容 Bitwarden 官方服务与自建 Vaultwarden，支持 Passkey 和 SSH Agent。&lt;/p&gt;
-&lt;p&gt;那么我们是怎么做到既要跨平台，又要真原生的呢？&lt;/p&gt;
-&lt;p&gt;答案当然是用每个平台的原生技术栈分别写一遍啦（笑）。&lt;/p&gt;
-&lt;p&gt;macOS 版用 Swift 和 AppKit，Windows 版用 C++ 和 WinUI 3。界面上也尽量贴合各自系统的设计规范，不强求所有平台长得一模一样；各平台共用的核心逻辑则统一用 Rust 实现。&lt;/p&gt;
-&lt;p&gt;除了界面，我们也尽量接入了各平台的系统特性：macOS 上支持系统级 AutoFill，以及 Touch ID 和 Apple Watch 解锁；Windows 上则支持 Windows Hello 解锁。&lt;/p&gt;
-&lt;p&gt;另外，我们也做了配套的浏览器扩展。以防你不知道，浏览器扩展往往是拖慢网页加载的元凶，装得越多越明显。Bitwarden 官方扩展基本相当于在浏览器里塞了一个全量客户端；而 NativeWarden 的扩展非常轻量，本身不负责解密密码库，只和本地桌面端通信，把解密交给原生客户端来做。根据我们的 benchmark，启用 NativeWarden 扩展后的页面加载速度与裸浏览器相比，差距基本在误差噪声之内；而官方扩展则会在一定程度上拖慢页面加载。&lt;/p&gt;
-&lt;p&gt;应用还附带了 nw 命令行工具，方便接入终端工作流。&lt;/p&gt;
-&lt;p&gt;项目地址：&lt;a href=&quot;https://github.com/hronro/nativewarden&quot; rel=&quot;nofollow&quot;&gt;https://github.com/hronro/nativewarden&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;顺便预告一下，Linux 支持也在计划中，稍后会发布。&lt;/p&gt;
-</description>
-    </item>
-    <item>
       <title>尊界 V800 S800 等召回</title>
       <link>https://www.v2ex.com/t/1265929</link>
       <guid>v2ex-1265929</guid>
       <pubDate>Sat, 19 Dec 2026 09:05:30 GMT</pubDate>
       <description>&lt;p&gt;今天周末都没人关注尊界 V800 S800 等车全部召回吗 我记得事情刚出的时候还找了检测机构检测说符合国标高于国标&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>参考 https://edge.v2ex.com/t/1259198 规范做了个 ios 的液态玻璃</title>
+      <link>https://www.v2ex.com/t/1265867</link>
+      <guid>v2ex-1265867</guid>
+      <pubDate>Sat, 19 Dec 2026 03:06:38 GMT</pubDate>
+      <description>&lt;p&gt;快去尝鲜,有修改意见也可以留言&lt;br/&gt;
+&lt;a href=&quot;https://v2-theme.yuy1n.io/t/liquid-glass&quot; rel=&quot;nofollow&quot;&gt;https://v2-theme.yuy1n.io/t/liquid-glass&lt;/a&gt;&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -115,12 +124,11 @@
 </description>
     </item>
     <item>
-      <title>参考 https://edge.v2ex.com/t/1259198 规范做了个 ios 的液态玻璃</title>
-      <link>https://www.v2ex.com/t/1265867</link>
-      <guid>v2ex-1265867</guid>
-      <pubDate>Sat, 19 Dec 2026 03:06:38 GMT</pubDate>
-      <description>&lt;p&gt;快去尝鲜,有修改意见也可以留言&lt;br/&gt;
-&lt;a href=&quot;https://v2-theme.yuy1n.io/t/liquid-glass&quot; rel=&quot;nofollow&quot;&gt;https://v2-theme.yuy1n.io/t/liquid-glass&lt;/a&gt;&lt;/p&gt;
+      <title>大家跑本地模型吗？</title>
+      <link>https://www.v2ex.com/t/1265956</link>
+      <guid>v2ex-1265956</guid>
+      <pubDate>Sat, 19 Dec 2026 11:56:02 GMT</pubDate>
+      <description>&lt;p&gt;都用啥配置机器，我有一台 64G 的 MBP M4PRO 可以吗？&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -131,35 +139,16 @@
       <description>有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？</description>
     </item>
     <item>
-      <title>购买美区礼品卡不用的时候不要兑换在 apple 账号中，因为账号被封，钱就没了</title>
-      <link>https://www.v2ex.com/t/1265865</link>
-      <guid>v2ex-1265865</guid>
-      <pubDate>Sat, 19 Dec 2026 02:51:13 GMT</pubDate>
-      <description>&lt;p&gt;前几周要搞 claude 订阅，买了美区静态住宅 ip，又买了 50 刀礼品卡，想着开 claude 和 gpt，gemini 都要用钱，所以多买点，接着就兑换到账号里了。&lt;/p&gt;
-&lt;p&gt;后面开通 claude，用了 1 小时就被封了，于是就申请了退款，过了几天美区 apple 账号就被封了，现在钱没了，心态被搞的难受&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;图 1 账户恢复页面&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://apple-account-screenshots.app.workbuddy.host/apple-reactivation.png?sharecode=FIR2DNXKS7&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;图 2 账户设置页&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://apple-account-screenshots.app.workbuddy.host/apple-account-settings.jpg?sharecode=FIR2DNXKS7&quot;/&gt;&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>2026 年度总结</title>
-      <link>https://www.v2ex.com/t/1265885</link>
-      <guid>v2ex-1265885</guid>
-      <pubDate>Sat, 19 Dec 2026 05:05:55 GMT</pubDate>
-      <description>&lt;p&gt;基本延续前几年操作方式：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;只买卖 7 仙女的股票&lt;/li&gt;
-&lt;li&gt;一年只操作三次&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;目前收益 139%&lt;br/&gt;
-&lt;a href=&quot;https://i.imgur.com/KukLHBW.jpeg&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/KukLHBW.jpeg&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;随着资金越来越多，感觉到我现在的操作方式越来越有问题：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;一次性下单太多，券商会自动拆单。虽然还没遇到过成交不了的情况，但是期间股价跌了，也没自动降低价格。&lt;/li&gt;
-&lt;li&gt;心理压力越来越大。14w 美元折合 RMB 就超过百万了，完全没有以前几万刀的轻松，患得患失。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;以前一两万刀的时候的操作基本没有心理负担，看好哪个直接干进去，翻倍也容易，全是正反馈。&lt;/p&gt;
-&lt;p&gt;也请教一下论坛里佬们都怎么操作的？&lt;/p&gt;
+      <title>AlDente 限制充电上限，在 2026 是否仍然有使用价值</title>
+      <link>https://www.v2ex.com/t/1265912</link>
+      <guid>v2ex-1265912</guid>
+      <pubDate>Sat, 19 Dec 2026 07:41:08 GMT</pubDate>
+      <description>&lt;p&gt;仅仅从电池健康角度，锂电池最理想 SOC 应该是 50%附近，而不是 20%~80%这个宽幅区间&lt;br/&gt;
+类比电动汽车，我的特斯拉限额最低是 50%的而不是 80%&lt;br/&gt;
+苹果虽然今年开放了限制，但 80%还是太高了，不够极致&lt;br/&gt;
+笔记本对于基本不怎么出门，长时间插电使用的，就像电车不怎么跑高速，自己有家桩，天天晚上能插上电&lt;br/&gt;
+日常使用完全可以追求最合适的 SoC，有临时外出需求人工处理即可，把选择权握在自己手上&lt;br/&gt;
+所以我认为 AlDente 它仍然有使用价值&lt;/p&gt;
 </description>
     </item>
   </channel>
