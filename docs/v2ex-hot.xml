@@ -4,103 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Sun, 20 Dec 2026 01:15:33 GMT</lastBuildDate>
-    <item>
-      <title>[求助] 先接受保底 Offer，还是继续等机会</title>
-      <link>https://www.v2ex.com/t/1265894</link>
-      <guid>v2ex-1265894</guid>
-      <pubDate>Sat, 19 Dec 2026 05:46:57 GMT</pubDate>
-      <description>&lt;p&gt;被裁三个多月了，最近拿到一个 Offer，反复纠结了好几天，想听听大家的意见~&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;个人情况：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;30 岁不到，硕士，4 年不到的开发经验。&lt;/li&gt;
-&lt;li&gt;有国内互联网和外企工作经历，上一份年包 35 万左右。&lt;/li&gt;
-&lt;li&gt;经济上暂时没有太大压力，还能支撑几个月。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;目前的 Offer：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;上海某上市公司，年包略微上涨。&lt;/li&gt;
-&lt;li&gt;偏内部业务系统开发，和之前的业务方向关联不大。&lt;/li&gt;
-&lt;li&gt;有一定加班，公司平台和技术方向都比较一般。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;倒不是有什么特别不能接受的地方，只是除了薪资和结束失业状态，确实找不到特别想去的理由。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;其他机会：&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;目前还有比较想去的外企在走流程，但能不能发 Offer、什么时候发都不确定，现有 Offer 又要求尽快答复。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;个人想法：&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;现在更看重 WLB 和长期稳定性，如果工作强度比较低，在上海 35 万年薪也可以接受。另外，未来有出国发展的想法，虽然还没想好具体路径，但也希望能有更多时间做准备。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;纠结的地方：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;如果拒绝，想再试试年后的机会，但担心届时 Gap 已经超过半年，求职会更加困难，甚至拿不到现在这个水平的 Offer。&lt;/li&gt;
-&lt;li&gt;如果接受，多少还是有些不甘心。如果后续外企真的发了 Offer，我应该还是会选择外企，但又担心短期任职经历影响对方的录用和背调。&lt;/li&gt;
-&lt;li&gt;之前已经拒绝过一次，HR 又给了我几天考虑时间，也不太好意思接受之后再次反悔。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;有时候也会反思自己，是不是失业这么久了还在挑三拣四。。。但又确实想趁自己还有一点余地，再争取一下自己想要的工作和生活状态。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;如果是大家，会怎么选？&lt;/strong&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;接受 Offer，先结束失业状态。&lt;/li&gt;
-&lt;li&gt;直接拒绝，再赌一把年后的机会。&lt;/li&gt;
-&lt;li&gt;先接受，有更合适的机会再离开。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;大家有任何想法都可以说～不限于做投票，也想听听大家的想法！&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;注&lt;/strong&gt;：以上内容由我和 AI 讨论后经 AI 整理&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端</title>
-      <link>https://www.v2ex.com/t/1265858</link>
-      <guid>v2ex-1265858</guid>
-      <pubDate>Sat, 19 Dec 2026 02:25:17 GMT</pubDate>
-      <description>&lt;p&gt;NativeWarden 是一个开源的跨平台 Bitwarden 原生桌面客户端，兼容 Bitwarden 官方服务与自建 Vaultwarden，支持 Passkey 和 SSH Agent。&lt;/p&gt;
-&lt;p&gt;那么我们是怎么做到既要跨平台，又要真原生的呢？&lt;/p&gt;
-&lt;p&gt;答案当然是用每个平台的原生技术栈分别写一遍啦（笑）。&lt;/p&gt;
-&lt;p&gt;macOS 版用 Swift 和 AppKit，Windows 版用 C++ 和 WinUI 3。界面上也尽量贴合各自系统的设计规范，不强求所有平台长得一模一样；各平台共用的核心逻辑则统一用 Rust 实现。&lt;/p&gt;
-&lt;p&gt;除了界面，我们也尽量接入了各平台的系统特性：macOS 上支持系统级 AutoFill，以及 Touch ID 和 Apple Watch 解锁；Windows 上则支持 Windows Hello 解锁。&lt;/p&gt;
-&lt;p&gt;另外，我们也做了配套的浏览器扩展。以防你不知道，浏览器扩展往往是拖慢网页加载的元凶，装得越多越明显。Bitwarden 官方扩展基本相当于在浏览器里塞了一个全量客户端；而 NativeWarden 的扩展非常轻量，本身不负责解密密码库，只和本地桌面端通信，把解密交给原生客户端来做。根据我们的 benchmark，启用 NativeWarden 扩展后的页面加载速度与裸浏览器相比，差距基本在误差噪声之内；而官方扩展则会在一定程度上拖慢页面加载。&lt;/p&gt;
-&lt;p&gt;应用还附带了 nw 命令行工具，方便接入终端工作流。&lt;/p&gt;
-&lt;p&gt;项目地址：&lt;a href=&quot;https://github.com/hronro/nativewarden&quot; rel=&quot;nofollow&quot;&gt;https://github.com/hronro/nativewarden&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;顺便预告一下，Linux 支持也在计划中，稍后会发布。&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>工作困境，该何去何从(二)</title>
-      <link>https://www.v2ex.com/t/1265869</link>
-      <guid>v2ex-1265869</guid>
-      <pubDate>Sat, 19 Dec 2026 03:11:48 GMT</pubDate>
-      <description>&lt;p&gt;坐标南方十八线小城市，软件行业，有房贷。在完全没有准备很仓促的情况下，我决定还是想走人。&lt;/p&gt;
-&lt;p&gt;原因很复杂，也很简单：受不了这个环境了。每天上班/下班的休息时间，总是很担心会被群里的领导和老板 at，总是很担心会遭到领导和老板的批评和肆意骂人(真的是肆意骂人，国骂那种)。原因当然是某些方面和工作没有做到位让他们不满意。但是目前真的让我感觉身心俱疲。&lt;/p&gt;
-&lt;p&gt;我性格上比较软比较敏感，说白了就是有点玻璃心。我这段时间的感觉是，宁愿去工厂打螺丝也不愿再呆在这里(当然了，工厂的小领导可能骂人更凶)。&lt;/p&gt;
-&lt;p&gt;下一家去哪想好了吗？ 不，完全没有，小城市注定了这个行业的岗位很少，再加上现在 ai 冲击只会更难找。我算了算现在的存款和每月固定开支，只能撑半年左右。&lt;/p&gt;
-&lt;p&gt;哎~&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>@88.com 完美邮箱即将停止运营</title>
-      <link>https://www.v2ex.com/t/1265888</link>
-      <guid>v2ex-1265888</guid>
-      <pubDate>Sat, 19 Dec 2026 05:20:11 GMT</pubDate>
-      <description>&lt;p&gt;自 2027 年 1 月 18 日 24:00 起，88 完美邮箱产品与服务将正式停止运营。&lt;/p&gt;
-&lt;p&gt;在 2027 年 1 月 18 日 24:00 前，用户可登录您的邮件或网盘，自行留存邮件、附件、通讯录、网盘文件等数据&lt;/p&gt;
-&lt;p&gt;官方公告：&lt;a href=&quot;https://www.88.com/notice/index.html&quot; rel=&quot;nofollow&quot;&gt;https://www.88.com/notice/index.html&lt;/a&gt;&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>尊界 V800 S800 等召回</title>
-      <link>https://www.v2ex.com/t/1265929</link>
-      <guid>v2ex-1265929</guid>
-      <pubDate>Sat, 19 Dec 2026 09:05:30 GMT</pubDate>
-      <description>&lt;p&gt;今天周末都没人关注尊界 V800 S800 等车全部召回吗 我记得事情刚出的时候还找了检测机构检测说符合国标高于国标&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>参考 https://edge.v2ex.com/t/1259198 规范做了个 ios 的液态玻璃</title>
-      <link>https://www.v2ex.com/t/1265867</link>
-      <guid>v2ex-1265867</guid>
-      <pubDate>Sat, 19 Dec 2026 03:06:38 GMT</pubDate>
-      <description>&lt;p&gt;快去尝鲜,有修改意见也可以留言&lt;br/&gt;
-&lt;a href=&quot;https://v2-theme.yuy1n.io/t/liquid-glass&quot; rel=&quot;nofollow&quot;&gt;https://v2-theme.yuy1n.io/t/liquid-glass&lt;/a&gt;&lt;/p&gt;
-</description>
-    </item>
+    <lastBuildDate>Sun, 20 Dec 2026 06:43:54 GMT</lastBuildDate>
     <item>
       <title>大家跑本地模型吗？</title>
       <link>https://www.v2ex.com/t/1265956</link>
@@ -110,26 +14,11 @@
 </description>
     </item>
     <item>
-      <title>你们的 Claude 日常够用嘛</title>
-      <link>https://www.v2ex.com/t/1265863</link>
-      <guid>v2ex-1265863</guid>
-      <pubDate>Sat, 19 Dec 2026 02:45:14 GMT</pubDate>
-      <description>&lt;p&gt;自从开通了 Claude、发现经常不够用啊、每天都在等额度恢复&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;Accounts:
-  1  xxx@xxx.com   ACTIVE   · Max 5x
-     ├ 5h:    ───────────────────────────┃──   0%
-     ├ 7d:    ━━━━━━━━━━━━━━━━━━━━━━━━━━━┃━━ 100%   resets Dec 22 21:00  in 3d 9h
-     └ Fable: ───────────────────────────┃──   0%   resets Dec 22 21:00  in 3d 9h
-
-  2  xxx@xxx.com  · Pro
-     ├ 5h:    ───────────────────────────┃──   0%
-     └ 7d:    ━━━━━━━━━━━━━━━━━━━━━━━━━━━┃━━ 100%   resets 16:00         in 4h 20m
-
-  3  xxx@xxx.com  · Pro
-     ├ 5h:    ───────────────────────────┃──   0%
-     └ 7d:    ━━━━━━━━━━━━━━━━━━━━━━━━━━━┃━━ 100%   resets Dec 20 06:00  in 18h 20m
-&lt;/code&gt;&lt;/pre&gt;
-</description>
+      <title>各位作为一名 90 年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？</title>
+      <link>https://www.v2ex.com/t/1265999</link>
+      <guid>v2ex-1265999</guid>
+      <pubDate>Sun, 20 Dec 2026 01:06:57 GMT</pubDate>
+      <description>各位作为一名 90 年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？</description>
     </item>
     <item>
       <title>有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？</title>
@@ -149,6 +38,66 @@
 笔记本对于基本不怎么出门，长时间插电使用的，就像电车不怎么跑高速，自己有家桩，天天晚上能插上电&lt;br/&gt;
 日常使用完全可以追求最合适的 SoC，有临时外出需求人工处理即可，把选择权握在自己手上&lt;br/&gt;
 所以我认为 AlDente 它仍然有使用价值&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>无人检票电影院，是否会成为趋势？</title>
+      <link>https://www.v2ex.com/t/1265919</link>
+      <guid>v2ex-1265919</guid>
+      <pubDate>Sat, 19 Dec 2026 08:34:03 GMT</pubDate>
+      <description>&lt;p&gt;附近电影院开了有几年了，刚开始有好几个员工，大概从 1 年前开始，只剩一个员工了&lt;br/&gt;
+就是在柜台里偶尔卖一个爆米花&lt;br/&gt;
+放映厅有好多个入口，之前还有人检票，后来员工没了之后，就不检票了&lt;br/&gt;
+现在这情况看，表面上就一个员工管理这个电影院&lt;br/&gt;
+就类似于便利蜂，一个人管理一个小超市&lt;br/&gt;
+这个电影院其实不小，有 10 个放映厅，估计应该还有保洁清理卫生，但是我没印象见过保洁&lt;br/&gt;
+你那边的电影院还检票吗？&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>各位明早 GPT 重置了，你蹬完了吗？</title>
+      <link>https://www.v2ex.com/t/1265931</link>
+      <guid>v2ex-1265931</guid>
+      <pubDate>Sat, 19 Dec 2026 09:13:39 GMT</pubDate>
+      <description>各位明早 GPT 重置了，你蹬完了吗？</description>
+    </item>
+    <item>
+      <title>现在还有人使用 vim 吗？</title>
+      <link>https://www.v2ex.com/t/1266006</link>
+      <guid>v2ex-1266006</guid>
+      <pubDate>Sun, 20 Dec 2026 02:14:30 GMT</pubDate>
+      <description>&lt;p&gt;我是一般的编辑器基本不用了，vim 还在用，但用的也不多了。&lt;/p&gt;
+&lt;p&gt;不过现在用的插件基本都是 ai 写的，实现了插件自由😂&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>Anthropic 一出事，站里都静悄悄？</title>
+      <link>https://www.v2ex.com/t/1266041</link>
+      <guid>v2ex-1266041</guid>
+      <pubDate>Sun, 20 Dec 2026 05:37:12 GMT</pubDate>
+      <description>&lt;h2&gt;起因：&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;https://x.com/Sam_McCandlish/status/2134118897267728668&quot; rel=&quot;nofollow&quot;&gt;https://x.com/Sam_McCandlish/status/2134118897267728668&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.anthropic.com/news/expanding-safeguards-ai-research&quot; rel=&quot;nofollow&quot;&gt;https://www.anthropic.com/news/expanding-safeguards-ai-research&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;他们早在 6 月就悄悄削弱了付费用户使用的 Claude，却没告诉任何人（“在用户毫不知情的情况下触发安全防护机制，是错误的选择”）&lt;/li&gt;
+&lt;li&gt;自 Fable 5.2 以来，他们一直在故意降低面向公众的模型在大语言模型研发中的运行速度&lt;/li&gt;
+&lt;li&gt;从下一代 Opus 开始，Claude 将全面拦截所有规模的大模型预训练研究，涵盖预训练数据、分词器、模型架构、优化器和 scaling，触发就在 App 里自动切回旧模型。但 Anthropic 内部研究模型完全不受影响&lt;/li&gt;
+&lt;li&gt;官网原文：“I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies.” —— 不希望 Claude 帮助像中国这样的独裁政府缩小与民主国家的差距。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;埃隆马斯克回复&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;https://i.imgur.com/tPk0vPv.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/tPk0vPv.png&quot;/&gt;&lt;/a&gt; &lt;/p&gt;
+&lt;h2&gt;有人给 Claude Code 提 PR 删除 了整个仓库&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/anthropics/rattle/pull/27&quot; rel=&quot;nofollow&quot;&gt;https://github.com/anthropics/rattle/pull/27&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;基于 MIT + NO CLAUDE License (只拒绝 Claude 的 MIT 协议），虽然 ISO 参与者指出其违反了 ISO 规则，但有人测试后发现确实会让 Claude 停止阅读&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/the-shop/mitnc&quot; rel=&quot;nofollow&quot;&gt;https://github.com/the-shop/mitnc&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;以下信息来源不确定&lt;/h2&gt;
+&lt;p&gt;🔸图灵奖得主 LeCun 公开支持弃用 Claude&lt;br/&gt;
+🔸Transformer 原论文作者之一痛斥其打压竞争&lt;br/&gt;
+🔸e/acc 创始人号召集体退订，喊话 FTC 反垄断&lt;br/&gt;
+🔸卡内基梅隆大学副教授退掉整个课题组的订阅&lt;br/&gt;
+🔸Hugging Face 工程师连个人带工作账号一起退&lt;br/&gt;
+🔸Nous Research 联合创始人转投 GPT-6.3&lt;/p&gt;
 </description>
     </item>
   </channel>
