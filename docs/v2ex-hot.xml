@@ -4,60 +4,94 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:58:17 GMT</lastBuildDate>
     <item>
-      <title>Anthropic 一出事，站里都静悄悄？</title>
-      <link>https://www.v2ex.com/t/1266041</link>
-      <guid>v2ex-1266041</guid>
-      <pubDate>Sun, 20 Dec 2026 05:37:12 GMT</pubDate>
-      <description>&lt;h2&gt;起因：&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&quot;https://x.com/Sam_McCandlish/status/2134118897267728668&quot; rel=&quot;nofollow&quot;&gt;https://x.com/Sam_McCandlish/status/2134118897267728668&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://www.anthropic.com/news/expanding-safeguards-ai-research&quot; rel=&quot;nofollow&quot;&gt;https://www.anthropic.com/news/expanding-safeguards-ai-research&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;他们早在 6 月就悄悄削弱了付费用户使用的 Claude，却没告诉任何人（“在用户毫不知情的情况下触发安全防护机制，是错误的选择”）&lt;/li&gt;
-&lt;li&gt;自 Fable 5.2 以来，他们一直在故意降低面向公众的模型在大语言模型研发中的运行速度&lt;/li&gt;
-&lt;li&gt;从下一代 Opus 开始，Claude 将全面拦截所有规模的大模型预训练研究，涵盖预训练数据、分词器、模型架构、优化器和 scaling，触发就在 App 里自动切回旧模型。但 Anthropic 内部研究模型完全不受影响&lt;/li&gt;
-&lt;li&gt;官网原文：“I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies.” —— 不希望 Claude 帮助像中国这样的独裁政府缩小与民主国家的差距。&lt;/li&gt;
+      <title>坐在工位上，眼泪止不住</title>
+      <link>https://www.v2ex.com/t/1266256</link>
+      <guid>v2ex-1266256</guid>
+      <pubDate>Mon, 21 Dec 2026 03:32:21 GMT</pubDate>
+      <description>&lt;p&gt;刚做完一个小手术，第一天上班。&lt;br/&gt;
+出院的第二天，发现了老婆跟曾经的出轨对象聊骚的证据（已经原谅了两次了，发现多次，纠缠不清超过十年了）。&lt;br/&gt;
+明天生日了，没想到我的生日礼物会是这样的劫难。&lt;br/&gt;
+质疑，否认，反向指责。重复这样的循环。&lt;br/&gt;
+提了离婚，今天一大早来到公司打印了 4 份离婚协议。&lt;br/&gt;
+刚上学的孩子，刚买好的学区房。一切都是刚走入正轨。&lt;br/&gt;
+然后命运就让它戛然而止了。&lt;br/&gt;
+想到这里，眼泪止不住。&lt;br/&gt;
+还好，我的工位在角落里，没人能看得到。&lt;br/&gt;
+感觉心脏缺失了一大块，揪心得痛。&lt;br/&gt;
+不甘心 难受 悲痛 失望 前路一片漆黑&lt;br/&gt;
+可能只能自己慢慢承受了&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>哪怕是奔往铁人三项的路上，也要开心的度过，第二个游戏上线，继续前 100 给铜</title>
+      <link>https://www.v2ex.com/t/1266151</link>
+      <guid>v2ex-1266151</guid>
+      <pubDate>Mon, 21 Dec 2026 01:04:51 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;算是给未来的孩子的游戏吧，看自己在上班前（如果还有班上）能做几个吧，吐槽一下，现在做啥都是红海，门槛降低了，做的人多了，玩的人都玩不过来&lt;/li&gt;
+&lt;li&gt;欢迎各位厉评&lt;/li&gt;
+&lt;li&gt;老规矩，前 100 送铜哈&lt;br/&gt;
+&lt;img alt=&quot;img&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/bi0EVco.jpeg&quot;/&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2&gt;埃隆马斯克回复&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&quot;https://i.imgur.com/tPk0vPv.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/tPk0vPv.png&quot;/&gt;&lt;/a&gt; &lt;/p&gt;
-&lt;h2&gt;有人给 Claude Code 提 PR 删除 了整个仓库&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/anthropics/rattle/pull/27&quot; rel=&quot;nofollow&quot;&gt;https://github.com/anthropics/rattle/pull/27&lt;/a&gt;&lt;/p&gt;
-&lt;h2&gt;基于 MIT + NO CLAUDE License (只拒绝 Claude 的 MIT 协议），虽然 ISO 参与者指出其违反了 ISO 规则，但有人测试后发现确实会让 Claude 停止阅读&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/the-shop/mitnc&quot; rel=&quot;nofollow&quot;&gt;https://github.com/the-shop/mitnc&lt;/a&gt;&lt;/p&gt;
-&lt;h2&gt;以下信息来源不确定&lt;/h2&gt;
-&lt;p&gt;🔸图灵奖得主 LeCun 公开支持弃用 Claude&lt;br/&gt;
-🔸Transformer 原论文作者之一痛斥其打压竞争&lt;br/&gt;
-🔸e/acc 创始人号召集体退订，喊话 FTC 反垄断&lt;br/&gt;
-🔸卡内基梅隆大学副教授退掉整个课题组的订阅&lt;br/&gt;
-🔸Hugging Face 工程师连个人带工作账号一起退&lt;br/&gt;
-🔸Nous Research 联合创始人转投 GPT-6.3&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>现在还有人使用 vim 吗？</title>
-      <link>https://www.v2ex.com/t/1266006</link>
-      <guid>v2ex-1266006</guid>
-      <pubDate>Sun, 20 Dec 2026 02:14:30 GMT</pubDate>
-      <description>&lt;p&gt;我是一般的编辑器基本不用了，vim 还在用，但用的也不多了。&lt;/p&gt;
-&lt;p&gt;不过现在用的插件基本都是 ai 写的，实现了插件自由😂&lt;/p&gt;
+      <title>找了三个月的工作，发现不止是互联网寒冬 而是互联网冰河时代</title>
+      <link>https://www.v2ex.com/t/1266173</link>
+      <guid>v2ex-1266173</guid>
+      <pubDate>Mon, 21 Dec 2026 01:41:28 GMT</pubDate>
+      <description>&lt;p&gt;寒冬熬过去还有春天，冰河时代 寒冷是常态，只能进化或者迁移。&lt;/p&gt;
+&lt;p&gt;大专学历这个敲门砖太软了，各种打招呼都是已读不回，&lt;br/&gt;
+三个月共计收到五份面试，&lt;br/&gt;
+有制造行业 想招个开发经验丰富 然后工资给很低 想从新培养的&lt;br/&gt;
+有 面试两批，一批五个人，最后只招两个人的超级无敌大横向对比的公司（七天无薪试岗期，试岗期都没轮到我）&lt;br/&gt;
+也确实有 业务扩张在招人的公司，&lt;br/&gt;
+也有因为年底公司有人离职而招人的公司。&lt;/p&gt;
+&lt;p&gt;面试个人认为 聊的都很好，也都没什么问题，但是一直 0 通过。面试的人实在太多，可能同样对比下来还有更合适的吧，今天刷 boos，智联，能投的岗位少之又少。&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>各位作为一名 90 年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？</title>
-      <link>https://www.v2ex.com/t/1265999</link>
-      <guid>v2ex-1265999</guid>
-      <pubDate>Sun, 20 Dec 2026 01:06:57 GMT</pubDate>
-      <description>各位作为一名 90 年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？</description>
+      <title>银河定投纳指和买红利低波 ETF 的神，股票也有免 5 的</title>
+      <link>https://www.v2ex.com/t/1266150</link>
+      <guid>v2ex-1266150</guid>
+      <pubDate>Mon, 21 Dec 2026 01:03:50 GMT</pubDate>
+      <description>&lt;p&gt;最近红利低波 ETF 不错，纳指也是低位，可以开个银河买买纳指或者红利低波 ETF。&lt;br/&gt;
+这周抽鼠标迈从 A7 V3 PRO+&lt;br/&gt;
+⚠️回帖即可参与抽奖！&lt;br/&gt;
+⚠️大笑脸开户，股票基金 etf 最低费率，etf 低至“万 0.5 免五”，欢迎来开！&lt;br/&gt;
+⚠️大笑脸开户推荐：&lt;br/&gt;
+YH 证券：ETF 万 0.5 免 5 [etf 费率最低，适合 etf ，打新，纳指，宽基，逆回购 1 折，新手必备]&lt;br/&gt;
+GD 证券： 万 1 免 5 [低门槛股票 etf 双免 5,龙头券商]&lt;br/&gt;
+KK 证券： 万 0.85 免 5 [低门槛股票 etf 双免 5]&lt;br/&gt;
+DB 证券： 万 0.741 免 5 [国企券商，股票 etf 费率都很低]&lt;br/&gt;
+GX 证券： 万 0.851 免 5 [头部龙头券商，综合费率也很低]&lt;/p&gt;
+&lt;p&gt;⚠️大笑脸联系方式和最新券商表格清单，随时更新 &lt;a href=&quot;http://www.daxiaolian.com&quot; rel=&quot;nofollow&quot;&gt;www.daxiaolian.com&lt;/a&gt;&lt;br/&gt;
+备用链接 &lt;a href=&quot;https://shimo.im/docs/rp3OMVG1KaCV6Lkm&quot; rel=&quot;nofollow&quot;&gt;https://shimo.im/docs/rp3OMVG1KaCV6Lkm&lt;/a&gt;&lt;/p&gt;
+</description>
     </item>
     <item>
-      <title>招商业务换私人号码一直骚扰</title>
-      <link>https://www.v2ex.com/t/1266051</link>
-      <guid>v2ex-1266051</guid>
-      <pubDate>Sun, 20 Dec 2026 07:08:02 GMT</pubDate>
-      <description>&lt;p&gt;去年还是前面，招商银行有个男业务用 95 开头号码打过来推销理财，我没耐心听，直接跟他说我不需要，不要再打过来了，他好像听不懂，一直介绍，我直接挂断。这个业务好像有报复心理，隔了 1 个多钟，用私人号码打来，还叫我姐，很轻浮，好像我跟他很熟，我警告他不要用私人号码打来骚扰我，我知道他是刚刚那个业务，然后我就挂断了。&lt;br/&gt;
-接下来开始了，每隔一两个月他就打来，都是用不同的号码，电话接起来他就叫姐，我听声音就是那个业务，我直接挂断屏蔽，他后面就开始换号码一段时间就打来，我觉得我是让他觉得好欺负了，专门骚扰我来了，去年还是今年打了招商银行投诉，并且提供了他之前那些私人号码，并且让招商银行设置我这个号码为不推销业务，后面确实消停了有半年左右，但是刚刚又接到这个人电话了，听声音还是在打麻将？今天是周末，我招了招商，他们现在拒绝承认 t 是他们的业务了，让我直接报警，我没报警是因为不想把事情闹大，因为确认没什么损失，都是电话接起来我听到那个业务马上就挂断，加上报警我估计会说我证据不足，我都快给烦死了，我都没跟我老公说，我都怕他误会我！这个业务真的是心理有问题，跟狗皮膏药一样，真是从来没见过推销业务 w 这样的！&lt;/p&gt;
+      <title>v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下</title>
+      <link>https://www.v2ex.com/t/1266158</link>
+      <guid>v2ex-1266158</guid>
+      <pubDate>Mon, 21 Dec 2026 01:14:12 GMT</pubDate>
+      <description>&lt;ol&gt;
+&lt;li&gt;plus 只有一个小时的体验时间每周。&lt;/li&gt;
+&lt;li&gt;即使充了 pro 也只有 25 的体验时间每周。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;对于实际使用感觉没多大帮助。&lt;/p&gt;
+&lt;p&gt;以上只是我个人感觉。！！！&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>为什么有人觉得 DeepSeek 行？</title>
+      <link>https://www.v2ex.com/t/1266229</link>
+      <guid>v2ex-1266229</guid>
+      <pubDate>Mon, 21 Dec 2026 03:07:15 GMT</pubDate>
+      <description>&lt;p&gt;我用了一下，官方 API，蠢到起飞🛫&lt;/p&gt;
+&lt;p&gt;甚至不如我自己部署的 Qwen4，给它划清边界还是能干活的。&lt;/p&gt;
+&lt;p&gt;DeepSeek 只会瞎编。瞎编后还得花几倍功夫去发现瞎编的地方。&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -71,75 +105,71 @@
 </description>
     </item>
     <item>
-      <title>自己做了个浏览器里能联机的搜打撤，想请 V 友帮忙试两局</title>
-      <link>https://www.v2ex.com/t/1266033</link>
-      <guid>v2ex-1266033</guid>
-      <pubDate>Sun, 20 Dec 2026 04:35:06 GMT</pubDate>
-      <description>&lt;p&gt;最近做了个叫《奇袭阿克》的小游戏，俯视角，进地图翻箱子、打机甲，捡到好东西得坐电梯撤出来才算带回家。&lt;/p&gt;
-&lt;p&gt;画面用 Three.js 做的，联机走 WebSocket。电脑上用键鼠，手机上全靠两根大拇指。之前基本都是群里的朋友在玩，想找几位没接触过这游戏的 V 友试试。&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://111.231.2.92/demo&quot; rel=&quot;nofollow&quot;&gt;https://111.231.2.92/demo&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;这是我在上海的测试服，直接用 IP 访问。手机和电脑浏览器都能玩，免费，自己起个账号、设个密码就行。内测建议用个单独的密码。&lt;/p&gt;
-&lt;p&gt;我最想听听在手机上玩的人怎么说。边走边打的时候，有没有哪个键你老是按不到，或者老是按错？要是碰到了，顺手告诉我用的什么手机和浏览器就好。谢谢各位！&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>为了充分利用 Gemini Ultra 订阅，做了个工具利用 Google Drive 给电脑扩容 30T 的磁盘空间，性能极其强悍</title>
-      <link>https://www.v2ex.com/t/1266032</link>
-      <guid>v2ex-1266032</guid>
-      <pubDate>Sun, 20 Dec 2026 04:27:21 GMT</pubDate>
-      <description>&lt;p&gt;分享一下最近用 Go 写的一个开源工具 &lt;strong&gt;Hollow&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;仓库地址：&lt;a href=&quot;https://github.com/wspl/hollow&quot; rel=&quot;nofollow&quot;&gt;https://github.com/wspl/hollow&lt;/a&gt;&lt;br/&gt;
-协议采用 MIT + NO CLAUDE License (MITNC-1.0)，支持 macOS / Linux / Windows。&lt;/p&gt;
-&lt;h3&gt;背景&lt;/h3&gt;
-&lt;p&gt;手上持有的 Gemini Ultra 20x 订阅附带了 30TB 的 Google Drive 空间，平日里基本上用不完。而 MacBook 的硬盘比金子还贵，而且现在即便是单独买 NVME SSD 价格也机器夸张。&lt;/p&gt;
-&lt;p&gt;以前遇到需要网盘挂载的这类需求一般是用 rclone，但是这玩意对于大量密集小文件特别是代码文件或者是目前 AI 最喜欢造一大堆临时副产物的场景下，压力巨大，上万甚至几十万个文件在国内这种网络环境下可能要传输将近一周才能传完。这其实也是大量云盘的硬伤，以前部署过 seafile 之类的也都是一毛一样的问题。&lt;/p&gt;
-&lt;p&gt;所以为了解决这个问题，我和 Gemini 一起，设计了一种适配高延迟介质的文件系统。配合本地缓存，让体验尽可能近似本地，但是又能充分利用云端云盘空间。配合 E2EE 也能确保数据不会被谷歌偷窥。&lt;/p&gt;
-&lt;h3&gt;核心设计&lt;/h3&gt;
-&lt;p&gt;Hollow 在 Google Drive 上实际是通过文件块进行存储的，避免大量小文件带来的请求风暴。&lt;/p&gt;
+      <title>做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了</title>
+      <link>https://www.v2ex.com/t/1266141</link>
+      <guid>v2ex-1266141</guid>
+      <pubDate>Mon, 21 Dec 2026 00:10:50 GMT</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;在线试写：&lt;a href=&quot;https://betterblueblue.github.io/blue-editor/&quot; rel=&quot;nofollow&quot;&gt;https://betterblueblue.github.io/blue-editor/&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;刚把官网做完，纯静态页面，托管在 GitHub Pages 上。不用下载，打开首页就能直接写点东西，试试一键排版、左右分屏，切换青瓷、笺纸、刊物、深靛、玄石、松烟 6 套皮肤。也可以看看文章在 375px 宽的公众号手机预览里长什么样，或者选段文字生成一张金句卡片。&lt;/p&gt;
+&lt;p&gt;觉得合适再下载，网站会自动识别你的系统。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;之前在 V 站一个讨论 Typora 的帖子里，随手回了一句自己也写了个 Markdown 编辑器，没想到还真有不少 V 友下载试了，陆陆续续给我提了不少建议。&lt;/p&gt;
+&lt;p&gt;最近把大家呼声比较高的 Mermaid 图表也补上了，连着迭代到了 v1.9.0，干脆单独开个帖子，正式介绍一下。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;Blue Editor 编辑界面&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://raw.githubusercontent.com/betterblueblue/blue-editor/main/docs/screenshots/hero-editor.png&quot;/&gt;&lt;/p&gt;
+&lt;h3&gt;为什么又做了一个 Markdown 编辑器？&lt;/h3&gt;
+&lt;p&gt;我自己的需求一直挺简单的。&lt;/p&gt;
+&lt;p&gt;电脑里散着一堆 &lt;code&gt;.md&lt;/code&gt; 文件，有时候只是想双击打开看两眼 README，有时候想顺手改几段，有时候又要坐下来认真写篇长文。&lt;/p&gt;
+&lt;p&gt;希望双击就能秒开，想看就看，想写就写，写完关掉，文件还在原来的地方。&lt;/p&gt;
+&lt;p&gt;所以做了 Blue Editor，大家可以把它当成一个免费开源的 Typora 平替。云同步、双链知识库、插件市场这些都没打算做，就不跟 Obsidian 抢活干了。&lt;/p&gt;
+&lt;p&gt;用的是 Tauri 2 + Rust，复用系统自带的浏览器内核。MIT 开源，纯本地运行，免登录，无广告，无遥测。&lt;/p&gt;
+&lt;p&gt;v1.9.0 的实际包体大小：&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;本地元数据 + 打包聚合上传&lt;/strong&gt;：目录树、文件属性和块索引全部保存在本地 SQLite WAL 中，&lt;code&gt;ls&lt;/code&gt;、&lt;code&gt;stat&lt;/code&gt;、&lt;code&gt;rename&lt;/code&gt;、&lt;code&gt;rm&lt;/code&gt; 均以本地磁盘速度完成。写入先落本地 staging，后台按目录聚合打包成 16–64 MiB 的大包并发上传，附带内容去重、zstd 压缩和客户端 XChaCha20-Poly1305 端到端加密。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;64 KiB 随机读写帧 + 自适应缓存&lt;/strong&gt;：大文件按 64 KiB 加密帧切分，随机读（如直接查询云端 SQLite / Parquet，或 &lt;code&gt;ffmpeg&lt;/code&gt; 拖动视频）只通过 HTTP Range 拉取所需区间，不需要下载整包。本地缓存采用 DRAM + SSD 两层结构（S3-GDSF 策略），避免单次顺序读大文件把热缓存冲空。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;增量元数据快照与灾备恢复&lt;/strong&gt;：元数据支持自动增量备份（全量基线 + 加密逻辑增量日志），日常单次增量通常在几 KB 到几十 KB。更换设备时只需要主密钥即可直接恢复完整目录树，无需重新下载数据文件。&lt;/li&gt;
+&lt;li&gt;Windows 安装包 &lt;strong&gt;3.33 MB&lt;/strong&gt;，单文件绿色版 &lt;strong&gt;6.77 MB&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;macOS Apple Silicon &lt;strong&gt;5.52 MB&lt;/strong&gt;，Intel &lt;strong&gt;5.76 MB&lt;/strong&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;性能实测&lt;/h3&gt;
-&lt;p&gt;为了排除公网波动，我们在本地高延迟模拟环境（800 ms RTT、25 req/s 配额、100 Mbps 带宽，Linux FUSE3，均开启端到端加密）下对比了几款常见工具，部分冷缓存测试结果如下：&lt;/p&gt;
+&lt;h3&gt;这次终于能画 Mermaid 了&lt;/h3&gt;
+&lt;p&gt;直接在文档里写 &lt;code&gt;```mermaid&lt;/code&gt; 代码块就能出图。想改的时候点一下图，改完代码，光标移出去又变回图表。&lt;/p&gt;
+&lt;p&gt;记不住语法也没关系，输入 &lt;code&gt;/&lt;/code&gt; 就能插入示例，照着改就行。&lt;/p&gt;
+&lt;p&gt;目前原生支持 9 种常用图表：流程图、时序图、状态图、类图、ER 图、甘特图、思维导图、Git 分支图和饼图。&lt;/p&gt;
+&lt;p&gt;做这个功能的时候，我比较在意两个细节。&lt;/p&gt;
+&lt;p&gt;一个是打开普通文档的速度。平时看个 README，没必要把整个绘图引擎也加载进来，所以只有文档里用到图表才会加载。图表配色也会跟着 6 套皮肤和深浅模式一起切换。&lt;/p&gt;
+&lt;p&gt;另一个是写完怎么发出去。导出独立 HTML 和 PDF 时会直接嵌好高清矢量图，导出 Word 或复制到公众号会自动转成高清图片，不用自己一张张截图再贴回去。&lt;/p&gt;
+&lt;h3&gt;其他几个日常会用到的功能&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;写东西&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;默认所见即所得，支持 KaTeX 数学公式和代码高亮。按 &lt;code&gt;Ctrl+\&lt;/code&gt; 可以左右分屏对照 Markdown 源码，两边按段落同步滚动。&lt;/p&gt;
+&lt;p&gt;按 &lt;code&gt;F11&lt;/code&gt; 进入沉浸模式，侧栏收起来，正文居中。碰到宽表格或者特别长的代码行，它们会自动往两侧展开，不用为了看一张表把整篇文章的行宽都调大。&lt;/p&gt;
+&lt;p&gt;皮肤可以跟随系统切换深浅，也支持自己写 CSS。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;保存和找回旧稿&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;已经保存过的文档，默认停笔 2 秒、切换标签页或者退出软件时自动保存。如果文件被其他程序改过，或者是 GBK 等非 UTF-8 编码的老文件，就不会直接覆盖。&lt;/p&gt;
+&lt;p&gt;意外闪退可以恢复草稿。想找回前几天删掉的一段话，也可以打开本地时光机，红绿对比每一版增删了什么，确认后再一键回退。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;粘贴图片&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;可以每篇文章单独存一个 &lt;code&gt;文档名.assets&lt;/code&gt; 文件夹，也可以让同一目录下的文章共用一个 &lt;code&gt;assets&lt;/code&gt; 文件夹，文件夹名字自己定。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;写完发出去&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;中英文之间的空格、中文标点可以一键整理，不满意按一次 &lt;code&gt;Ctrl+Z&lt;/code&gt; 就能全部撤回。&lt;/p&gt;
+&lt;p&gt;支持直接复制到公众号、知乎和掘金，公众号里的外链会自动转成脚注。选中喜欢的一段话可以生成金句卡片，也能把整篇文章导出成 Word、PDF 或独立 HTML。&lt;/p&gt;
+&lt;h3&gt;下载和源码&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;200 × 64 KiB 小文件上传&lt;/strong&gt;：Hollow 5.61 s / JuiceFS 10.56 s / Restic 12.02 s / rclone+crypt 24.28 s&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;冷读 30 张缩略图（串行）&lt;/strong&gt;：Hollow 1.90 s / JuiceFS 24.22 s / rclone+crypt 24.21 s / Restic 24.20 s&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;冷读 100 张缩略图（16 并发）&lt;/strong&gt;：Hollow 1.10 s / JuiceFS 5.68 s / rclone+crypt 7.27 s / Restic 16.10 s&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;32 次 4 KiB 随机读（耗时 / 实际流量）&lt;/strong&gt;：Hollow 1.62 s (1.9 MiB) / JuiceFS 7.62 s (84.0 MiB) / rclone+crypt 12.42 s (100.1 MiB)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;直接对云端 64 MiB SQLite 执行 SELECT&lt;/strong&gt;：Hollow 2.43 s (仅拉取 192 KiB) / JuiceFS 3.37 s (20.0 MiB) / rclone+crypt 3.94 s (47.0 MiB)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;前台 &lt;code&gt;rm -rf&lt;/code&gt; 100 个文件&lt;/strong&gt;：Hollow 0.02 s / rclone+crypt 80.54 s&lt;/li&gt;
+&lt;li&gt;官网 / 在线试写：&lt;a href=&quot;https://betterblueblue.github.io/blue-editor/&quot; rel=&quot;nofollow&quot;&gt;https://betterblueblue.github.io/blue-editor/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;GitHub：&lt;a href=&quot;https://github.com/betterblueblue/blue-editor&quot; rel=&quot;nofollow&quot;&gt;https://github.com/betterblueblue/blue-editor&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;最新版下载：&lt;a href=&quot;https://github.com/betterblueblue/blue-editor/releases/latest&quot; rel=&quot;nofollow&quot;&gt;https://github.com/betterblueblue/blue-editor/releases/latest&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;完整测试脚本（&lt;code&gt;scripts/&lt;a href=&quot;http://bench_harsh_cloud_linux.sh&quot; rel=&quot;nofollow&quot;&gt;bench_harsh_cloud_linux.sh&lt;/a&gt;&lt;/code&gt;）以及稀疏镜像、热写 WAL SQLite、缓存策略等更多对比数据都在仓库 README 中，可直接复现。&lt;/p&gt;
-&lt;p&gt;昨天我也把这套工具实际部署到了自己的生产服务器上：将 113 万个零碎小文件（约 55 GiB）的业务目录在不中断服务的前提下切到了 Hollow 的 FUSE3 挂载。连续运行 10 小时观察无报错后，刚刚清理了本地 55 GiB 副本，服务器磁盘占用从 99% 降回 42%。目前挂载 114 万个文件常驻内存约 110 MiB，本地缓存命中率 94%，业务接口热读耗时 1–2 ms，增量元数据快照单次 10 KiB 左右。&lt;/p&gt;
-&lt;h3&gt;支持的模式与平台&lt;/h3&gt;
-&lt;p&gt;目前包含三种使用模式：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;Cloud（虚拟云盘）&lt;/strong&gt;：支持 macOS（FSKit / macFUSE / 免驱动 NFS）、Linux（纯 Go FUSE3）和 Windows（WinFsp）。支持一键将冷项目迁移上云并在原路径保留软链 / Junction，按包上传并即时释放本地空间。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Backup（单向快照备份）&lt;/strong&gt;：支持热写中的 SQLite 在线一致性备份、稀疏文件空洞保留，以及将云端历史快照直接挂载为只读目录（&lt;code&gt;/.backups/&amp;lt;id&amp;gt;/&lt;/code&gt;）随时读取或查询。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Sync（无服务端双向同步）&lt;/strong&gt;：基于远端加密日志与 CRDT 合并的多设备同步。&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;习惯用包管理器的 V 友也可以直接装。&lt;/p&gt;
+&lt;p&gt;Windows（Scoop）&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-powershell&quot;&gt;scoop bucket add blue https://github.com/betterblueblue/scoop-bucket &amp;amp;&amp;amp; scoop install blue-editor
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;macOS（Homebrew）&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;brew install --cask betterblueblue/tap/blue-editor
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;目前主要维护 Windows 和 macOS 两个平台。&lt;/p&gt;
+&lt;p&gt;感谢之前帮忙试用和提建议的 V 友。有什么用着别扭的地方，欢迎直接在帖子里说，或者去 GitHub 提 Issue。尤其是遇到 Markdown 文件打开后格式不对的情况，能附上一小段可以复现的原文就更好了。&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>做 FDE 精力消耗过大太疲劳怎么缓解？</title>
-      <link>https://www.v2ex.com/t/1266075</link>
-      <guid>v2ex-1266075</guid>
-      <pubDate>Sun, 20 Dec 2026 09:25:58 GMT</pubDate>
-      <description>&lt;p&gt;做 FDE 已经 5 个月了，项目正式投产后突然感觉非常疲劳，做事提不起劲，什么事情都往坏的想，没有任何危险行为，总之就是非常疲劳，虽然感觉很累却睡不着觉。这怎么办？&lt;/p&gt;
-&lt;p&gt;背景&lt;/p&gt;
-&lt;p&gt;过去 5 个月先后落地 2 个 AI 项目，由于没有团队和副手，一个人扮演 7 个角色：产品经理、技术总监、项目经理、开发、测试、运维、架构师，所有工作都是一人完成，还要对最终结果负责，每天需要做多项决策。&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>90 年老登程序员，有个产品想法未经市场检验，各位是否可给建议听听看？</title>
-      <link>https://www.v2ex.com/t/1266045</link>
-      <guid>v2ex-1266045</guid>
-      <pubDate>Sun, 20 Dec 2026 06:08:36 GMT</pubDate>
-      <description>&lt;p&gt;想法：&lt;br/&gt;
-做一款 IM 原生 IM 常规哪种 a-b 一对一会话聊天，群聊。再接入企微搞个外挂之类的聚合到 IM 上，可以理解为一个客服可以聊 N 个企微账号，单聊、群聊、群发这种，当然企微常规功能都搞上。搞个 saas 产品，给位你们觉得这个想法会不会有用户买单？愿意倾听各位的见解。&lt;/p&gt;
-</description>
+      <title>让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？</title>
+      <link>https://www.v2ex.com/t/1266111</link>
+      <guid>v2ex-1266111</guid>
+      <pubDate>Sun, 20 Dec 2026 14:43:04 GMT</pubDate>
+      <description>让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？</description>
     </item>
   </channel>
 </rss>
