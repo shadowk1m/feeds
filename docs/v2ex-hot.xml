@@ -4,7 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Mon, 21 Dec 2026 05:58:17 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:11:40 GMT</lastBuildDate>
     <item>
       <title>坐在工位上，眼泪止不住</title>
       <link>https://www.v2ex.com/t/1266256</link>
@@ -25,6 +25,17 @@
 </description>
     </item>
     <item>
+      <title>2027 是否仍是未来十年最好的一年</title>
+      <link>https://www.v2ex.com/t/1266211</link>
+      <guid>v2ex-1266211</guid>
+      <pubDate>Mon, 21 Dec 2026 02:38:34 GMT</pubDate>
+      <description>&lt;p&gt;从开始工作至今，每年都会听到一句话“过去十年最差的一年，未来十年最好的一年”&lt;br/&gt;
+不单指程序员，从各行各业来说，明年是否还是这么个场景呢&lt;br/&gt;
+个人感觉大环境会在 2-3 年内会触底，最多继续下行 5 年&lt;br/&gt;
+否则难以想象整个社会是怎样的低迷动荡&lt;/p&gt;
+</description>
+    </item>
+    <item>
       <title>哪怕是奔往铁人三项的路上，也要开心的度过，第二个游戏上线，继续前 100 给铜</title>
       <link>https://www.v2ex.com/t/1266151</link>
       <guid>v2ex-1266151</guid>
@@ -35,21 +46,6 @@
 &lt;li&gt;老规矩，前 100 送铜哈&lt;br/&gt;
 &lt;img alt=&quot;img&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/bi0EVco.jpeg&quot;/&gt;&lt;/li&gt;
 &lt;/ul&gt;
-</description>
-    </item>
-    <item>
-      <title>找了三个月的工作，发现不止是互联网寒冬 而是互联网冰河时代</title>
-      <link>https://www.v2ex.com/t/1266173</link>
-      <guid>v2ex-1266173</guid>
-      <pubDate>Mon, 21 Dec 2026 01:41:28 GMT</pubDate>
-      <description>&lt;p&gt;寒冬熬过去还有春天，冰河时代 寒冷是常态，只能进化或者迁移。&lt;/p&gt;
-&lt;p&gt;大专学历这个敲门砖太软了，各种打招呼都是已读不回，&lt;br/&gt;
-三个月共计收到五份面试，&lt;br/&gt;
-有制造行业 想招个开发经验丰富 然后工资给很低 想从新培养的&lt;br/&gt;
-有 面试两批，一批五个人，最后只招两个人的超级无敌大横向对比的公司（七天无薪试岗期，试岗期都没轮到我）&lt;br/&gt;
-也确实有 业务扩张在招人的公司，&lt;br/&gt;
-也有因为年底公司有人离职而招人的公司。&lt;/p&gt;
-&lt;p&gt;面试个人认为 聊的都很好，也都没什么问题，但是一直 0 通过。面试的人实在太多，可能同样对比下来还有更合适的吧，今天刷 boos，智联，能投的岗位少之又少。&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -82,26 +78,6 @@ GX 证券： 万 0.851 免 5 [头部龙头券商，综合费率也很低]&lt;/p&
 &lt;/ol&gt;
 &lt;p&gt;对于实际使用感觉没多大帮助。&lt;/p&gt;
 &lt;p&gt;以上只是我个人感觉。！！！&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>为什么有人觉得 DeepSeek 行？</title>
-      <link>https://www.v2ex.com/t/1266229</link>
-      <guid>v2ex-1266229</guid>
-      <pubDate>Mon, 21 Dec 2026 03:07:15 GMT</pubDate>
-      <description>&lt;p&gt;我用了一下，官方 API，蠢到起飞🛫&lt;/p&gt;
-&lt;p&gt;甚至不如我自己部署的 Qwen4，给它划清边界还是能干活的。&lt;/p&gt;
-&lt;p&gt;DeepSeek 只会瞎编。瞎编后还得花几倍功夫去发现瞎编的地方。&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>Codex 重置之后，GPT-6.3 Astra 被降智了...</title>
-      <link>https://www.v2ex.com/t/1266069</link>
-      <guid>v2ex-1266069</guid>
-      <pubDate>Sun, 20 Dec 2026 08:48:37 GMT</pubDate>
-      <description>&lt;p&gt;知识库截止日期是 24 年 6 月..&lt;/p&gt;
-&lt;p&gt;这是哪个版本的 luna 😂&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;codex 截图&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://pbs.twimg.com/media/HZ-FEE_bAAA7dmd?format=jpg&amp;amp;name=large&quot;/&gt;&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -165,11 +141,45 @@ GX 证券： 万 0.851 免 5 [头部龙头券商，综合费率也很低]&lt;/p&
 </description>
     </item>
     <item>
-      <title>让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？</title>
-      <link>https://www.v2ex.com/t/1266111</link>
-      <guid>v2ex-1266111</guid>
-      <pubDate>Sun, 20 Dec 2026 14:43:04 GMT</pubDate>
-      <description>让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？</description>
+      <title>考研失败了,我该怎么办</title>
+      <link>https://www.v2ex.com/t/1266312</link>
+      <guid>v2ex-1266312</guid>
+      <pubDate>Mon, 21 Dec 2026 06:53:23 GMT</pubDate>
+      <description>&lt;p&gt;老哥们好,本人男 22 岁, 明年 6 月毕业,就读于山东大学威海&lt;/p&gt;
+&lt;p&gt;考研大概率考不上了,信息与计算科学跨考 11408,估分也就在 320 左右,考得上海交通大学浦江国际学院的电子信息专硕&lt;/p&gt;
+&lt;p&gt;调剂的话原本考虑上海科技大学,不过这个分数我感觉悬&lt;/p&gt;
+&lt;p&gt;现在我目前的打算是自己做点教培之类的,之前做过一些数学教培,去过学校门口发传单,做过家教中介.&lt;/p&gt;
+&lt;p&gt;教培的话不过也不是什么好的行业,最多还有 8 年繁荣其(35 年的时候高考人数开始断崖下跌)&lt;/p&gt;
+&lt;p&gt;大二的时候感觉 llm 这些太有前景了,于是就想着跨考之类的,但是失败了估计,也和自己不努力有关吧.&lt;/p&gt;
+&lt;p&gt;也想着出国之类的,比方说去日本读修士?但是感觉日本 IT 行业还不如国内.&lt;/p&gt;
+&lt;p&gt;有什么更好的出路呢, 各位老哥们有什么可以指点一下的吗? 谢谢!🙏&lt;/p&gt;
+&lt;p&gt;从最简单的开始,比如春招的公司之类的推荐?或者其他的什么.&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>2026 年最值得购买的电子产品: OPPO Pad Mini</title>
+      <link>https://www.v2ex.com/t/1266222</link>
+      <guid>v2ex-1266222</guid>
+      <pubDate>Mon, 21 Dec 2026 02:54:13 GMT</pubDate>
+      <description>&lt;p&gt;从 9 月苹果发布 iPhone Duo 以来, 我一直关注 阔折叠和小平板的 设备形态&lt;/p&gt;
+&lt;p&gt;原因很简单,在目前 AI 生产力如此爆炸的时代,我相信越来越多的人和我一样有着强烈的远程 vibecoding 的需求&lt;/p&gt;
+&lt;p&gt;在体验过各种远程工具以及各种 ADE 的移动端之后,我发现两个问题&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;远程工具有一套额外的交互逻辑 (如何在远程工具里使用鼠标和键盘)&lt;/li&gt;
+&lt;li&gt;只能基本满足 web 领域的 vibecoding&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;直到有一天我看到号称 iPad Mini 8 平替的 OPPO Pad Mini&lt;/p&gt;
+&lt;p&gt;不论从颜值,高刷 2.5k OLED 屏幕以及出色的 ColorOS 我认为都完全不输 iPad Mini 8&lt;br/&gt;
+买回来爱不释手玩了很久,但还是没有解决我上面提到的两个问题&lt;/p&gt;
+&lt;p&gt;于是我把 macOS 带到了 OPPO Pad Mini &lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release&quot; rel=&quot;nofollow&quot;&gt;https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;OPPO Pad Mini 原生 macOS 27.3&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/pigydF3.png&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;我希望这两个的搭配组合,能满足我移动生产力的需求&lt;/p&gt;
+&lt;p&gt;为什么不是 iPadOS 搭配 OPPO Pad Mini?&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;因为 iPadOS 目前和 iOS 一样, 都不具备 macOS 生态的生产力, 我觉得 ColorOS 已经足够出色能满足和 iPadOS 一样的娱乐需求&lt;/li&gt;
+&lt;/ul&gt;
+</description>
     </item>
   </channel>
 </rss>
