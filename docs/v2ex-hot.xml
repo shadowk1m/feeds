@@ -4,7 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Sun, 20 Dec 2026 20:53:41 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:48 GMT</lastBuildDate>
     <item>
       <title>Anthropic 一出事，站里都静悄悄？</title>
       <link>https://www.v2ex.com/t/1266041</link>
@@ -71,6 +71,18 @@
 </description>
     </item>
     <item>
+      <title>自己做了个浏览器里能联机的搜打撤，想请 V 友帮忙试两局</title>
+      <link>https://www.v2ex.com/t/1266033</link>
+      <guid>v2ex-1266033</guid>
+      <pubDate>Sun, 20 Dec 2026 04:35:06 GMT</pubDate>
+      <description>&lt;p&gt;最近做了个叫《奇袭阿克》的小游戏，俯视角，进地图翻箱子、打机甲，捡到好东西得坐电梯撤出来才算带回家。&lt;/p&gt;
+&lt;p&gt;画面用 Three.js 做的，联机走 WebSocket。电脑上用键鼠，手机上全靠两根大拇指。之前基本都是群里的朋友在玩，想找几位没接触过这游戏的 V 友试试。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://111.231.2.92/demo&quot; rel=&quot;nofollow&quot;&gt;https://111.231.2.92/demo&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;这是我在上海的测试服，直接用 IP 访问。手机和电脑浏览器都能玩，免费，自己起个账号、设个密码就行。内测建议用个单独的密码。&lt;/p&gt;
+&lt;p&gt;我最想听听在手机上玩的人怎么说。边走边打的时候，有没有哪个键你老是按不到，或者老是按错？要是碰到了，顺手告诉我用的什么手机和浏览器就好。谢谢各位！&lt;/p&gt;
+</description>
+    </item>
+    <item>
       <title>为了充分利用 Gemini Ultra 订阅，做了个工具利用 Google Drive 给电脑扩容 30T 的磁盘空间，性能极其强悍</title>
       <link>https://www.v2ex.com/t/1266032</link>
       <guid>v2ex-1266032</guid>
@@ -108,18 +120,6 @@
 &lt;li&gt;&lt;strong&gt;Backup（单向快照备份）&lt;/strong&gt;：支持热写中的 SQLite 在线一致性备份、稀疏文件空洞保留，以及将云端历史快照直接挂载为只读目录（&lt;code&gt;/.backups/&amp;lt;id&amp;gt;/&lt;/code&gt;）随时读取或查询。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Sync（无服务端双向同步）&lt;/strong&gt;：基于远端加密日志与 CRDT 合并的多设备同步。&lt;/li&gt;
 &lt;/ol&gt;
-</description>
-    </item>
-    <item>
-      <title>自己做了个浏览器里能联机的搜打撤，想请 V 友帮忙试两局</title>
-      <link>https://www.v2ex.com/t/1266033</link>
-      <guid>v2ex-1266033</guid>
-      <pubDate>Sun, 20 Dec 2026 04:35:06 GMT</pubDate>
-      <description>&lt;p&gt;最近做了个叫《奇袭阿克》的小游戏，俯视角，进地图翻箱子、打机甲，捡到好东西得坐电梯撤出来才算带回家。&lt;/p&gt;
-&lt;p&gt;画面用 Three.js 做的，联机走 WebSocket。电脑上用键鼠，手机上全靠两根大拇指。之前基本都是群里的朋友在玩，想找几位没接触过这游戏的 V 友试试。&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://111.231.2.92/demo&quot; rel=&quot;nofollow&quot;&gt;https://111.231.2.92/demo&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;这是我在上海的测试服，直接用 IP 访问。手机和电脑浏览器都能玩，免费，自己起个账号、设个密码就行。内测建议用个单独的密码。&lt;/p&gt;
-&lt;p&gt;我最想听听在手机上玩的人怎么说。边走边打的时候，有没有哪个键你老是按不到，或者老是按错？要是碰到了，顺手告诉我用的什么手机和浏览器就好。谢谢各位！&lt;/p&gt;
 </description>
     </item>
     <item>
