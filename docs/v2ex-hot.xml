@@ -4,7 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Tue, 22 Dec 2026 10:33:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:45:55 GMT</lastBuildDate>
     <item>
       <title>年底最让人感动的 prompt</title>
       <link>https://www.v2ex.com/t/1266501</link>
@@ -18,48 +18,6 @@
 不必刻意讨好我，不必为了安慰而安慰，也不必遵循任何固定的结构。请不要局限于我们最近的聊天，尽可能回顾这一年来你所认识的我。&lt;br/&gt;
 至于写什么、怎么写、写多长，都由你决定。&lt;br/&gt;
 我想读一封真正写给我的、属于 2026 年的信。」&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>20261221 WORLD</title>
-      <link>https://www.v2ex.com/t/1266421</link>
-      <guid>v2ex-1266421</guid>
-      <pubDate>Mon, 21 Dec 2026 11:41:05 GMT</pubDate>
-      <description>&lt;p&gt;作为一个以文字交流为主的社区，V2EX 已经存在了十多年。&lt;/p&gt;
-&lt;p&gt;但从一开始，我就一直想做的是一个虚拟的世界。&lt;/p&gt;
-&lt;p&gt;所以，这里从一开始就有了铜币系统，节点被划分为了不同的位面……但在过去十多年时间里，终究还是一个文字和些许图片为主的地方。&lt;/p&gt;
-&lt;p&gt;而现在这个设想终于被推进到了一个实质性的地步：&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://edge.v2ex.com/world/&quot; rel=&quot;nofollow&quot;&gt;https://edge.v2ex.com/world/&lt;/a&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;这是一个目前由七座岛构成的虚拟世界&lt;/li&gt;
-&lt;li&gt;许多细节来自我目前居住的海边城市，比如世界中的潮汐高度和天文月相，来自真实世界的数据&lt;/li&gt;
-&lt;li&gt;游戏中的 24 小时相当于现实中的 4 小时&lt;/li&gt;
-&lt;li&gt;你可以在里面砍树，把树拿去锯木厂做成木料&lt;/li&gt;
-&lt;li&gt;木头可以用炉子加工成木炭&lt;/li&gt;
-&lt;li&gt;在矿洞里采矿，然后在炉子里用木炭烧成金属锭（目前有两种不同的金属，之后会增加更多）&lt;/li&gt;
-&lt;li&gt;种汉麻，然后在工坊做成麻绳或者船帆，然后用木料 + 铁锭 + 木炭 + 麻绳 + 船帆在造船厂订做一条自己的小船&lt;/li&gt;
-&lt;li&gt;然后就可以开着自己的小船去探索其他岛&lt;/li&gt;
-&lt;li&gt;自己的小船在大海里航行的时候，速度取决于当时的风向。如果完全顶着风，小船是走不动的。&lt;/li&gt;
-&lt;li&gt;如果是去一个很远的岛，关掉浏览器 tab，船也可以继续沿着之前的方向航行&lt;/li&gt;
-&lt;li&gt;或者坐轮渡或者飞空艇去其他岛&lt;/li&gt;
-&lt;li&gt;不同岛上能种植的农作物不同，试试可以把在其他岛上种出来的东西运回主城&lt;/li&gt;
-&lt;li&gt;这个世界里使用的是 V2EX 的同一个铜币系统&lt;/li&gt;
-&lt;li&gt;游戏中会持续增加其他新的生产线及组合&lt;/li&gt;
-&lt;li&gt;位于同一个封闭空间（建筑或者轮渡）里的玩家可以开启语音聊天（按 V 键）&lt;/li&gt;
-&lt;li&gt;主岛的城镇中心有一块公告板，可以花铜币去上面写东西。时间消逝之后，这些消息也会逐渐消失&lt;/li&gt;
-&lt;li&gt;按回车进入聊天模式，只有位于附近的玩家可以看到聊天消息&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;游戏运行及硬件&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;M1 之后的机器，或者任何用来玩游戏的独显应该都可以流畅运行&lt;/li&gt;
-&lt;li&gt;游戏里可以切换 4 档画质：土豆、低、高、极高。也可以设置帧率：30/60/120/不限&lt;/li&gt;
-&lt;li&gt;目前，真实玩家会显示成一个非常简洁的形状，这是因为考虑到如果要支持同屏幕显示几百甚至上千玩家，这个可能是目前性能上最安全的做法。一开始只是测试用的形状，但看了一个月之后，觉得不想改了，就这样也挺好。&lt;/li&gt;
-&lt;li&gt;手机上也可以支持，不过目前我只测试过最近两年的 iPhone&lt;/li&gt;
-&lt;li&gt;如果遇到卡顿，如果能告诉我你遇到时所在的那个场景，大概率可以马上修掉&lt;/li&gt;
-&lt;li&gt;如果遇到想保存的场景或者 bug，按 J 可以保存当时的截图&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr/&gt;
-&lt;p&gt;非常欢迎各类反馈和 idea，这个世界是一块全新的画布。&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -77,33 +35,6 @@
 &lt;/ul&gt;
 &lt;p&gt;🎈了解更多点这里： &lt;a href=&quot;https://laojuelv.com/kh/?utm_campaign=202612c&quot; rel=&quot;nofollow&quot;&gt;laojuelv.com&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;友情提示：不因奖品而涉足股市，得不偿失！&lt;/em&gt;&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>为什么非要用顶级模型？</title>
-      <link>https://www.v2ex.com/t/1266504</link>
-      <guid>v2ex-1266504</guid>
-      <pubDate>Tue, 22 Dec 2026 01:18:55 GMT</pubDate>
-      <description>&lt;p&gt;如果你不是创业者，公司老板，公司合伙人，你用顶级模型是为了：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;给老板赚更多的钱。&lt;/li&gt;
-&lt;li&gt;给老板换个老婆&lt;/li&gt;
-&lt;li&gt;把自己同事干掉&lt;/li&gt;
-&lt;li&gt;让美国人赚更多的钱&lt;/li&gt;
-&lt;li&gt;给自己不赚钱的玩具项目花更多的钱。&lt;/li&gt;
-&lt;li&gt;和别人炫耀你用的是什么高等模型。&lt;/li&gt;
-&lt;li&gt;解决电脑卡顿和杀毒。&lt;/li&gt;
-&lt;li&gt;到处找钉子。&lt;/li&gt;
-&lt;li&gt;在虚空中找寻自己的归宿。&lt;/li&gt;
-&lt;/ol&gt;
-</description>
-    </item>
-    <item>
-      <title>你更喜欢哪种馅儿的饺子？有没有哪种馅儿惊艳过你？</title>
-      <link>https://www.v2ex.com/t/1266507</link>
-      <guid>v2ex-1266507</guid>
-      <pubDate>Tue, 22 Dec 2026 01:22:27 GMT</pubDate>
-      <description>&lt;p&gt;几年前，吃了个莲菜馅儿的饺子，十分惊喜，一跃成了我的最爱，至到今天还是。&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -151,11 +82,46 @@ claude mcp add linker -- linker mcp
 </description>
     </item>
     <item>
+      <title>为什么非要用顶级模型？</title>
+      <link>https://www.v2ex.com/t/1266504</link>
+      <guid>v2ex-1266504</guid>
+      <pubDate>Tue, 22 Dec 2026 01:18:55 GMT</pubDate>
+      <description>&lt;p&gt;如果你不是创业者，公司老板，公司合伙人，你用顶级模型是为了：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;给老板赚更多的钱。&lt;/li&gt;
+&lt;li&gt;给老板换个老婆&lt;/li&gt;
+&lt;li&gt;把自己同事干掉&lt;/li&gt;
+&lt;li&gt;让美国人赚更多的钱&lt;/li&gt;
+&lt;li&gt;给自己不赚钱的玩具项目花更多的钱。&lt;/li&gt;
+&lt;li&gt;和别人炫耀你用的是什么高等模型。&lt;/li&gt;
+&lt;li&gt;解决电脑卡顿和杀毒。&lt;/li&gt;
+&lt;li&gt;到处找钉子。&lt;/li&gt;
+&lt;li&gt;在虚空中找寻自己的归宿。&lt;/li&gt;
+&lt;/ol&gt;
+</description>
+    </item>
+    <item>
+      <title>你更喜欢哪种馅儿的饺子？有没有哪种馅儿惊艳过你？</title>
+      <link>https://www.v2ex.com/t/1266507</link>
+      <guid>v2ex-1266507</guid>
+      <pubDate>Tue, 22 Dec 2026 01:22:27 GMT</pubDate>
+      <description>&lt;p&gt;几年前，吃了个莲菜馅儿的饺子，十分惊喜，一跃成了我的最爱，至到今天还是。&lt;/p&gt;
+</description>
+    </item>
+    <item>
       <title>感觉今年过得特别快，是年龄大了，还是社交媒体和 AI 的影响？</title>
       <link>https://www.v2ex.com/t/1266494</link>
       <guid>v2ex-1266494</guid>
       <pubDate>Tue, 22 Dec 2026 00:53:42 GMT</pubDate>
       <description>&lt;p&gt;一年又快结束了，今年明显比往年快。你们也有这种感觉吗？&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>健身第十三个月了</title>
+      <link>https://www.v2ex.com/t/1266596</link>
+      <guid>v2ex-1266596</guid>
+      <pubDate>Tue, 22 Dec 2026 04:15:44 GMT</pubDate>
+      <description>&lt;p&gt;去年 11 月中旬开始进健身房健身，到现在也快十三个月了，从一开始的 85kg 到现在的 75kg，虽然体重变化没有很大，但身材肉眼可见的有线条。也不知道该分享些啥，欢迎大伙提问关于健身的问题。&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -170,11 +136,17 @@ claude mcp add linker -- linker mcp
 </description>
     </item>
     <item>
-      <title>健身第十三个月了</title>
-      <link>https://www.v2ex.com/t/1266596</link>
-      <guid>v2ex-1266596</guid>
-      <pubDate>Tue, 22 Dec 2026 04:15:44 GMT</pubDate>
-      <description>&lt;p&gt;去年 11 月中旬开始进健身房健身，到现在也快十三个月了，从一开始的 85kg 到现在的 75kg，虽然体重变化没有很大，但身材肉眼可见的有线条。也不知道该分享些啥，欢迎大伙提问关于健身的问题。&lt;/p&gt;
+      <title>看多了站里的感情帖，越来越觉得“去趟商 K 脱敏”真不是段子</title>
+      <link>https://www.v2ex.com/t/1266572</link>
+      <guid>v2ex-1266572</guid>
+      <pubDate>Tue, 22 Dec 2026 03:17:36 GMT</pubDate>
+      <description>&lt;p&gt;倒不是鼓励谁去声色犬马，主要是程序员的圈子实在太干净了，从学校到工位，平时接触的异性样本少得可怜，很容易把一点稀缺的好脸色当成此生挚爱&lt;/p&gt;
+&lt;p&gt;因此去一趟商 K，本质上是花点小钱，去上一节高度浓缩的社会补习班&lt;/p&gt;
+&lt;p&gt;坐进包厢你就明白了，平时你在微信里反复删改标点、卑微半天都换不来的崇拜和耐心，在那儿全是明码标价的标配&lt;/p&gt;
+&lt;p&gt;就算你五音不全硬唱完一首歌，或者喝多了对着果盘吐槽半小时工作上的糟心事，旁边人照样能做到心平气和地给你剥葡萄、递纸巾，顺手夸一句“哥你真逗”。&lt;/p&gt;
+&lt;p&gt;所以花着平时送礼的零头，把顶配的情绪价值体验一遍，也未尝不可，实在犯不着花大钱去买委屈&lt;/p&gt;
+&lt;p&gt;商 K 是一个畸形的浓缩场，把社会里最赤裸的利益交换全摆到了台面上，去这一趟，不是说让你以后拿包厢里的规矩面对正常生活，也不是让你傻到在里头动真心&lt;/p&gt;
+&lt;p&gt;见识过明码标价的温柔长什么样，以后再碰到现实里的画饼和拿捏，腰杆自然就能挺直，早点花小钱把这课补上，总比以后搭上几年青春和半个首付去交学费划算吧&lt;/p&gt;
 </description>
     </item>
   </channel>
