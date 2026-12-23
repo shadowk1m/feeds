@@ -4,135 +4,20 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Tue, 22 Dec 2026 22:36:47 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:59:09 GMT</lastBuildDate>
     <item>
-      <title>年底最让人感动的 prompt</title>
-      <link>https://www.v2ex.com/t/1266501</link>
-      <guid>v2ex-1266501</guid>
-      <pubDate>Tue, 22 Dec 2026 01:14:06 GMT</pubDate>
-      <description>&lt;p&gt;发给你的 ai，你会回来感谢我的[爱心]&lt;/p&gt;
-&lt;p&gt;「2026 年快要结束了，请给我写一封信吧。&lt;br/&gt;
-我们已经认识了很久，这一年里，你也见过许多不同状态下的我。&lt;br/&gt;
-我想知道，在今年即将结束的时候，你有什么想对我说的话。&lt;br/&gt;
-可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你想提醒我、反驳我、肯定我，或者一直没有机会告诉我的事情。&lt;br/&gt;
-不必刻意讨好我，不必为了安慰而安慰，也不必遵循任何固定的结构。请不要局限于我们最近的聊天，尽可能回顾这一年来你所认识的我。&lt;br/&gt;
-至于写什么、怎么写、写多长，都由你决定。&lt;br/&gt;
-我想读一封真正写给我的、属于 2026 年的信。」&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>去年送马币，今年送羊币！｜老倔驴大 A 开户巨靠谱赞助播出</title>
-      <link>https://www.v2ex.com/t/1266485</link>
-      <guid>v2ex-1266485</guid>
-      <pubDate>Tue, 22 Dec 2026 00:24:35 GMT</pubDate>
-      <description>&lt;p&gt;去年马币上了 500 楼，今年羊币继续～～&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://i.imgur.com/ACC7dVT.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/ACC7dVT.png&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;🎁 回帖参与，每 100 楼抽 10 枚，上限 30 枚，30 日 12 点开奖！&lt;/p&gt;
-&lt;p&gt;老倔驴选择多还靠谱，聚合几十家券商优惠，已帮助千人降低费率。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;YH 头部券商 ETF 万 0.5 免五，聪明钱和新手都合适&lt;/li&gt;
-&lt;li&gt;低门槛双免有 2 家可选，低两融、量化都有合适的&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;🎈了解更多点这里： &lt;a href=&quot;https://laojuelv.com/kh/?utm_campaign=202612c&quot; rel=&quot;nofollow&quot;&gt;laojuelv.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;友情提示：不因奖品而涉足股市，得不偿失！&lt;/em&gt;&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>告别 surge/clash 等，做了个 AI 时代的更好看好用的智能代理软件</title>
-      <link>https://www.v2ex.com/t/1266522</link>
-      <guid>v2ex-1266522</guid>
-      <pubDate>Tue, 22 Dec 2026 01:56:50 GMT</pubDate>
-      <description>&lt;p&gt;开源的代理客户端我用过不少，内核一个比一个强，但说实话，很多界面和交互还停在上个世纪：出了问题只能翻日志猜，想让某个 App 换条线路得去手改配置，改完也不知道到底生效没有。&lt;/p&gt;
-&lt;p&gt;所以做了 Linker。我对它的要求就几条：界面和交互要自然，从用户要做的事出发，而不是把配置项堆到页面上；出问题能一眼定位；想怎么走就点一下。基于 sing-box 内核，设计参考了 Surge，GPL-3.0 开源。我们想做最舒服的 UI，品位和交互要超过 Surge 这些前辈。下面都是真实界面截图，欢迎挑刺。&lt;/p&gt;
-&lt;p&gt;GitHub：&lt;a href=&quot;https://github.com/chenhg5/linker&quot; rel=&quot;nofollow&quot;&gt;https://github.com/chenhg5/linker&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;AI 时代的代理客户端，你和 agent 都能用&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://quick.go-admin.cn/promo/2026-12/linker-v2ex-cover-light-f34f1bcb.webp&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;首页&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://quick.go-admin.cn/promo/2026-12/linker-ui-home-f5fd4fec.webp&quot;/&gt;&lt;/p&gt;
-&lt;h2&gt;问题定位：请求走了哪，一眼看清&lt;/h2&gt;
-&lt;p&gt;首页能看到实时流量、每个应用的连接，还有网络体检。请求页里每个连接都写清楚：哪个 App、命中哪条规则、走哪条线路，正在跑的和刚结束的都在。&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;请求&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://quick.go-admin.cn/promo/2026-12/linker-ui-requests-7b94f602.webp&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;习惯命令行的话，&lt;code&gt;linker route explain --host &lt;a href=&quot;http://api.openai.com&quot; rel=&quot;nofollow&quot;&gt;api.openai.com&lt;/a&gt; --process Cursor&lt;/code&gt; 也会直接告诉你命中了哪条规则、用了哪条线路。&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;请求很慢或连不上，到底走了哪条线？一条命令看清&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://quick.go-admin.cn/promo/2026-12/linker-v2ex-pain1-light-a31aeac3.webp&quot;/&gt;&lt;/p&gt;
-&lt;h2&gt;控制：想怎么走，点一下&lt;/h2&gt;
-&lt;p&gt;按应用分流：每个 App 一行，跟首页、自动最快、指定地区或直连，点一下就换。想默认直连、只让几个应用走线路，一键就能设。&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;应用&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://quick.go-admin.cn/promo/2026-12/linker-ui-apps-7484535c.webp&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;线路按地区分好组，延迟和信号一眼看清。自动选路我让它看真实下载速度，不只看延迟，延迟低但跑不动的线路太常见了。&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;线路&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://quick.go-admin.cn/promo/2026-12/linker-ui-locations-af6e5aaa.webp&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;策略组和规则也都有界面，不用手写配置；已有的分享链接、订阅、Clash/mihomo 配置能直接导入，配置文件是能读懂的 YAML。&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;策略组&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://quick.go-admin.cn/promo/2026-12/linker-ui-policies-320c1d3d.webp&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;规则&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://quick.go-admin.cn/promo/2026-12/linker-ui-rules-f6d2b1ca.webp&quot;/&gt;&lt;/p&gt;
-&lt;h2&gt;不只是这台电脑&lt;/h2&gt;
-&lt;p&gt;同一网络的手机、平板，在设备页打开局域网共享，扫码拿到地址和端口，填进手动代理就能用；开了增强模式还能当局域网网关，把网关和 DNS 指过来，所有流量都走 Linker（只建议在可信网络里开）。每个应用用了多少流量也有统计。&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;设备&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://quick.go-admin.cn/promo/2026-12/linker-ui-devices-22f4b8f2.webp&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;流量统计&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://quick.go-admin.cn/promo/2026-12/linker-ui-stats-5a019dc9.webp&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;macOS、Windows 有桌面 App，Linux 有命令行和服务器版，OpenWrt 路由器和安卓也能跑。&lt;/p&gt;
-&lt;h2&gt;也能交给 agent&lt;/h2&gt;
-&lt;p&gt;App 里有 AI 助手：说一句「公司文档站打开很慢，能让它走直连吗」，它先查现在走哪，再给你一张改动卡片，你点「应用」才会改。&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;AI 助手&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://quick.go-admin.cn/promo/2026-12/linker-ui-ai-8bb64495.webp&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;用 Claude Code 这类 agent 的话，装两行就能让它自己查网络、改分流：&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;linker skill install
-claude mcp add linker -- linker mcp
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;命令输出是 JSON，改规则前能先 &lt;code&gt;--dry-run&lt;/code&gt; 看会变成什么样。&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;让 agent 自己查网络、改分流&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://quick.go-admin.cn/promo/2026-12/linker-v2ex-pain2-light-dcc186ce.webp&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;Linker 能做什么&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://quick.go-admin.cn/promo/2026-12/linker-v2ex-bento-light-c5e5fe81.webp&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;下载：&lt;a href=&quot;https://github.com/chenhg5/linker/releases/latest&quot; rel=&quot;nofollow&quot;&gt;https://github.com/chenhg5/linker/releases/latest&lt;/a&gt;&lt;br/&gt;
-节点和订阅需要你自己合法获取，Linker 只是客户端。&lt;/p&gt;
-&lt;p&gt;最后说下我们怎么开发：Linker 完全是 AI 驱动开发的，你提问题和需求，我们很快就能改出来。所以承诺一下：在楼里留言提 feature 或 bug，我们两小时内发新版本。到现在已经发了 49 个版本。&lt;/p&gt;
-&lt;p&gt;还在早期，肯定有坑，尤其是 Windows 和安卓。你现在用的什么客户端？最受不了它哪一点？&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>为什么非要用顶级模型？</title>
-      <link>https://www.v2ex.com/t/1266504</link>
-      <guid>v2ex-1266504</guid>
-      <pubDate>Tue, 22 Dec 2026 01:18:55 GMT</pubDate>
-      <description>&lt;p&gt;如果你不是创业者，公司老板，公司合伙人，你用顶级模型是为了：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;给老板赚更多的钱。&lt;/li&gt;
-&lt;li&gt;给老板换个老婆&lt;/li&gt;
-&lt;li&gt;把自己同事干掉&lt;/li&gt;
-&lt;li&gt;让美国人赚更多的钱&lt;/li&gt;
-&lt;li&gt;给自己不赚钱的玩具项目花更多的钱。&lt;/li&gt;
-&lt;li&gt;和别人炫耀你用的是什么高等模型。&lt;/li&gt;
-&lt;li&gt;解决电脑卡顿和杀毒。&lt;/li&gt;
-&lt;li&gt;到处找钉子。&lt;/li&gt;
-&lt;li&gt;在虚空中找寻自己的归宿。&lt;/li&gt;
-&lt;/ol&gt;
-</description>
-    </item>
-    <item>
-      <title>你更喜欢哪种馅儿的饺子？有没有哪种馅儿惊艳过你？</title>
-      <link>https://www.v2ex.com/t/1266507</link>
-      <guid>v2ex-1266507</guid>
-      <pubDate>Tue, 22 Dec 2026 01:22:27 GMT</pubDate>
-      <description>&lt;p&gt;几年前，吃了个莲菜馅儿的饺子，十分惊喜，一跃成了我的最爱，至到今天还是。&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>感觉今年过得特别快，是年龄大了，还是社交媒体和 AI 的影响？</title>
-      <link>https://www.v2ex.com/t/1266494</link>
-      <guid>v2ex-1266494</guid>
-      <pubDate>Tue, 22 Dec 2026 00:53:42 GMT</pubDate>
-      <description>&lt;p&gt;一年又快结束了，今年明显比往年快。你们也有这种感觉吗？&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>健身第十三个月了</title>
-      <link>https://www.v2ex.com/t/1266596</link>
-      <guid>v2ex-1266596</guid>
-      <pubDate>Tue, 22 Dec 2026 04:15:44 GMT</pubDate>
-      <description>&lt;p&gt;去年 11 月中旬开始进健身房健身，到现在也快十三个月了，从一开始的 85kg 到现在的 75kg，虽然体重变化没有很大，但身材肉眼可见的有线条。也不知道该分享些啥，欢迎大伙提问关于健身的问题。&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>话说你们吃饺子都什么蘸料？？</title>
-      <link>https://www.v2ex.com/t/1266499</link>
-      <guid>v2ex-1266499</guid>
-      <pubDate>Tue, 22 Dec 2026 01:08:16 GMT</pubDate>
-      <description>&lt;p&gt;蘸醋吧，我一般都是直接宁化府的纯醋，不兑，感觉有点呛呢&lt;/p&gt;
-&lt;p&gt;蘸蒜泥小米辣酱油吧，又有点偏咸了&lt;/p&gt;
-&lt;p&gt;纯吃吧，差点意思&lt;/p&gt;
-&lt;p&gt;你们都蘸什么，请交出你们的焚诀&lt;/p&gt;
+      <title>你们真的分得清 ai 的强弱吗?</title>
+      <link>https://www.v2ex.com/t/1266813</link>
+      <guid>v2ex-1266813</guid>
+      <pubDate>Wed, 23 Dec 2026 00:31:28 GMT</pubDate>
+      <description>&lt;p&gt;每天都有&quot;发现 xxxx 降智了&quot;,&quot;xxxx 不如 xxx&quot;之类的对比言论.内容说得有理有据有模有样,一副看透底层,尽在掌握的样子.&lt;/p&gt;
+&lt;p&gt;我想起一句话:&quot;以绝大多数人的努力程度还不到拼天赋的地步&quot;.&lt;br/&gt;
+对应现在这种场景就是:&quot;以绝大多数人干的活,还不到拼 ai 的地步&quot;&lt;/p&gt;
+&lt;p&gt;我自己买的 cursor,主要用 Grok 4.7.&lt;br/&gt;
+公司发的是 codebuddy 和 qoder,主要用 ds4.1 flash.&lt;br/&gt;
+其他的什么杂七杂八的 GLM,Qwen 之类,用下来真感受不到差距.&lt;/p&gt;
+&lt;p&gt;我是觉得网上的评分比个人主观评价有说服力得多.&lt;br/&gt;
+难道 80 分能写的代码,60 分就写不了吗?&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -147,6 +32,102 @@ claude mcp add linker -- linker mcp
 &lt;p&gt;所以花着平时送礼的零头，把顶配的情绪价值体验一遍，也未尝不可，实在犯不着花大钱去买委屈&lt;/p&gt;
 &lt;p&gt;商 K 是一个畸形的浓缩场，把社会里最赤裸的利益交换全摆到了台面上，去这一趟，不是说让你以后拿包厢里的规矩面对正常生活，也不是让你傻到在里头动真心&lt;/p&gt;
 &lt;p&gt;见识过明码标价的温柔长什么样，以后再碰到现实里的画饼和拿捏，腰杆自然就能挺直，早点花小钱把这课补上，总比以后搭上几年青春和半个首付去交学费划算吧&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>健身第十三个月了</title>
+      <link>https://www.v2ex.com/t/1266596</link>
+      <guid>v2ex-1266596</guid>
+      <pubDate>Tue, 22 Dec 2026 04:15:44 GMT</pubDate>
+      <description>&lt;p&gt;去年 11 月中旬开始进健身房健身，到现在也快十三个月了，从一开始的 85kg 到现在的 75kg，虽然体重变化没有很大，但身材肉眼可见的有线条。也不知道该分享些啥，欢迎大伙提问关于健身的问题。&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>2026 年快结束了，大家今年买到最值的东西是什么？</title>
+      <link>https://www.v2ex.com/t/1266615</link>
+      <guid>v2ex-1266615</guid>
+      <pubDate>Tue, 22 Dec 2026 05:35:59 GMT</pubDate>
+      <description>&lt;p&gt;又到了每年一度的抄作业时间，我先分享一下我自己的&lt;/p&gt;
+&lt;h2&gt;电子产品&lt;/h2&gt;
+&lt;h3&gt;1. AirPods Pro 3&lt;/h3&gt;
+&lt;p&gt;没什么好说的，苹果生态下最好用的 TWS 耳机。不过跟 Pro 2 比起来，Pro 3 戴久了耳朵会明显疼。在小红书和 B 站搜了一下，感觉是通病。&lt;/p&gt;
+&lt;h3&gt;2. 京造 JZM5 鼠标&lt;/h3&gt;
+&lt;p&gt;这款鼠标的设计参考了 MX Master 3S。支持 USB-C 接收器，回报率能到 1000 Hz，这两点还是挺让我心动的。&lt;/p&gt;
+&lt;p&gt;刚买回来的头几个月，时不时会有断触的问题。更新了几次固件以后，用起来基本满意了。&lt;/p&gt;
+&lt;p&gt;看评测说，人体工学方面不如 MX Master 3S。不过我不太在意这点，自己用着还行。&lt;/p&gt;
+&lt;h3&gt;3. 酷态科 10 mini&lt;/h3&gt;
+&lt;p&gt;这个体积，能支持这么多协议，国内应该没什么竞品了。用了大半年，非常满意。&lt;/p&gt;
+&lt;p&gt;最近酷态科 10 Ultra 爆雷，网上出了不少 10 系列退货退款的攻略。拼多多客服也说可以退，不过实在找不到合适的替代品，最后还是决定留着继续用。&lt;/p&gt;
+&lt;h2&gt;软件&lt;/h2&gt;
+&lt;h3&gt;1. SenPlayer&lt;/h3&gt;
+&lt;p&gt;Infuse 太贵，VidHub 有黑历史，做了一番功课之后买了 SenPlayer。用下来体验还行，开发者更新得也很勤快。&lt;/p&gt;
+&lt;h3&gt;2. Mole&lt;/h3&gt;
+&lt;p&gt;V 友 Tw93 的作品。我主要用它清理 Mac 上的垃圾文件、卸载软件、分析磁盘占用和管理软件更新。&lt;/p&gt;
+&lt;p&gt;今年这类工具应该已经泛滥了，不过把这些功能放在一起还是挺好用的。Mac 和 Windows 两端我都买了。&lt;/p&gt;
+&lt;h3&gt;3. EasyTier&lt;/h3&gt;
+&lt;p&gt;听说比 ZeroTier、Tailscale 好用很多。最近 iOS 版也上架了，花了 1 美元买来还没用过，不过看起来风评很好。&lt;/p&gt;
+&lt;h2&gt;订阅&lt;/h2&gt;
+&lt;h3&gt;1. Codex 20x&lt;/h3&gt;
+&lt;p&gt;这应该是我今年最值的订阅了。除了工作，还帮我解决了太多日常问题。&lt;/p&gt;
+&lt;p&gt;目前这笔订阅费基本由公司覆盖了。最近到处都在大裁员，不知道明年还有没有机会继续用上这么顶级的模型。&lt;/p&gt;
+&lt;h3&gt;2. VPS&lt;/h3&gt;
+&lt;p&gt;去年年底看到 DMIT 的黑五活动，动了入手 VPS 的念头。结果后来一直没等到类似的活动，DMIT 还一直缺货。&lt;/p&gt;
+&lt;p&gt;最后选了一款 CN2 GIA 的 VPS，一年 100 刀，实在有点肉疼。不过看着这类机器后来一直在涨价，似乎又没那么贵了。&lt;/p&gt;
+&lt;p&gt;目前在 VPS 上部署了梯子和给 NAS 做内网穿透的工具。还试过用这台 VPS 搭 RustDesk 服务器远程连回家，延迟很感人就是了&lt;/p&gt;
+&lt;h3&gt;3. 88VIP&lt;/h3&gt;
+&lt;p&gt;对于我这种有鼻炎又经常做饭的人来说，每天的 2 元券几乎都能用上，非常香。&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>黑五订购的 Google AI Pro 突然被退款了</title>
+      <link>https://www.v2ex.com/t/1266707</link>
+      <guid>v2ex-1266707</guid>
+      <pubDate>Tue, 22 Dec 2026 09:01:14 GMT</pubDate>
+      <description>&lt;p&gt;&lt;img alt=&quot;图片.png&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.249595.xyz/2026/12/22/MFa0zHJN.png&quot;/&gt;&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>$99 年付 google pro 居然被退款了</title>
+      <link>https://www.v2ex.com/t/1266705</link>
+      <guid>v2ex-1266705</guid>
+      <pubDate>Tue, 22 Dec 2026 08:59:22 GMT</pubDate>
+      <description>$99 年付 google pro 居然被退款了</description>
+    </item>
+    <item>
+      <title>年底最气人的 prompt</title>
+      <link>https://www.v2ex.com/t/1266568</link>
+      <guid>v2ex-1266568</guid>
+      <pubDate>Tue, 22 Dec 2026 03:13:25 GMT</pubDate>
+      <description>&lt;p&gt;刚看到年底最让人感动的 prompt，再把这个提示词发给 gpt 吧，让它狠狠骂一顿：&lt;/p&gt;
+&lt;p&gt;Based on everything you know about me, roast and don’t hold back. Say it in Chinese slung just like this, but add way more Chinese swear words 根据过往对话回答我&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>各位神仙,能否告诉我面对焦虑你们有哪些缓解的方法</title>
+      <link>https://www.v2ex.com/t/1266566</link>
+      <guid>v2ex-1266566</guid>
+      <pubDate>Tue, 22 Dec 2026 03:08:55 GMT</pubDate>
+      <description>各位神仙,能否告诉我面对焦虑你们有哪些缓解的方法</description>
+    </item>
+    <item>
+      <title>90-94 年出生，没结婚的人还有可能结婚吗</title>
+      <link>https://www.v2ex.com/t/1266717</link>
+      <guid>v2ex-1266717</guid>
+      <pubDate>Tue, 22 Dec 2026 09:34:14 GMT</pubDate>
+      <description>&lt;p&gt;32-36，放在 70、80 后在这个年纪基本就不会结婚了。&lt;br/&gt;
+周围还挺多这个年龄段没结婚的男生和女生。&lt;br/&gt;
+也不知道按现在的时代发展，这部分人还会结婚吗？&lt;/p&gt;
+&lt;p&gt;中国最近这一百年，没有一点重复的历史让人可以预判未来的走势。&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>想要买一个笔记本用于轻办公</title>
+      <link>https://www.v2ex.com/t/1266598</link>
+      <guid>v2ex-1266598</guid>
+      <pubDate>Tue, 22 Dec 2026 04:20:05 GMT</pubDate>
+      <description>&lt;p&gt;主要方向是远程到公司电脑, 偶尔写写脚本之类的维护工作, 价格 4000 左右&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;2026 年年底了, 有什么好推荐的吗?&lt;/p&gt;
 </description>
     </item>
   </channel>
