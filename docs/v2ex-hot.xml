@@ -4,22 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Wed, 23 Dec 2026 21:43:07 GMT</lastBuildDate>
-    <item>
-      <title>你们真的分得清 ai 的强弱吗?</title>
-      <link>https://www.v2ex.com/t/1266813</link>
-      <guid>v2ex-1266813</guid>
-      <pubDate>Wed, 23 Dec 2026 00:31:28 GMT</pubDate>
-      <description>&lt;p&gt;每天都有&quot;发现 xxxx 降智了&quot;,&quot;xxxx 不如 xxx&quot;之类的对比言论.内容说得有理有据有模有样,一副看透底层,尽在掌握的样子.&lt;/p&gt;
-&lt;p&gt;我想起一句话:&quot;以绝大多数人的努力程度还不到拼天赋的地步&quot;.&lt;br/&gt;
-对应现在这种场景就是:&quot;以绝大多数人干的活,还不到拼 ai 的地步&quot;&lt;/p&gt;
-&lt;p&gt;我自己买的 cursor,主要用 Grok 4.7.&lt;br/&gt;
-公司发的是 codebuddy 和 qoder,主要用 ds4.1 flash.&lt;br/&gt;
-其他的什么杂七杂八的 GLM,Qwen 之类,用下来真感受不到差距.&lt;/p&gt;
-&lt;p&gt;我是觉得网上的评分比个人主观评价有说服力得多.&lt;br/&gt;
-难道 80 分能写的代码,60 分就写不了吗?&lt;/p&gt;
-</description>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 02:01:03 GMT</lastBuildDate>
     <item>
       <title>两个月前还在劝大家别换车，昨天老婆给我换了辆 SU7</title>
       <link>https://www.v2ex.com/t/1266945</link>
@@ -152,6 +137,43 @@
       <guid>v2ex-1266890</guid>
       <pubDate>Wed, 23 Dec 2026 03:13:07 GMT</pubDate>
       <description>&lt;p&gt;一面线上都聊得很好，这家工资也给的 3 到 4w 然后 14 薪，然后到了发现公司确实很大肉眼可见的很可以，然后就是先填登记表，我简历写的吉林大学四年本科，实际是自考，填写的时候我如实勾选了自考，然后 hr 看了后说和简历不一样，写在脸上的无奈说可能不太行我就知道了寒暄下准备走，她说等下她又去办公室了找人聊了下，等了会出来了意料之中就是不行，她也说确实进人比较严，然后态度很友好的把我送到电梯最后也说不好意思，然后就走了，接下来估计又是不知道多久的面试沉寂状态，还能怎么样，继续慢慢找吧，过去这么多年，因为学历非统招已经错过了很多好工作和高薪工作了，前面都过了，最后 hr 面问学历不是统招直接就不行了，已经习惯了无感了，又想念大连的机会了毕竟坦诚和 hr 都聊了也说没问题&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>我给 Mac 触控板加了个「手机小白条」，自定义手势丰富，还不跟系统冲突（抽 20 个终身码）</title>
+      <link>https://www.v2ex.com/t/1266849</link>
+      <guid>v2ex-1266849</guid>
+      <pubDate>Wed, 23 Dec 2026 02:12:21 GMT</pubDate>
+      <description>&lt;p&gt;用惯了手机底边那根小白条，一划就能切应用、看多任务。换回 MacBook 看着那么大一块触控板，最下面一窄条平时基本闲着，想多加几个手势又得掰扯四指五指，甚至还得关掉系统自带手势，快捷键配多了更是记不住。&lt;/p&gt;
+&lt;p&gt;索性在自己写的 Mac 工具 Windflick 里加了个「锚点」功能——&lt;strong&gt;直接把触控板最底边划出来，当成 Mac 的手机小白条，完全不用关闭系统自带手势&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;大拇指一搭上去，整块触控板和键盘就多了一层快捷操作：&lt;/p&gt;
+&lt;h3&gt;1. 像手机一样，底边单指直接划&lt;/h3&gt;
+&lt;p&gt;一根手指落在触控板最底边就能上下左右划、点按或轻按。我现在左右划切上一个 / 下一个窗口，往上一推拉出全局窗口历史（悬停就能看实时预览），单手就能切来切去。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;底边锚点滑动切窗口与历史&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://windflick.com/media/anchor-swipe-zh.gif&quot;/&gt;&lt;/p&gt;
+&lt;h3&gt;2. 当成触控板上的额外修饰键，按住底边 + 键盘单键&lt;/h3&gt;
+&lt;p&gt;打字时大拇指顺手往底边一搭，另一只手直接按单个键就能触发动作——比如按 F 开终端、A / D 切桌面，或者按空格直接发 ⇧⌘5 呼出系统截屏工具，&lt;strong&gt;不会往正在打字的窗口里输入字符&lt;/strong&gt;，松开拇指键盘立刻恢复正常。配合「发送快捷键」动作，还能把各种别扭的多键组合直接映射成单键触发，不用再费劲按不顺手的组合键了。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;按住锚点配合键盘单键&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://windflick.com/media/anchor-key-zh.gif&quot;/&gt;&lt;/p&gt;
+&lt;h3&gt;3. 拇指按着底边，剩下整块触控板都是新槽位&lt;/h3&gt;
+&lt;p&gt;按住底边后，其他手指在剩余区域可以各自绑定一套手势，&lt;strong&gt;和系统原本的三指、四指互不打架&lt;/strong&gt;。比如下图：单指八个方向随便划就能开应用，双指划两笔把窗口左右分屏；喜欢可视化选单也可以换成轮盘或网格。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;按住锚点单指开应用与二指笔画分屏&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://windflick.com/media/anchor-stroke-zh.gif&quot;/&gt;&lt;/p&gt;
+&lt;h3&gt;4. 背后能绑的动作也很全&lt;/h3&gt;
+&lt;p&gt;不只用来开应用，应用和窗口管理这块做得很细——各种分屏布局、跨屏移动、切空间、全局窗口历史，还有能把多组窗口的布局结构保存记忆下来的「窗口容器」。日常的剪贴板历史、截图标注录屏、系统控制、文本输入，甚至 JS / Shell 脚本和动作串联也都内置了。&lt;/p&gt;
+&lt;h3&gt;会不会误触？&lt;/h3&gt;
+&lt;p&gt;默认只在触控板最下沿占 4% 的高度（位置宽窄都能改），正常移光标滑过底边不会触发，&lt;strong&gt;只有手指第一下直接落进这条窄边才生效&lt;/strong&gt;，也不用重压。&lt;/p&gt;
+&lt;p&gt;按住后系统原指针会直接隐藏，原地留一个小圆点做标记，随便划手势、按单键，鼠标都不会满屏乱跑误点窗口，松手就回到原位。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;ul&gt;
+&lt;li&gt;官网与在线演示：&lt;a href=&quot;https://windflick.com/zh-cn/&quot; rel=&quot;nofollow&quot;&gt;https://windflick.com/zh-cn/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;下载试用：&lt;a href=&quot;https://windflick.com/zh-cn/download/&quot; rel=&quot;nofollow&quot;&gt;https://windflick.com/zh-cn/download/&lt;/a&gt; （14 天免费试用，不用注册）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;几点说明&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;纯本地运行，激活后可离线用；因为要读单指触控板坐标，用了苹果未公开接口所以没法上 App Store，官网提供公证安装包&lt;/li&gt;
+&lt;li&gt;仅支持 Apple 芯片 + macOS 15.5 以上；手势主要在 MacBook 内置触控板上验证，外接妙控板已经做了适配理论上支持，但我手头暂时没有设备实测（主力用妙控板的朋友欢迎下载试一下，有问题回帖告诉我）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;抽 20 个终身码&lt;/h3&gt;
+&lt;p&gt;回帖即可参与，不用留邮箱（顺手聊聊你平时最常用的触控板手势也行）。截止时间 &lt;strong&gt;2026 年 12 月 25 日 12:00（周五）&lt;/strong&gt;，送出 20 个单机终身更新激活码（绑定首次激活的那台 Mac，终身免费更新）。&lt;/p&gt;
+&lt;p&gt;截止后在 1 到楼层总数之间随机抽 20 个楼层（抽到本人或重复就重抽，有效参与不足 20 人则人人有份）。开奖时我会在附言里 @&lt;a href=&quot;/member/中奖的朋友&quot;&gt;中奖的朋友&lt;/a&gt;，收到「V2EX → 提醒系统」通知后，把带用户名和消息内容的通知截图发到 support@windflick.com，标题写「V 站抽奖」，看到就回码。欢迎下载试玩，有毛病直接拍砖。&lt;/p&gt;
 </description>
     </item>
   </channel>
