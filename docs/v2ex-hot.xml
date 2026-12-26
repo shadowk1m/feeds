@@ -4,15 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Fri, 25 Dec 2026 21:23:50 GMT</lastBuildDate>
-    <item>
-      <title>人一定要结婚吗？</title>
-      <link>https://www.v2ex.com/t/1267444</link>
-      <guid>v2ex-1267444</guid>
-      <pubDate>Fri, 25 Dec 2026 00:58:44 GMT</pubDate>
-      <description>&lt;p&gt;与未婚妻（已给彩礼已办酒席的未婚妻）吵架了，起因是看到帖子也让 AI 骂了骂我，觉得挺好玩的，就给她说了一下。然后就开始批斗我。我 gap 了几个月，在这期间考了个证（在咱这里肯定不入流，但也是国际的证，就不踢名字了），gap 期间想创业项目，做了个 Agent 帮我找工作，也去做了兼职，但是没有实际创业，也没有跑外卖跑网约车，实际收入确实很少，她说，你这些有什么用，你赚到钱了吗？我一个亲戚事业去码头干了 20 天挣了一万多呢，你 gap 在家就只知道焦虑，不能去挣钱吗？我说我研究了个智能体帮我找工作，她说成果呢？挣到钱了吗？然后我就很生气很委屈。&lt;/p&gt;
-</description>
-    </item>
+    <lastBuildDate>Sat, 26 Dec 2026 01:26:23 GMT</lastBuildDate>
     <item>
       <title>明年可能真的是软件公司的生死之年了，锻炼身体吧各位。</title>
       <link>https://www.v2ex.com/t/1267570</link>
@@ -43,15 +35,6 @@
 </description>
     </item>
     <item>
-      <title>Anthropic 收书、又销毁，到底要干嘛？</title>
-      <link>https://www.v2ex.com/t/1267571</link>
-      <guid>v2ex-1267571</guid>
-      <pubDate>Fri, 25 Dec 2026 06:04:09 GMT</pubDate>
-      <description>&lt;p&gt;在东亚收书 850 多吨，然后拆掉书脊，扫描完就销毁原件。达里奥这还搞什么“知识禁运”，我越来越觉得这完全是一个宗教公司了——为自己的偏执和所谓“信仰”做尽坏事，以安全之名打压其他公司，真希望 AI 圈的马太效应能慢一点。&lt;br/&gt;
-还记得第一次用 Claude 的惊艳，现在怎么全干这些……&lt;/p&gt;
-</description>
-    </item>
-    <item>
       <title>被告知评优取消，有点难受</title>
       <link>https://www.v2ex.com/t/1267534</link>
       <guid>v2ex-1267534</guid>
@@ -63,23 +46,64 @@
 </description>
     </item>
     <item>
-      <title>壮男夏天都觉得冷，听劝去测了维生素 D，才 11 点多</title>
-      <link>https://www.v2ex.com/t/1267446</link>
-      <guid>v2ex-1267446</guid>
-      <pubDate>Fri, 25 Dec 2026 01:00:17 GMT</pubDate>
-      <description>&lt;p&gt;有个两三年了，夏天都觉得冷，无精打采的，中午不睡根本扛不住，小红书上查了查，很多都说缺维生素 D，就去查了下&lt;br/&gt;
-很简单，门口的卫生服务中心就能查，60 多块钱，第二天出结果，&lt;br/&gt;
-7 月份查的，11 点多，就补了维生素 D 和镁（看缺的太多的时候没必要加 K2)，镁也是补了两周感觉有点抽筋（感觉上像，又不太一样），补充了 3 个月去复查，补充到了 30 多&lt;br/&gt;
-现在精力旺盛的厉害，又像一个大小伙子了，现在午休不睡都没问题（养成了习惯，还是会躺一会）&lt;br/&gt;
-建议也都去查一下，我这个是夏天晒太阳很多了也才 11 点多，冬天就更不行了&lt;/p&gt;
+      <title>现在工作基本全部自动化了，但是我悄悄的没有告诉别人</title>
+      <link>https://www.v2ex.com/t/1267480</link>
+      <guid>v2ex-1267480</guid>
+      <pubDate>Fri, 25 Dec 2026 02:21:08 GMT</pubDate>
+      <description>&lt;p&gt;需求文档过几轮分析之后，&lt;br/&gt;
+所有 dev 服务全部 用 rust 即十倍速度启动，&lt;br/&gt;
+接口模拟器样式调试，全部 batch 调试，&lt;br/&gt;
+所有卡点都被我写成 skill 了。&lt;br/&gt;
+神策，阿里云日志，全部自动查。&lt;br/&gt;
+测试直接 agent device 自动自测试跑，可以 7*24 小时。&lt;br/&gt;
+你们怎么样？ 说实话我不大敢告诉团队其他人和+1 +2。&lt;/p&gt;
+&lt;p&gt;基本上所有办公室工作都可以进行这种改造，差的就是卡点基础设施，我可以这么描述&lt;/p&gt;
 </description>
     </item>
     <item>
-      <title>情绪价值到底是什么？</title>
-      <link>https://www.v2ex.com/t/1267452</link>
-      <guid>v2ex-1267452</guid>
-      <pubDate>Fri, 25 Dec 2026 01:12:18 GMT</pubDate>
-      <description>&lt;p&gt;我始终没法理解。&lt;/p&gt;
+      <title>我的视频播放器 Vidzer 正式上架 Google Play 了，支持 Emby，Plex，NAS 等，送波码</title>
+      <link>https://www.v2ex.com/t/1267636</link>
+      <guid>v2ex-1267636</guid>
+      <pubDate>Fri, 25 Dec 2026 08:46:38 GMT</pubDate>
+      <description>&lt;h3&gt;前言&lt;/h3&gt;
+&lt;p&gt;先祝大家圣诞节和周末快乐！&lt;/p&gt;
+&lt;p&gt;之前重心主要是 macOS 和 Windows，后面发现还是手机端用户多，后续打算重视起来，当前安卓端应该还有一些小问题，还请见谅，后续会持续迭代优化。&lt;/p&gt;
+&lt;p&gt;下个版本新功能预告：原生 HDR、学习模式支持日语、飞牛影视、服务器线路（支持自动切换）&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://play-lh.googleusercontent.com/pcsb/AEecphYaJFwnc91CUEs1lrqCBxE9imU08JYLArQHftxAIxTcYZLurEV-Nx99U4E_7vQBUJeSRcMnLb4xOHV-9SLe5fCVLr_3ffo=w5120-h2880-rw&quot;/&gt;&lt;/p&gt;
+&lt;h3&gt;送码&lt;/h3&gt;
+&lt;p&gt;前 20 个评论区发送邮箱地址，我会直接发送兑换码&lt;/p&gt;
+&lt;p&gt;然后是抽 20 个码，评论区回复即可（前 20 个不再参与），抽中的 v 友需要提供下邮箱地址&lt;/p&gt;
+&lt;p&gt;如果发现功能 bug（公益服白名单的问题不算哦）或 UI 交互不合理的地方，将直接送码，还请大家多多试用，哈哈&lt;/p&gt;
+&lt;p&gt;兑换码使用姿势：设置-&amp;gt;Vidzer Pro-&amp;gt;购买-&amp;gt;输入兑换代码-&amp;gt;兑换&lt;/p&gt;
+&lt;h3&gt;链接&lt;/h3&gt;
+&lt;p&gt;google play：&lt;a href=&quot;https://play.google.com/store/apps/details?id=app.vidzer.vidzer&amp;amp;hl=zh&quot; rel=&quot;nofollow&quot;&gt;https://play.google.com/store/apps/details?id=app.vidzer.vidzer&amp;amp;hl=zh&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;官网：&lt;a href=&quot;https://vidzer.app/zh&quot; rel=&quot;nofollow&quot;&gt;https://vidzer.app/zh&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Github：&lt;a href=&quot;https://github.com/vidzer-app/vidzer-releases&quot; rel=&quot;nofollow&quot;&gt;https://github.com/vidzer-app/vidzer-releases&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;这个码是 google 商店兑换代码，和正常购买的永久 pro 一样，支持恢复购买，码的有效期一个月，请尽快兑换&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>有哪些第三方平台购买 deepseek token 值得推荐?</title>
+      <link>https://www.v2ex.com/t/1267566</link>
+      <guid>v2ex-1267566</guid>
+      <pubDate>Fri, 25 Dec 2026 05:55:02 GMT</pubDate>
+      <description>&lt;p&gt;一直在用 deepseek，一个月下来也得几百块消费，我看到有人写过 opencode 我没用过不知道怎么样，还有哪些第三方的平台值得推荐吗?&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>关于个人的一些内容</title>
+      <link>https://www.v2ex.com/t/1267650</link>
+      <guid>v2ex-1267650</guid>
+      <pubDate>Fri, 25 Dec 2026 09:18:34 GMT</pubDate>
+      <description>&lt;p&gt;先说一下自己的情况：性别男，已经马上 30 岁了。&lt;br/&gt;
+至今没有谈过一次恋爱，如今岁数大了，天天被催婚，但是相亲多年，相了几十个还是一个没成。也算是挺失败的，其实我也很想找一个，但是之前因为身体的原因错过了不少个。&lt;br/&gt;
+我觉得自己性功能不行，我从小学五年级（大概十一二岁）开始就第一次手淫了，到现在也有快二十年了。&lt;br/&gt;
+小学初中高中甚至到了大学阶段其实都不算频繁，最多一周可能两三次。但是因为一些错误的知识导致我从高中开始就感觉自己不行了，其实那时候应该是正常的，但是看多了，和自己一对比，老是感觉自己不行。那时候有一个女的还挺喜欢我，我们呢时候也在试着交往，但是后面就是因为这个原因我一直没敢跟女的确定，这个也就不了了之了。&lt;br/&gt;
+出了大学，我在外面工作，最开始其实也还好， 但是自从自己出去住之后，频率越来越高，而且加上经常久坐熬夜，现在的确是真的不行了。&lt;br/&gt;
+所以至今为止，我并没有发生过真正的恋爱关系，也没有过真正意义上的稳定性生活。&lt;br/&gt;
+我可能就是网上常说的性压抑男性，今年年中我花钱找了几次，想试试自己，确实也都表现得非常差劲。&lt;br/&gt;
+但是其实很多年来，我都非常渴望有一段正常的恋爱关系，所以最近几个月下定了决心，改掉身上的坏毛病。去省内第一的三甲医院看了医生，开了一点药，而且最近两个月开始也锻炼了。但是至今并没有什么成效。&lt;br/&gt;
+医生说我这个可能是太焦虑了，让我先找个对象，这样也方便治疗。我不太敢找我怕找了因为这个原因黄了。也不知道我这个情况还能不能治好，我也不知道我还能不能再找到对象。&lt;/p&gt;
 </description>
     </item>
   </channel>
