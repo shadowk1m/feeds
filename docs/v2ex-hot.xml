@@ -4,29 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Sat, 26 Dec 2026 07:30:23 GMT</lastBuildDate>
-    <item>
-      <title>我的视频播放器 Vidzer 正式上架 Google Play 了，支持 Emby，Plex，NAS 等，送波码</title>
-      <link>https://www.v2ex.com/t/1267636</link>
-      <guid>v2ex-1267636</guid>
-      <pubDate>Fri, 25 Dec 2026 08:46:38 GMT</pubDate>
-      <description>&lt;h3&gt;前言&lt;/h3&gt;
-&lt;p&gt;先祝大家圣诞节和周末快乐！&lt;/p&gt;
-&lt;p&gt;之前重心主要是 macOS 和 Windows，后面发现还是手机端用户多，后续打算重视起来，当前安卓端应该还有一些小问题，还请见谅，后续会持续迭代优化。&lt;/p&gt;
-&lt;p&gt;下个版本新功能预告：原生 HDR、学习模式支持日语、飞牛影视、服务器线路（支持自动切换）&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://play-lh.googleusercontent.com/pcsb/AEecphYaJFwnc91CUEs1lrqCBxE9imU08JYLArQHftxAIxTcYZLurEV-Nx99U4E_7vQBUJeSRcMnLb4xOHV-9SLe5fCVLr_3ffo=w5120-h2880-rw&quot;/&gt;&lt;/p&gt;
-&lt;h3&gt;送码&lt;/h3&gt;
-&lt;p&gt;前 20 个评论区发送邮箱地址，我会直接发送兑换码&lt;/p&gt;
-&lt;p&gt;然后是抽 20 个码，评论区回复即可（前 20 个不再参与），抽中的 v 友需要提供下邮箱地址&lt;/p&gt;
-&lt;p&gt;如果发现功能 bug（公益服白名单的问题不算哦）或 UI 交互不合理的地方，将直接送码，还请大家多多试用，哈哈&lt;/p&gt;
-&lt;p&gt;兑换码使用姿势：设置-&amp;gt;Vidzer Pro-&amp;gt;购买-&amp;gt;输入兑换代码-&amp;gt;兑换&lt;/p&gt;
-&lt;h3&gt;链接&lt;/h3&gt;
-&lt;p&gt;google play：&lt;a href=&quot;https://play.google.com/store/apps/details?id=app.vidzer.vidzer&amp;amp;hl=zh&quot; rel=&quot;nofollow&quot;&gt;https://play.google.com/store/apps/details?id=app.vidzer.vidzer&amp;amp;hl=zh&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;官网：&lt;a href=&quot;https://vidzer.app/zh&quot; rel=&quot;nofollow&quot;&gt;https://vidzer.app/zh&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Github：&lt;a href=&quot;https://github.com/vidzer-app/vidzer-releases&quot; rel=&quot;nofollow&quot;&gt;https://github.com/vidzer-app/vidzer-releases&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;这个码是 google 商店兑换代码，和正常购买的永久 pro 一样，支持恢复购买，码的有效期一个月，请尽快兑换&lt;/p&gt;
-</description>
-    </item>
+    <lastBuildDate>Sat, 26 Dec 2026 14:32:28 GMT</lastBuildDate>
     <item>
       <title>抛弃 Electron，拥抱 Rust：我给 Windows 写了一款类 Infuse 的原生 4K HDR 播放器（送 15 枚终身 Pro 码）</title>
       <link>https://www.v2ex.com/t/1267747</link>
@@ -86,68 +64,11 @@ Emby / Jellyfin 服主白名单指南：&lt;a href=&quot;https://visionmedia.app
 </description>
     </item>
     <item>
-      <title>公司 All in AI 后，一切变得光怪陆离。</title>
-      <link>https://www.v2ex.com/t/1267622</link>
-      <guid>v2ex-1267622</guid>
-      <pubDate>Fri, 25 Dec 2026 08:18:20 GMT</pubDate>
-      <description>&lt;p&gt;All in AI 后，常常是这样： 同事发过来的需求是 AI 的一个回答的截图/文档，或者就是直接把 AI  的回答复制发给我（又臭又长有时候我真的看都不想看），教我怎么对接；&lt;br/&gt;
-我麻了，把需求截图/文档发给 AI 搞，AI 拉完，我也回复同事一张 AI 的截图/文档，这事就算搞完。&lt;/p&gt;
-&lt;p&gt;每次做这类事情时，跟 AI 说完需求后我都会加一句「做完后告诉我怎么回复同事，怎么让同事验证」。哎，，，&lt;/p&gt;
-&lt;p&gt;感觉现在也就靠人和人的分工撑着这些交流，每个人都有一个 AI 在做事，人成了整个系统的传话筒；也许以后会去掉人操作的这部分，整个系统让 AI 接管，AI 做需求自己对齐自己……&lt;/p&gt;
-&lt;p&gt;突然想起以前很流行的微服务架构，为了解耦把复杂单体系统拆分，而在 AI 面前，再复杂的单体系统也只是费点 token 的事情，又从微服务整合？&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>被 OpenAI Skydive 震撼到了，明年又一批人失业也许不是危言耸听</title>
-      <link>https://www.v2ex.com/t/1267653</link>
-      <guid>v2ex-1267653</guid>
-      <pubDate>Fri, 25 Dec 2026 09:25:19 GMT</pubDate>
-      <description>&lt;p&gt;今天公司部门开大会，领导现场演示 OpenAI Skydive 。  他演示了 2 个场景。&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>做了一个工位养生 app。送码</title>
-      <link>https://www.v2ex.com/t/1267623</link>
-      <guid>v2ex-1267623</guid>
-      <pubDate>Fri, 25 Dec 2026 08:21:29 GMT</pubDate>
-      <description>&lt;p&gt;程序员们是久坐的群体，苦于找不到合适的工位轻锻炼 app，然后我让 AI 快速搓了一个。&lt;/p&gt;
-&lt;p&gt;APP 名字「松一拍」，英文名「Mellow Minute」&lt;/p&gt;
-&lt;p&gt;这是一款面向工位场景的 1 分钟轻运动 App，适合久坐、午饭后和下午犯困时做一点温和的动作。动作、节拍、练习记录和提醒都在设备上运行。&lt;/p&gt;
-&lt;p&gt;演示：&lt;br/&gt;
-&lt;img alt=&quot;活动 GIF&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://kojirecipe-tokyo-media.oss-ap-northeast-1.aliyuncs.com/9e0acdaae642e6858bee45bbceb02ae3.gif&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;已经上架 apple store。&lt;br/&gt;
-&lt;a href=&quot;https://apps.apple.com/cn/app/id6847752184&quot; rel=&quot;nofollow&quot;&gt;https://apps.apple.com/cn/app/id6847752184&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;这次送 30 个 Pro 永久会员 Apple 兑换码，想找一些真实用户试用后给反馈。兑换码来自 App Store Connect 的同一批次，每个代码只能使用一次。先到先得！&lt;/p&gt;
-&lt;p&gt;8F4XR3E8HJKTJ6H8L7&lt;br/&gt;
-3A7K8RFHMXJHKX6WMT&lt;br/&gt;
-EMWX4K6YKPT7EHRM7A&lt;br/&gt;
-XTYHTXWRARWYXN4MFP&lt;br/&gt;
-8WJPJ7RMKJXRLLWAX7&lt;br/&gt;
-XKJRENF7TATXAPNYKX&lt;br/&gt;
-M8L78AAY6XYTWA4YJY&lt;br/&gt;
-PLWW3NPJWYNATLT3NK&lt;br/&gt;
-MXMFLYWNYF73MNAMWP&lt;br/&gt;
-NEW73R6PW767HM8KH7&lt;br/&gt;
-J47MWP6EJ38H7T6WAT&lt;br/&gt;
-MPLMP8WNAP4K3XTRXA&lt;br/&gt;
-A4T4Y4L8PWLN4PP876&lt;br/&gt;
-MJJR38TJETYN6FAK4Y&lt;br/&gt;
-7AT4XP886JX88M446E&lt;br/&gt;
-R6X47WKFX7EMXJLJXM&lt;br/&gt;
-46AAHT363FFHAE88HT&lt;br/&gt;
-TPFFMX3JF86KK76KXY&lt;br/&gt;
-EKNFYMYFEAPYYFX4M3&lt;br/&gt;
-8YJAKNW4Y4TALTM3HP&lt;br/&gt;
-J4RYNL6TPE87A7YLAE&lt;br/&gt;
-AXMLKTKLLFYHLYJPKY&lt;br/&gt;
-TKRNMX8WTH43YWPXJY&lt;br/&gt;
-FEHF7XMYFT4MFXN6RY&lt;br/&gt;
-6T47LLWXE7FX8KL6L7&lt;br/&gt;
-LEXLWAMXMHAFHY6PHX&lt;br/&gt;
-JWWYKNLMHTAEK4RREM&lt;br/&gt;
-TL4R6LKT4XT8RW4Y3A&lt;br/&gt;
-FHRKXJWRK338MA76TM&lt;/p&gt;
-</description>
+      <title>每个人都能很快地做软件给自己用，100% 满足自己的需求，那还有什么必要去用别人做的软件？</title>
+      <link>https://www.v2ex.com/t/1267774</link>
+      <guid>v2ex-1267774</guid>
+      <pubDate>Sat, 26 Dec 2026 05:16:22 GMT</pubDate>
+      <description>每个人都能很快地做软件给自己用，100% 满足自己的需求，那还有什么必要去用别人做的软件？</description>
     </item>
     <item>
       <title>zed 内存占用明明比 VSCode 更高，怎么就是轻量级呢？</title>
@@ -159,6 +80,21 @@ FHRKXJWRK338MA76TM&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://i.imgur.com/q30wbs6.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/q30wbs6.png&quot;/&gt;&lt;/a&gt;&lt;br/&gt;
 &lt;a href=&quot;https://i.imgur.com/aTbEWPB.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/aTbEWPB.png&quot;/&gt;&lt;/a&gt;&lt;br/&gt;
 &lt;a href=&quot;https://i.imgur.com/IeiIuhk.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/IeiIuhk.png&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>AI 时代的暴论：大专生+AI &gt; 985</title>
+      <link>https://www.v2ex.com/t/1267806</link>
+      <guid>v2ex-1267806</guid>
+      <pubDate>Sat, 26 Dec 2026 08:38:22 GMT</pubDate>
+      <description>&lt;p&gt;大专定理：&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://i.imgur.com/IpDqeFI.jpeg&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/IpDqeFI.jpeg&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;证明 1：&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://i.imgur.com/Hx8ePba.jpeg&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/Hx8ePba.jpeg&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;证明 2：&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://i.imgur.com/t53FItX.jpeg&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/t53FItX.jpeg&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;网友评论：&lt;/p&gt;
+&lt;p&gt;早知道上大专了！&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -174,19 +110,36 @@ RustyFiles 资源管理器&lt;br/&gt;
 </description>
     </item>
     <item>
-      <title>一加 6T，海鲜市场很便宜啊，买来刷机玩有坑吗</title>
-      <link>https://www.v2ex.com/t/1267733</link>
-      <guid>v2ex-1267733</guid>
-      <pubDate>Sat, 26 Dec 2026 01:37:44 GMT</pubDate>
-      <description>&lt;p&gt;闲鱼挂牌价格（2026-12-25）：本次看到约 ¥280–330；例如 85 新 ¥289、8+128GB ¥330，&lt;/p&gt;
-</description>
-    </item>
-    <item>
       <title>2027 年 anthropic 的结局会是怎么样？</title>
       <link>https://www.v2ex.com/t/1267759</link>
       <guid>v2ex-1267759</guid>
       <pubDate>Sat, 26 Dec 2026 03:44:53 GMT</pubDate>
       <description>&lt;p&gt;年初 opus4.6 惊艳登场，年末 opus5.6 发布，好像没有像当初那样遥遥领先。现在 astra 和 Neon 也这么好用，加上 A÷这些迷之操作，这家公司明年还能撑住吗&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>兄弟们，我还是购买了 115 永 v</title>
+      <link>https://www.v2ex.com/t/1267776</link>
+      <guid>v2ex-1267776</guid>
+      <pubDate>Sat, 26 Dec 2026 05:56:48 GMT</pubDate>
+      <description>&lt;p&gt;经过调查，发现先买够 5 年会员，开通长期高级会员只要 900。最终花费 167*5+900=1735.空间可以多 250T.&lt;br/&gt;
+加上前两个月买的一年会员费，也就是差不多 2000 开了个 300 多 T 的永 v，可能最近人有点麻，会来搞这种东西&lt;br/&gt;
+&lt;a href=&quot;https://i.imgur.com/aAy8llw.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/aAy8llw.png&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>各位娃爸，都给娃买了啥保险</title>
+      <link>https://www.v2ex.com/t/1267752</link>
+      <guid>v2ex-1267752</guid>
+      <pubDate>Sat, 26 Dec 2026 03:17:26 GMT</pubDate>
+      <description>各位娃爸，都给娃买了啥保险</description>
+    </item>
+    <item>
+      <title>一加 6T，海鲜市场很便宜啊，买来刷机玩有坑吗</title>
+      <link>https://www.v2ex.com/t/1267733</link>
+      <guid>v2ex-1267733</guid>
+      <pubDate>Sat, 26 Dec 2026 01:37:44 GMT</pubDate>
+      <description>&lt;p&gt;闲鱼挂牌价格（2026-12-25）：本次看到约 ¥280–330；例如 85 新 ¥289、8+128GB ¥330，&lt;/p&gt;
 </description>
     </item>
   </channel>
