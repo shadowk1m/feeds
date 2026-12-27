@@ -4,124 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Sun, 27 Dec 2026 02:05:51 GMT</lastBuildDate>
-    <item>
-      <title>抛弃 Electron，拥抱 Rust：我给 Windows 写了一款类 Infuse 的原生 4K HDR 播放器（送 15 枚终身 Pro 码）</title>
-      <link>https://www.v2ex.com/t/1267747</link>
-      <guid>v2ex-1267747</guid>
-      <pubDate>Sat, 26 Dec 2026 02:49:17 GMT</pubDate>
-      <description>&lt;p&gt;大家好，自己平时用 NAS、Emby 和几个网盘囤片。在 Apple 生态有 Infuse / VidHub，但回到 Windows 主力机上一直找不到太合适的，最近 V 站这类播放器应用也多了起来，想了很久，做都做了，这款专为 Windows 10/11 (64 位) 打造的原生桌面影院播放器 —— &lt;strong&gt;Vision&lt;/strong&gt;，发来请各位 V 友体验拍砖。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;h3&gt;核心特性&lt;/h3&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;strong&gt;真 4K HDR 与实时画质增强&lt;/strong&gt;&lt;ul&gt;
-&lt;li&gt;底层 &lt;code&gt;libmpv gpu-next&lt;/code&gt; 原生硬解，支持 10-bit HDR 原色输出、暗部去色带、实时清晰度增强、功放/回音壁无损音频直通与夜间人声增强。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;strong&gt;多存储源一站聚合&lt;/strong&gt;&lt;ul&gt;
-&lt;li&gt;本地硬盘、SMB、WebDAV、OpenList/AList；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Emby 4.x / Jellyfin 10.8–12.x&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;国内主流网盘直连&lt;/strong&gt;：百度 / 115 / 夸克 / 阿里 / UC / 123 / 光鸭 / 迅雷（多数支持扫码接入）。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;strong&gt;免配置智能海报墙&lt;/strong&gt;&lt;ul&gt;
-&lt;li&gt;优先读取本地 NFO 与海报，同时内置免代理、免自申请 TMDB Key 的开箱刮削，支持手动纠偏。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;strong&gt;细节优化&lt;/strong&gt;&lt;ul&gt;
-&lt;li&gt;中英双字幕同屏、在线字幕匹配、&lt;strong&gt;HDR 字幕亮度调节&lt;/strong&gt;（OLED 屏晚上看白字不再刺眼）。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;strong&gt;本地优先 &amp;amp; 零账号加密同步&lt;/strong&gt;&lt;ul&gt;
-&lt;li&gt;不强制注册账号、无广告。多台电脑同步播放进度和媒体源时，用你自己的口令在本地做 &lt;strong&gt;AES-256-GCM&lt;/strong&gt; 端到端加密，直接存到你自己的 WebDAV / NAS，不经过我的服务器。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h3&gt;实机截图预览&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;首页与智能海报墙（本地 / NAS / Emby / 网盘聚合）：&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;Vision Media 首页&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://visionmedia.app/shots/home-hero.jpg&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;Vision Media 海报墙&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://visionmedia.app/shots/poster-wall.jpg&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;4K HDR10 原色直通与实时信号监测（&lt;code&gt;gpu-next · D3D11 / bt.2020 pq 4000 nits / 0 丢帧&lt;/code&gt;）：&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;4K HDR 直通播放&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://visionmedia.app/shots/hdr-player-osd.jpg&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;多源与主流网盘一键扫码接入 &amp;amp; 影片详情页：&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;媒体源管理与网盘扫码&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://visionmedia.app/shots/cloud-sources.jpg&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;影片详情页与演职人员&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://visionmedia.app/shots/movie-detail.jpg&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;官网与下载：&lt;a href=&quot;https://visionmedia.app/?ref=v2ex&quot; rel=&quot;nofollow&quot;&gt;https://visionmedia.app/?ref=v2ex&lt;/a&gt;&lt;br/&gt;
-Emby / Jellyfin 服主白名单指南：&lt;a href=&quot;https://visionmedia.app/emby-whitelist&quot; rel=&quot;nofollow&quot;&gt;https://visionmedia.app/emby-whitelist&lt;/a&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;安全透明说明&lt;/strong&gt;：个人独立开发暂未购买商业 EV 代码签名证书，Windows 首次安装可能触发蓝色 SmartScreen 提示，点「更多信息 → 仍要运行」即可。如果担心，建议下载后直接丢进 VirusTotal 扫描核验。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;hr/&gt;
-&lt;h3&gt;V 友送码规则（共 15 枚终身 Pro 码）&lt;/h3&gt;
-&lt;p&gt;欢迎大家下载体验并挑刺（画质、字幕、网盘/Emby 兼容、UI 细节都可以）：&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;随机抽 15 枚&lt;/strong&gt;：24 小时后（12 月 27 日 10:00）从有效回复的楼层中随机抽 10 位送出终身 Pro 激活码；&lt;/p&gt;
-&lt;p&gt;回帖时可顺手附一个 &lt;strong&gt;Base64 编码的邮箱&lt;/strong&gt;（或者中奖后用对&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>每个人都能很快地做软件给自己用，100% 满足自己的需求，那还有什么必要去用别人做的软件？</title>
-      <link>https://www.v2ex.com/t/1267774</link>
-      <guid>v2ex-1267774</guid>
-      <pubDate>Sat, 26 Dec 2026 05:16:22 GMT</pubDate>
-      <description>每个人都能很快地做软件给自己用，100% 满足自己的需求，那还有什么必要去用别人做的软件？</description>
-    </item>
-    <item>
-      <title>AI 时代的暴论：大专生+AI &gt; 985</title>
-      <link>https://www.v2ex.com/t/1267806</link>
-      <guid>v2ex-1267806</guid>
-      <pubDate>Sat, 26 Dec 2026 08:38:22 GMT</pubDate>
-      <description>&lt;p&gt;大专定理：&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://i.imgur.com/IpDqeFI.jpeg&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/IpDqeFI.jpeg&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;证明 1：&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://i.imgur.com/Hx8ePba.jpeg&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/Hx8ePba.jpeg&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;证明 2：&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://i.imgur.com/t53FItX.jpeg&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/t53FItX.jpeg&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;网友评论：&lt;/p&gt;
-&lt;p&gt;早知道上大专了！&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>求分享宝藏软件</title>
-      <link>https://www.v2ex.com/t/1267771</link>
-      <guid>v2ex-1267771</guid>
-      <pubDate>Sat, 26 Dec 2026 04:51:17 GMT</pubDate>
-      <description>&lt;p&gt;随着 AI 爆发，出现了很多 Rust 开发的高性能软件，最近发现了几个都特别好用，颜值高，速度快，占用低&lt;br/&gt;
-DBX 数据库链接软件&lt;br/&gt;
-Motty ssh 链接客户端&lt;br/&gt;
-RustyFiles 资源管理器&lt;br/&gt;
-这几个软件都特别好用，相信随着 AI 发展，会有越来越多的好软件出现，想问问兄弟们，有哪些新出来的宝藏软件，不限功能，不限行业，推荐一下，最好是开源的！&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>2027 年 anthropic 的结局会是怎么样？</title>
-      <link>https://www.v2ex.com/t/1267759</link>
-      <guid>v2ex-1267759</guid>
-      <pubDate>Sat, 26 Dec 2026 03:44:53 GMT</pubDate>
-      <description>&lt;p&gt;年初 opus4.6 惊艳登场，年末 opus5.6 发布，好像没有像当初那样遥遥领先。现在 astra 和 Neon 也这么好用，加上 A÷这些迷之操作，这家公司明年还能撑住吗&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>各位娃爸，都给娃买了啥保险</title>
-      <link>https://www.v2ex.com/t/1267752</link>
-      <guid>v2ex-1267752</guid>
-      <pubDate>Sat, 26 Dec 2026 03:17:26 GMT</pubDate>
-      <description>各位娃爸，都给娃买了啥保险</description>
-    </item>
-    <item>
-      <title>兄弟们，我还是购买了 115 永 v</title>
-      <link>https://www.v2ex.com/t/1267776</link>
-      <guid>v2ex-1267776</guid>
-      <pubDate>Sat, 26 Dec 2026 05:56:48 GMT</pubDate>
-      <description>&lt;p&gt;经过调查，发现先买够 5 年会员，开通长期高级会员只要 900。最终花费 167*5+900=1735.空间可以多 250T.&lt;br/&gt;
-加上前两个月买的一年会员费，也就是差不多 2000 开了个 300 多 T 的永 v，可能最近人有点麻，会来搞这种东西&lt;br/&gt;
-&lt;a href=&quot;https://i.imgur.com/aAy8llw.png&quot; target=&quot;_blank&quot;&gt;&lt;img class=&quot;embedded_image&quot; rel=&quot;noreferrer&quot; src=&quot;https://i.imgur.com/aAy8llw.png&quot;/&gt;&lt;/a&gt;&lt;/p&gt;
-</description>
-    </item>
+    <lastBuildDate>Sun, 27 Dec 2026 09:04:29 GMT</lastBuildDate>
     <item>
       <title>0.006 一张的 gpt-image 生图大家需要吗</title>
       <link>https://www.v2ex.com/t/1267861</link>
@@ -133,16 +16,100 @@ RustyFiles 资源管理器&lt;br/&gt;
 </description>
     </item>
     <item>
-      <title>提一句远东历史就涉“煽动仇恨”？中国游客海参崴被罚 810 元，差点遭俄罗斯驱逐</title>
-      <link>https://www.v2ex.com/t/1267818</link>
-      <guid>v2ex-1267818</guid>
-      <pubDate>Sat, 26 Dec 2026 10:35:34 GMT</pubDate>
-      <description>&lt;p&gt;一位中国游客在俄罗斯海参崴发微信朋友圈视频提起远东历史被判“煽动仇恨”，遭罚款。&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.qq.com/rain/a/20261223A0G5U500&quot; rel=&quot;nofollow&quot;&gt;腾讯网🔗&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://www.zaobao.com/news/china/story20261226-10207521?ref=home-sidebar-china-realtime&quot; rel=&quot;nofollow&quot;&gt;联合早报🔗&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://m.163.com/dy/article/LEU91G9F05561STF.html&quot; rel=&quot;nofollow&quot;&gt;网易新闻🔗&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;这件事告诉你，在一些国家只要你入境了你的所有社交账号都会遭到当局监控。&lt;/p&gt;
-&lt;p&gt;符拉迪沃斯托克是俄罗斯太平洋沿岸的重要港口，也是俄太平洋舰队司令部所在地。清政府在 1858 年和 1860 年先后同沙俄签订《瑷珲条约》和《中俄北京条约》，失去大片东北领土，海参崴在 1860 年划归俄国。&lt;/p&gt;
+      <title>谁再说中国没有纳税人概念的就跟他急</title>
+      <link>https://www.v2ex.com/t/1267887</link>
+      <guid>v2ex-1267887</guid>
+      <pubDate>Sun, 27 Dec 2026 00:07:21 GMT</pubDate>
+      <description>&lt;p&gt;突然发现，打开“个人所得税”APP&lt;/p&gt;
+&lt;p&gt;查看通知&lt;/p&gt;
+&lt;p&gt;在扣缴申报通知里面，内容开头就是“尊敬的纳税人........”&lt;/p&gt;
+&lt;p&gt;所以说 谁再抹黑说中国没有纳税人概念就跟他急 :)&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>deepseek harness 越开发问题越多</title>
+      <link>https://www.v2ex.com/t/1267866</link>
+      <guid>v2ex-1267866</guid>
+      <pubDate>Sat, 26 Dec 2026 14:23:20 GMT</pubDate>
+      <description>&lt;p&gt;感觉现在问题都收敛不住了，不知道测试是怎么做的。界面的 gui 设计也是各种拉胯。&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>Tibo，gpt 明天还能再来一次重置吗</title>
+      <link>https://www.v2ex.com/t/1267889</link>
+      <guid>v2ex-1267889</guid>
+      <pubDate>Sun, 27 Dec 2026 00:29:09 GMT</pubDate>
+      <description>&lt;p&gt;昨天用的很爽，今天放不开手脚啊&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>现在感觉车漆被磕碰越来越多了</title>
+      <link>https://www.v2ex.com/t/1267890</link>
+      <guid>v2ex-1267890</guid>
+      <pubDate>Sun, 27 Dec 2026 00:43:10 GMT</pubDate>
+      <description>&lt;p&gt;以前没有那么多车漆被磕碰的情况，现在车漆被磕碰的情况越来越多了。我已经遭遇两次了，外卖小哥强挤，直接车门上刮一道印。大家有没有遇到同样的情况？开门杀真的屡见不鲜，门把手附近小印好几个了。&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>用 Astra 把家里长辈的 2 小时方言采访剪成了 5 分钟</title>
+      <link>https://www.v2ex.com/t/1267815</link>
+      <guid>v2ex-1267815</guid>
+      <pubDate>Sat, 26 Dec 2026 09:58:03 GMT</pubDate>
+      <description>&lt;p&gt;今天趁着 Astra 额度重置一天的窗口期，用 ffmpeg-skill 剪辑了一下自己拍摄的家里长辈的采访视频。效果虽然没有达到顶级剪辑师的水平，但去多余间隔、抓重点、简单配乐等已经完全达标可用了。&lt;/p&gt;
+&lt;p&gt;最让我惊讶的是字幕部分，家里采访用的是方言，有些我在听原片的时候都得反复听的地方，astra 准确的抓出来了。&lt;/p&gt;
+&lt;p&gt;花了 70%左右 5h plus 的额度，将我的 2 小时采访视频剪辑为了一个 5 分钟左右的精选视频。发给家人看，他们都很满意。&lt;/p&gt;
+&lt;p&gt;或许我们这样不太会视频剪辑的人，也能借 ai 时代的风非常简单的做一些视频来分享自己的想法&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>广电的宽带真的很差吗？</title>
+      <link>https://www.v2ex.com/t/1267865</link>
+      <guid>v2ex-1267865</guid>
+      <pubDate>Sat, 26 Dec 2026 14:21:12 GMT</pubDate>
+      <description>&lt;p&gt;新房快装修完了，需要办理宽带，正好了解了一下。&lt;/p&gt;
+&lt;p&gt;首先是流量问题，加上我想要家里装单宽带，手机主卡（绑定服务商太多）不能换，只能把家里的卡扔了。&lt;/p&gt;
+&lt;p&gt;先把自己的电信电话卡扔了，139 每月，1 张主卡，3 张副卡，两个宽带，让爸妈少算我一份。接着办了广电的学生流量卡，240 一年，流量 100G，目前用着还行。&lt;/p&gt;
+&lt;p&gt;然后是宽带，了解了一些，我还是觉得广电最划算，电信实在太贵，但是都说网络不好&lt;/p&gt;
+&lt;p&gt;1.电信&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;电信最贵，找师傅都能免安装费&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;300M, 600/年&lt;/li&gt;
+&lt;li&gt;500M, 1080/年&lt;/li&gt;
+&lt;li&gt;1000M, 1920/年&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;下面是我自己网上找的&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;300M, 500/年&lt;/li&gt;
+&lt;li&gt;500M，900/年&lt;/li&gt;
+&lt;li&gt;1000M, 1600/年&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;2.移动&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;300M 宽带，79/月，需办卡&lt;/li&gt;
+&lt;li&gt;1000M 带宽, 84/月，包安装，送子目录路由器&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;3.联通&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;找的安装师傅，都是单宽带，可以免安装费&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;500M 宽带， 580/年&lt;/li&gt;
+&lt;li&gt;1000M 宽带, 840/年 （师傅说优惠可以给到 800）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;4.广电&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;都是单宽带产品，都次都要 100 安装费&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;300M 宽带， 199/年&lt;/li&gt;
+&lt;li&gt;600M 宽带， 299/年&lt;/li&gt;
+&lt;li&gt;1000M 宽带，599/年&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;广电的确实优惠，但是不知道香不香&lt;/p&gt;
 </description>
     </item>
   </channel>
