@@ -4,73 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Thu, 31 Dec 2026 20:18:08 GMT</lastBuildDate>
-    <item>
-      <title>应该怎么样和低认知父母相处？</title>
-      <link>https://www.v2ex.com/t/1268918</link>
-      <guid>v2ex-1268918</guid>
-      <pubDate>Thu, 31 Dec 2026 00:16:26 GMT</pubDate>
-      <description>&lt;p&gt;目前经济未独立，当前大环境下感觉要想取得经济独立还不知道要多久。&lt;/p&gt;
-&lt;p&gt;父母认知很低，信中医，信玄学，信奉人情世故的同时还没从里面获得任何好处，世界观就是标准的基本盘世界观，拒绝新事物的同时还容易被人拿新瓶装旧酒忽悠。&lt;br/&gt;
-（总之就是各种你们能想到的 debuff）&lt;/p&gt;
-&lt;p&gt;这种情况下要怎么样和他们相处。&lt;/p&gt;
-&lt;p&gt;在自己有认知有想法的前提下要怎么样实现自己的人生目标？&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>什么值得看（smzdk）更新了：150+外媒早晚报、跨天事件时间线，顺便开了免费 RSS/TG [送码]</title>
-      <link>https://www.v2ex.com/t/1268921</link>
-      <guid>v2ex-1268921</guid>
-      <pubDate>Thu, 31 Dec 2026 00:21:06 GMT</pubDate>
-      <description>&lt;p&gt;9 月发过一次（ &lt;a href=&quot;https://www.v2ex.com/t/1239997&quot; rel=&quot;nofollow&quot;&gt;https://www.v2ex.com/t/1239997&lt;/a&gt; ），这几个月除了修掉当时那堆 bug 和加上自定义 RSS / OPML ，顺手多做了几个每天自动跑的新东西，现在不用登录也能直接看：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;每日早晚报（早 8 晚 6 汇总 150+ 海内外一手源）：&lt;a href=&quot;https://smzdk.top/daily-brief?utm_source=v2ex&amp;amp;utm_medium=post&amp;amp;utm_campaign=v2_update&quot; rel=&quot;nofollow&quot;&gt;https://smzdk.top/daily-brief?utm_source=v2ex&amp;amp;utm_medium=post&amp;amp;utm_campaign=v2_update&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;跨天事件时间线（把连续几天的热点串起来看新进展）：&lt;a href=&quot;https://smzdk.top/daily-brief/threads?utm_source=v2ex&amp;amp;utm_medium=post&amp;amp;utm_campaign=v2_update&quot; rel=&quot;nofollow&quot;&gt;https://smzdk.top/daily-brief/threads?utm_source=v2ex&amp;amp;utm_medium=post&amp;amp;utm_campaign=v2_update&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;每周汇总：&lt;a href=&quot;https://smzdk.top/daily-brief/weekly?utm_source=v2ex&amp;amp;utm_medium=post&amp;amp;utm_campaign=v2_update&quot; rel=&quot;nofollow&quot;&gt;https://smzdk.top/daily-brief/weekly?utm_source=v2ex&amp;amp;utm_medium=post&amp;amp;utm_campaign=v2_update&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;嫌开网页麻烦的，免费同步渠道也弄好了：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;免费精简 RSS（ Folo 已认领）：&lt;a href=&quot;https://smzdk.top/rss/daily-brief.xml&quot; rel=&quot;nofollow&quot;&gt;https://smzdk.top/rss/daily-brief.xml&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Telegram 频道：&lt;a href=&quot;https://t.me/smzdk_brief&quot; rel=&quot;nofollow&quot;&gt;https://t.me/smzdk_brief&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;GitHub 每日归档：&lt;a href=&quot;https://github.com/FreeMind-LJ/daily-global-brief&quot; rel=&quot;nofollow&quot;&gt;https://github.com/FreeMind-LJ/daily-global-brief&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;img alt=&quot;每日脉络早晚报&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://smzdk.top/preview/daily-brief-v2.jpg&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;事件追踪时间线&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://smzdk.top/preview/threads-v2.jpg&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;每周脉络与 RSS 阅读器&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://smzdk.top/preview/weekly-v2.jpg&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;老规矩放 30 个 Pro 月卡激活码，用完的直接留注册邮箱我看到手动开（别发 base64 哈哈）：&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;SMZDK-U7R6-LR77-5TZ2-QF5V-JMZS7ZMKAM
-SMZDK-7MMF-RXCO-U5NQ-ENPH-EZCW7XJ57I
-SMZDK-KAYM-7S26-CYLX-VIFR-MBOQJWTMZI
-SMZDK-4WQ2-UDVE-S4KT-FGII-QH2MGNOT3U
-SMZDK-AGPS-2DJM-HQM3-464A-6MZEB3HRGQ
-SMZDK-HRLW-5KDE-YVMC-BFIN-NZAYDEBUBI
-SMZDK-4TKI-AQ5K-MQMD-FGIX-UJMKQBU24A
-SMZDK-ZQFX-OZYZ-KYAC-2I2I-TI4JJ527OE
-SMZDK-56K2-JWM7-YZ3X-SFYO-ILBDG6GNWU
-SMZDK-XIRP-FZBT-E4BD-4KDN-3PEJFLRJ34
-SMZDK-VPDT-ZF63-N2JI-GCL2-UO3NA5HKPA
-SMZDK-RCHS-ZLPR-K7OB-L66T-U3F5W3VBJQ
-SMZDK-KYAC-7KIF-TDA5-Z527-PFKZ7ELD3Y
-SMZDK-TDVN-WDHI-BBL2-T5GH-BNMWIEDBGI
-SMZDK-POWV-22W2-SRQU-JG4X-N4ZCZNT2P4
-SMZDK-JBAJ-LIXT-ARDM-X3EH-QO44BFTJQY
-SMZDK-QUF2-23IG-G7XG-JAJR-NOWSPG34AU
-SMZDK-OLJ7-6YZX-VINK-2AOR-3FB65MM2PE
-SMZDK-SHJ6-DS3F-APTP-AJ5L-GVNWF3WNUM
-SMZDK-UJHE-A2UU-U3XW-C4BH-VLKVOYMCFE
-SMZDK-QJDC-6CU5-DYOF-MUK2-OY2YQF2ARQ
-SMZDK-AAAG-OYDS-6R6T-TEJP-HU4J6AVK3E
-SMZDK-XJHA-RWLP-BL4H-OTLA-CXDSZQ6BX4
-SMZDK-3IKI-AHGI-2YBK-NK6F-NJYBB66NSU
-SMZDK-TSPJ-2ESL-PRSY-W27Z-XHAG6QMW4Q
-SMZDK-MNC2-KLZF-OJLD-SNSO-TO66FB4QBQ
-SMZDK-62LY-A35Y-SCTX-PWDX-MXMO74SFFE
-SMZDK-2F6V-RCHQ-C2QB-JMCX-SGWHMPDIII
-SMZDK-SO5J-6ENL-6XMO-U76J-VO7MLPECBE
-SMZDK-IWVX-N62C-FVER-PU7N-MEGQND2JR4
-&lt;/code&gt;&lt;/pre&gt;
-</description>
-    </item>
+    <lastBuildDate>Fri, 01 Jan 2027 01:28:45 GMT</lastBuildDate>
     <item>
       <title>尼玛 地铁上有人看 H 片......</title>
       <link>https://www.v2ex.com/t/1268951</link>
@@ -83,14 +17,6 @@ SMZDK-IWVX-N62C-FVER-PU7N-MEGQND2JR4
 &lt;p&gt;首发站人不多，都有座位，他就坐在了我左边，我刚要掏出手机玩会，往左一看，都是肉体碰撞的画面。&lt;/p&gt;
 &lt;p&gt;吓得我从坐上位弹射起来，赶紧离开了这个车厢，同时我还感觉到一阵恶心。&lt;/p&gt;
 &lt;p&gt;说实话我平时偶尔自己私下也看，但是这么明目张胆在地铁上看的，我真是理解不了，我真服了。&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>大家都用的什么键盘？</title>
-      <link>https://www.v2ex.com/t/1268935</link>
-      <guid>v2ex-1268935</guid>
-      <pubDate>Thu, 31 Dec 2026 01:18:48 GMT</pubDate>
-      <description>&lt;p&gt;年底了，想换个键盘。我先来，ikbc 红轴&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -114,15 +40,6 @@ SMZDK-IWVX-N62C-FVER-PU7N-MEGQND2JR4
       <guid>v2ex-1268960</guid>
       <pubDate>Thu, 31 Dec 2026 02:10:22 GMT</pubDate>
       <description>&lt;p&gt;前几天，我家人打算买手机，在当地的电信大楼看手机，（一楼是当地最大的自有营业厅，楼上是政企部门），当时他因为地上有水，地滑，在电信营业厅内不慎滑倒造成多处骨折，因为他年龄比较大，快 50 多岁了，多次手术加上后续治疗住院大概要花 6-10 万左右。我打算去和店里的店长协商赔偿方案，我要求电信营业厅的店长或者客服经理给我的电信五元无忧卡加一条永久免费的 2000 兆宽带加上 fttr，终身减免电信的 fttr 的宽带费用，请问这样子不过分吧。&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>有人看剧版哈利波特吗？</title>
-      <link>https://www.v2ex.com/t/1268929</link>
-      <guid>v2ex-1268929</guid>
-      <pubDate>Thu, 31 Dec 2026 00:58:35 GMT</pubDate>
-      <description>&lt;p&gt;我是影版和原著迷，都看过几遍。但是剧版切片一出来，我对这个选角难以忍受。我的审美不允许。&lt;br/&gt;
-朋友们觉得值得看吗？这事不能在小红书讨论，要被喷惨。&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -189,6 +106,92 @@ SMZDK-IWVX-N62C-FVER-PU7N-MEGQND2JR4
 还是说她刚分手，最好先别急着往感情方面靠？&lt;/h2&gt;
 &lt;p&gt;排版使用 AI 优化了一下&lt;/p&gt;
 </description>
+    </item>
+    <item>
+      <title>你是啥时候开始第一次接触成人站的?</title>
+      <link>https://www.v2ex.com/t/1269062</link>
+      <guid>v2ex-1269062</guid>
+      <pubDate>Thu, 31 Dec 2026 06:24:08 GMT</pubDate>
+      <description>&lt;p&gt;2026 年的最后一天在座位上无所事事. 聊聊大家第一次误入成人站是啥时候吧   &lt;/p&gt;
+&lt;p&gt;我说说自己的, 在 2000 年左右, 当时门户网站我还是用脑子记有的还写在本子上,比如新浪雅虎网易之类  &lt;/p&gt;
+&lt;p&gt;偶然在网吧一次输入 sina 结果少打了一个 a,然后出来的页面把我惊呆了,从此世上有个男孩的眼睛再也不单纯  &lt;/p&gt;
+&lt;p&gt;PS:刚刚偷偷又打开了一下,发现早已经不是当初那么刺激的画面了.&lt;/p&gt;
+&lt;p&gt;除此之外还想问问&lt;strong&gt;有没有跟我一样的遭遇,那些年输入 sina 手滑少个 a 的&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;顺便根据回忆模拟了一下那个年代的经典界面&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;2CJIV0cGHgRzWiKjJeuu4SyFTVkIXqSt.webp&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://cdn.nodeimage.com/i/2CJIV0cGHgRzWiKjJeuu4SyFTVkIXqSt.webp&quot;/&gt;&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>中年老登如何提高自身形象？</title>
+      <link>https://www.v2ex.com/t/1269006</link>
+      <guid>v2ex-1269006</guid>
+      <pubDate>Thu, 31 Dec 2026 03:29:10 GMT</pubDate>
+      <description>&lt;p&gt;最近迷上提高形象了，但是穿衣打扮还是青年化，不知道怎么个改变法。&lt;/p&gt;
+&lt;p&gt;贵的衣服买不起，优衣库的衣服感觉适合上班通勤不适合老登。&lt;/p&gt;
+&lt;p&gt;其实我觉得雷布斯那种就挺好的，但是衣服太贵了，便宜的没版型撑不起来。&lt;/p&gt;
+&lt;p&gt;大家有没有推荐的店铺，几百块一身的，最好是无标简约的。&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>[杭州]Seazan 世赞招募 AI 全栈开发工程师</title>
+      <link>https://www.v2ex.com/t/1268968</link>
+      <guid>v2ex-1268968</guid>
+      <pubDate>Thu, 31 Dec 2026 02:21:47 GMT</pubDate>
+      <description>&lt;p&gt;坐标杭州，传统制造业公司，招 AI 全栈研发工程师。&lt;br/&gt;
+预算有限，月薪 15–20k，对应 3–5 年经验，技术栈不限；&lt;br/&gt;
+10 年以上可以酌情申请薪资带宽，别被数字劝退，先聊聊。&lt;/p&gt;
+&lt;h2&gt;关于我们&lt;/h2&gt;
+&lt;p&gt;公司在传统制造业做了些年头，规模不算大也不小，但该有的建制基本都有；&lt;br/&gt;
+不过做事方式按互联网的路子来：讲逻辑、讲效率、讲用户体验，更看重能不能把问题真正解决掉。&lt;/p&gt;
+&lt;p&gt;这次想组一支“小而美”的团队，人不必多，但每个人都能独当一面；不画大饼，靠交付说话。&lt;/p&gt;
+&lt;p&gt;团队里有从全国各地来的伙伴，也有几位“双城记”的同事，大家聚在一起，就是想把一件事做成。公司业务遍布北美、日韩等境外电商，想了解更多关于我们的情况，可以看：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;公司门户：&lt;a href=&quot;https://www.shizangroup.com&quot; rel=&quot;nofollow&quot;&gt;世赞官网&lt;/a&gt; ｜ &lt;a href=&quot;https://seazan-3ko0b813t9a.qoder.website&quot; rel=&quot;nofollow&quot;&gt;品牌站&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;电商平台：&lt;a href=&quot;https://www.vograce.com&quot; rel=&quot;nofollow&quot;&gt;VOGRACE&lt;/a&gt; ｜ &lt;a href=&quot;https://www.artiststore.com&quot; rel=&quot;nofollow&quot;&gt;ArtiStore&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;工作的实际情况&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;我们想找的是能一起把事做成的人，目标是达成合作，而不是用传统方式定义你值多少钱。&lt;/li&gt;
+&lt;li&gt;团队还在和业务一起打磨，很多事需要边做边磨合。空间是有的，但也得愿意动手、愿意啃硬骨头，不能坐等派活。&lt;/li&gt;
+&lt;li&gt;工作时间：965 弹性 1h，前期会有 2-3h 的在岗补贴，不是常态，项目稳定后会逐步改善，你的领导会陪着你一起做项目，累了也一起吐槽公司。&lt;/li&gt;
+&lt;li&gt;入职配备 MacBook Pro 14 吋 24 GB，支撑 AI 全栈开发；&lt;/li&gt;
+&lt;li&gt;Grok Builder、Codex、Claude、Qoder 等 AI 模型和工具也一并提供，鼓励你拿来试、拿来推项目。&lt;/li&gt;
+&lt;li&gt;手上还有 6 个项目等人来挖、来凿。&lt;br/&gt;
+比起让你来拧螺丝，我们更想找愿意一起把矿挖出来的人。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;我们之前踩过的坑&lt;/h2&gt;
+&lt;p&gt;老板之前遇人不淑：花了千把万，三五年时间打造出一支技术团队，结果它不能打，还经常被外包坑，换谁都会窝火。现在做出来的项目已经不堪重负，面临重构。前人挖的坑，后人得填，这就是我们说的“我们是来还债的”。&lt;/p&gt;
+&lt;p&gt;所以这次我们也在认真筛选，不想再错付一次。不过我们相信，在 AI 的加持下，以你的能力，足够把这些问题一个个解决掉。&lt;/p&gt;
+&lt;h2&gt;团队和领导&lt;/h2&gt;
+&lt;p&gt;老板跟我们是同龄人，沟通没有隔阂；为人开明、平易近人、不摆架子。相处的基础是信任，他主打一个听劝、好沟通：你的方案只要有理有据，就有人认真听、认真试；只要方向是对的，咱们可以一起摸索。&lt;/p&gt;
+&lt;p&gt;公司部门多、事儿也多，但别因为这个被劝退，哪家公司都这样。你只要在团队里放宽心做好事，你的 +1 会为你遮风挡雨。&lt;/p&gt;
+&lt;p&gt;一个好的交付，换来的是信任，也是价值的展现。说到底，跟对人、做对事才最重要。&lt;/p&gt;
+&lt;h2&gt;我们现有的技术栈&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Laravel PHP &lt;/li&gt;
+&lt;li&gt;Nuxt&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;希望你&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;会写代码，但更愿意先把问题想清楚再动手；&lt;/li&gt;
+&lt;li&gt;能独立负责一块事，也能跟业务把话说清楚；&lt;/li&gt;
+&lt;li&gt;平时愿意用 AI 工具放大自己的产出，对 AI 在真实业务里落地感兴趣。&lt;br/&gt;
+最后一条是加分项，不是门槛。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;如果你厌倦了层层汇报、互相甩锅，也不想在大厂当一颗螺丝钉；&lt;br/&gt;
+想在离业务更近一点的地方，看着自己写的东西真正被用起来，欢迎来聊聊。&lt;/p&gt;
+&lt;p&gt;不一定要马上换工作，先喝杯茶、交个朋友也行。&lt;/p&gt;
+&lt;p&gt;简历投递：&lt;a href=&quot;mailto:jobs@baigedi.cn&quot;&gt;jobs@baigedi.cn&lt;/a&gt;&lt;br/&gt;
+坐标：杭州&lt;/p&gt;
+&lt;p&gt;世赞科技 · 信息部技术研发&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>2027 年大家都准备订阅哪个 AI 套餐？先说我自己，比较穷，只能在 20 美元的档位里选。目前用 ChatGPT Plus，2027 年准备换成 Google AI Pro。</title>
+      <link>https://www.v2ex.com/t/1269061</link>
+      <guid>v2ex-1269061</guid>
+      <pubDate>Thu, 31 Dec 2026 06:22:34 GMT</pubDate>
+      <description>2027 年大家都准备订阅哪个 AI 套餐？先说我自己，比较穷，只能在 20 美元的档位里选。目前用 ChatGPT Plus，2027 年准备换成 Google AI Pro。</description>
     </item>
   </channel>
 </rss>
