@@ -4,7 +4,7 @@
     <title>V2EX Hot Topics</title>
     <link>https://www.v2ex.com/?tab=hot</link>
     <description>Hot topics from V2EX</description>
-    <lastBuildDate>Fri, 01 Jan 2027 22:32:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:58:50 GMT</lastBuildDate>
     <item>
       <title>[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！</title>
       <link>https://www.v2ex.com/t/1269262</link>
@@ -46,15 +46,6 @@
 </description>
     </item>
     <item>
-      <title>昨天看了 2 小时罗胖演讲。还在强调学习</title>
-      <link>https://www.v2ex.com/t/1269199</link>
-      <guid>v2ex-1269199</guid>
-      <pubDate>Fri, 01 Jan 2027 01:03:13 GMT</pubDate>
-      <description>&lt;p&gt;当然，我知道其实他在搞广子，搞用户。&lt;br/&gt;
-实话说，学习无用，睡觉中的幻想或者梦境，或许还有点用&lt;/p&gt;
-</description>
-    </item>
-    <item>
       <title>之前在钛盘里没做好的同步盘，我们拆出来用 Rust 重做成了独立产品 t.File</title>
       <link>https://www.v2ex.com/t/1269231</link>
       <guid>v2ex-1269231</guid>
@@ -90,13 +81,37 @@ NAS Docker 部署说明：&lt;a href=&quot;https://www.tfile.app/docker&quot; re
 </description>
     </item>
     <item>
-      <title>Grok 5 开启测试</title>
-      <link>https://www.v2ex.com/t/1269213</link>
-      <guid>v2ex-1269213</guid>
-      <pubDate>Fri, 01 Jan 2027 02:48:42 GMT</pubDate>
-      <description>&lt;p&gt;看官方的评分，基本可以说全面超越 Opus5.6 和 GPT-6.3 Astra，见官方说明：&lt;a href=&quot;https://spacexsi.com/news/grok-5&quot; rel=&quot;nofollow&quot;&gt;https://spacexsi.com/news/grok-5&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&quot;评分图&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://pbs.twimg.com/media/Ha5TEa7WcAEBRLB?format=jpg&amp;amp;name=medium&quot;/&gt;&lt;/p&gt;
-&lt;p&gt;看起来是要站起来了&lt;/p&gt;
+      <title>一个自动标注难词的 实时翻译字幕 app，送兑换码</title>
+      <link>https://www.v2ex.com/t/1269358</link>
+      <guid>v2ex-1269358</guid>
+      <pubDate>Fri, 01 Jan 2027 23:16:55 GMT</pubDate>
+      <description>&lt;p&gt;最近做了一个叫 Tiiii（钛字幕）的 App。&lt;/p&gt;
+&lt;p&gt;和人开会，或者看视频的时候，开中文字幕，眼睛就会一直盯着中文。开英文字幕，偶尔遇到几个不认识的单词，又得暂停去查。&lt;/p&gt;
+&lt;p&gt;所以我想，能不能直接把不认识的单词解释写在英文字幕上面？&lt;/p&gt;
+&lt;p&gt;于是就做了这个 App。&lt;/p&gt;
+&lt;p&gt;目前支持：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;实时语音识别&lt;/li&gt;
+&lt;li&gt;根据上下文给英文生词标注中文释义&lt;/li&gt;
+&lt;li&gt;双语字幕&lt;/li&gt;
+&lt;li&gt;完全本地识别和翻译&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;最近也一直在折腾语音识别的准确率、延迟和功耗，感觉还有很多可以优化的地方。&lt;/p&gt;
+&lt;p&gt;模型方面，实测下来，Tiny ASR 和 Apple 端侧效果差不多，支持流式，可以等一波支持 ANE 的版本，感觉可以替换掉 apple 自带端侧模型。&lt;/p&gt;
+&lt;p&gt;Tiny Translate 正在测，还没有支持 ANE 版本。&lt;/p&gt;
+&lt;p&gt;中文 Qwen 3 ASR 是中文效果当前最好的，速度会慢一些。如果 Qwen 4 能继续开源，将会很棒。&lt;/p&gt;
+&lt;p&gt;SenseVoice 中文最平衡，我现在当成中文二次矫正模型，Parakeet 英文最平衡。俄语 GigaAM 最佳。&lt;/p&gt;
+&lt;p&gt;以上均来自真机实测&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;轻点生词查看释义&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://catfolio.app/tiiii/assets/promo/Cat01-CN-1.png&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;如果一整句都没跟上，也可以看英文下面的中文翻译。原文和译文一组一组往上滚，想回头对照上一句也方便。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;双语字幕&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://catfolio.app/tiiii/assets/promo/Cat01-CN.png&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;除了看视频，也可以用麦克风给现场对话配字幕。语音识别和翻译都在手机上跑，提前下载好模型，没网也能用。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;现场对话和视频&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://catfolio.app/tiiii/assets/promo/Cat01-CN-2.png&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;本地生成字幕&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://catfolio.app/tiiii/assets/promo/Cat01-CN-3.png&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;想听听大家的意见，尤其是平时经常看英文视频、听英文播客的朋友。&lt;/p&gt;
+&lt;p&gt;准备了 10 个兑换码，感兴趣的朋友可以留言说说自己最想在哪个场景使用，48 小时后随机抽取。&lt;/p&gt;
+&lt;p&gt;也欢迎直接提意见，吐槽也行。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://apps.apple.com/app/id6834640136&quot; rel=&quot;nofollow&quot;&gt;在 App Store 下载 Tiiii&lt;/a&gt;&lt;/p&gt;
 </description>
     </item>
     <item>
@@ -124,21 +139,6 @@ NAS Docker 部署说明：&lt;a href=&quot;https://www.tfile.app/docker&quot; re
 </description>
     </item>
     <item>
-      <title>KYC 需要地址证明，但是我们获取到地址证明，上面没有公司地址，只有公司名称，统一社会信用代码，但是对方要求要有地址，万能的 V 友，有没有解决的方法能获取到合格的证明文件啊</title>
-      <link>https://www.v2ex.com/t/1269206</link>
-      <guid>v2ex-1269206</guid>
-      <pubDate>Fri, 01 Jan 2027 01:54:13 GMT</pubDate>
-      <description>KYC 需要地址证明，但是我们获取到地址证明，上面没有公司地址，只有公司名称，统一社会信用代码，但是对方要求要有地址，万能的 V 友，有没有解决的方法能获取到合格的证明文件啊</description>
-    </item>
-    <item>
-      <title>在犹豫要不要把 ios 从 16 升级到 27</title>
-      <link>https://www.v2ex.com/t/1269201</link>
-      <guid>v2ex-1269201</guid>
-      <pubDate>Fri, 01 Jan 2027 01:25:59 GMT</pubDate>
-      <description>&lt;p&gt;平时做一些 app 自用&lt;/p&gt;
-</description>
-    </item>
-    <item>
       <title>昨天下班水杯没盖严，漏水导致 Macbook 进水了，今天找师傅到家维修花了 1850，靠谱吗？</title>
       <link>https://www.v2ex.com/t/1269336</link>
       <guid>v2ex-1269336</guid>
@@ -153,11 +153,46 @@ NAS Docker 部署说明：&lt;a href=&quot;https://www.tfile.app/docker&quot; re
 </description>
     </item>
     <item>
-      <title>兄弟们，9 点重置</title>
-      <link>https://www.v2ex.com/t/1269197</link>
-      <guid>v2ex-1269197</guid>
-      <pubDate>Fri, 01 Jan 2027 00:59:01 GMT</pubDate>
-      <description>&lt;p&gt;继续蹬爆它&lt;/p&gt;
+      <title>idroid 跑 macos，当 mac mini 平替用怎么样？</title>
+      <link>https://www.v2ex.com/t/1269266</link>
+      <guid>v2ex-1269266</guid>
+      <pubDate>Fri, 01 Jan 2027 07:24:56 GMT</pubDate>
+      <description>&lt;p&gt;有没有人试过 idroid 跑 macos 的体验呢？mac 开放程度很高，是不是正常的 vscode, chrome, xcode 之类的都能跑呢？&lt;/p&gt;
+&lt;p&gt;要是体验能过得去，可以用一加 13 这种 24G+1T+原生 dp 屏幕来做个黑苹果，这个配置对应的 mac mini 得卖 1 万 2。&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>你还在将“规划”+“执行”+“审查”分派给不同模型嘛？</title>
+      <link>https://www.v2ex.com/t/1269258</link>
+      <guid>v2ex-1269258</guid>
+      <pubDate>Fri, 01 Jan 2027 07:07:46 GMT</pubDate>
+      <description>&lt;p&gt;先说结论：强模型一条龙最优解。&lt;/p&gt;
+&lt;p&gt;还在前阶段很流行这样的强规划，弱执行，强审查的构架。查了下 agent 相关论文，几乎瓶颈指向执行端的弱模型上，这决定了上限。原因是强模型几乎不会对弱模型执行部分进行重构的，收益接近 0。只能在有限的输出上进行微调。&lt;/p&gt;
+&lt;p&gt;而且 token 在同质量输出的要求背景下，并不会节省。因为缓存命中率降低了。而且后期审查也需要跑大量的 token。这些 token 没缓存，账单就又被拉平了。&lt;/p&gt;
+&lt;p&gt;对自身的改变就是，orca/kettu 这类 agent 管理层用法得回归到强模型一条龙的并行独立队列中。&lt;/p&gt;
+&lt;p&gt;当然深度用户都已经察觉了。而且对外包单子开始做成本控制。&lt;/p&gt;
+&lt;p&gt;低价单，跑跑 ds。高价单则上 astra 或者 neon。&lt;br/&gt;
+混合模型的解决方案，多数是心里宽慰，大部分时候，会让项目变得很糟糕。&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>这次重置后额度拉了，掉的飞快</title>
+      <link>https://www.v2ex.com/t/1269230</link>
+      <guid>v2ex-1269230</guid>
+      <pubDate>Fri, 01 Jan 2027 04:31:24 GMT</pubDate>
+      <description>&lt;p&gt;1 个对话 2 小时掉了 30%了&lt;br/&gt;
+昨天还蹬不动呢&lt;/p&gt;
+</description>
+    </item>
+    <item>
+      <title>agy 又重置了，时间紧任务重</title>
+      <link>https://www.v2ex.com/t/1269359</link>
+      <guid>v2ex-1269359</guid>
+      <pubDate>Fri, 01 Jan 2027 23:30:42 GMT</pubDate>
+      <description>&lt;p&gt;agy 重置并不会影响自然重置的时间，因此大部分人应该在明天就会自然重置，所以只有一天的时间来蹬了😂&lt;/p&gt;
+&lt;p&gt;时间紧任务重&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;1000023434&quot; class=&quot;embedded_image&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;no-referrer&quot; rel=&quot;noreferrer&quot; src=&quot;https://pub.mini-tools.uk/30-day/6b4e8f1b-5ba2-44e6-af68-686967860bed.png&quot;/&gt;&lt;/p&gt;
+&lt;p&gt;追踪最新的 agy 和 Gemini 动态: &lt;a href=&quot;https://agytracker.com&quot; rel=&quot;nofollow&quot;&gt;https://agytracker.com&lt;/a&gt;&lt;/p&gt;
 </description>
     </item>
   </channel>
